@@ -1,5 +1,5 @@
 {
- "guncellendi": "2026-11-29T17:51:01Z",
+ "guncellendi": "2026-11-30T08:34:55Z",
  "kaynak_durumu": [
   {
    "kaynak": "Anthropic",
@@ -39,10 +39,28 @@
   {
    "kaynak": "Webtekno",
    "durum": "tamam",
-   "haber": 0
+   "haber": 1
   }
  ],
  "haberler": [
+  {
+   "baslik": "Bankalardan Devlet Sırlarına Kadar Büyük Tehlike: Yapay Zekâ 2048-Bit RSA Şifrelemesini Kırdı mı?",
+   "kaynak": "Webtekno",
+   "dil": "tr",
+   "tarih": "2026-11-30T08:02:29Z",
+   "link": "https://www.webtekno.com/yapay-zeka-2048-bit-rsa-sifrelemesini-kirdi-mi-h229579.html",
+   "ozet": "Yapay zekânın 2048-bit RSA şifrelemesini kırdığına dair iddialar sonrası dünya devleri kapalı kapılar ardında toplanmaya başladı.",
+   "gorsel": "https://imgrosetta.webtekno.com/file/699028/699028-640xauto.jpg"
+  },
+  {
+   "baslik": "Lovable ve Replit'in rakibi yapay zeka girişimi Rocket kapanıyor",
+   "kaynak": "Webrazzi",
+   "dil": "tr",
+   "tarih": "2026-11-30T07:00:00Z",
+   "link": "https://webrazzi.com/2026/11/30/lovable-ve-replit-in-rakibi-yapay-zeka-girisimi-rocket-kapaniyor/",
+   "ozet": "Yapay zeka destekli uygulama geliştirme araçları pazarında faaliyet gösteren girişimler arasındaki rekabet sürerken Hindistan merkezli Rocket faaliyetlerini sonlandırma kararı…",
+   "gorsel": "https://cdn.webrazzi.com/uploads/2026/11/rocket-kapak-yeni-712.png"
+  },
   {
    "baslik": "Yapay Zeka Gündemi #70",
    "kaynak": "Webrazzi",
@@ -321,15 +339,6 @@
    "link": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
    "ozet": "Google Gemini partners with Golden State to power fan experiences and business operations for the Warriors, Valkyries, and Chase Center.",
    "gorsel": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Google_Gemini_1.max-600x600.format-webp.webp"
-  },
-  {
-   "baslik": "Canva, yapay zeka ajanları için MCP altyapısını genel kullanıma açtı",
-   "kaynak": "Webrazzi",
-   "dil": "tr",
-   "tarih": "2026-11-24T14:30:00Z",
-   "link": "https://webrazzi.com/2026/11/24/canva-yapay-zeka-ajanlari-icin-mcp-altyapisini-genel-kullanima-acti/",
-   "ozet": "Tasarım platformu Canva, yapay zeka ajanlarının ve geliştiricilerin şirketin tasarım araçlarından yararlanmasını sağlayan Canva MCP altyapısını genel kullanıma açtığını duyurdu.",
-   "gorsel": "https://cdn.webrazzi.com/uploads/2026/11/canva-mcp-2.png"
   },
   {
    "baslik": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
