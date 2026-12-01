@@ -1,5 +1,5 @@
 {
- "guncellendi": "2026-11-30T22:35:29Z",
+ "guncellendi": "2026-12-01T16:05:41Z",
  "kaynak_durumu": [
   {
    "kaynak": "Anthropic",
@@ -39,10 +39,136 @@
   {
    "kaynak": "Webtekno",
    "durum": "tamam",
-   "haber": 1
+   "haber": 7
   }
  ],
  "haberler": [
+  {
+   "baslik": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+   "kaynak": "Hugging Face",
+   "dil": "en",
+   "tarih": "2026-12-01T15:56:55Z",
+   "link": "https://huggingface.co/blog/allenai/dr-tulu2",
+   "ozet": "",
+   "gorsel": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/QQq0wmkssD9S-AMbK1H9Q.png"
+  },
+  {
+   "baslik": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+   "kaynak": "Hugging Face",
+   "dil": "en",
+   "tarih": "2026-12-01T15:50:26Z",
+   "link": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+   "ozet": "",
+   "gorsel": "https://cdn-uploads.huggingface.co/production/uploads/648aad9d4b0743d63f8b4c7f/OFJ9xeeZWJLjyj_G7Gh2e.png"
+  },
+  {
+   "baslik": "OpenAI, \"Yapay Zekâyı Yavaşlatma\" Çağrısında Anthropic'e Destek Verdi",
+   "kaynak": "Webtekno",
+   "dil": "tr",
+   "tarih": "2026-12-01T14:36:12Z",
+   "link": "https://www.webtekno.com/openai-yapay-zekayi-yavaslatma-cagrisinda-anthropic-destek-verdi-h229757.html",
+   "ozet": "OpenAI yöneticileri, güvenlik olaylarının gölgesinde yapay zekâya sınır getirilmesini önerdi.",
+   "gorsel": "https://imgrosetta.webtekno.com/file/699397/699397-640xauto.jpg"
+  },
+  {
+   "baslik": "Anthropic, Claude ile kuantum sonrası şifrelemede önemli bir keşfe imza attı",
+   "kaynak": "Webrazzi",
+   "dil": "tr",
+   "tarih": "2026-12-01T13:00:00Z",
+   "link": "https://webrazzi.com/2026/12/01/anthropic-claude-ile-kuantum-sonrasi-sifrelemede-onemli-bir-kesfe-imza-atti/",
+   "ozet": "Yapay zeka şirketi Anthropic, henüz kullanıma sunmadığı Claude modelleriyle yürüttüğü araştırmalarda, kuantum bilgisayarlara karşı güvenli olması beklenen şifreleme yöntemlerinin…",
+   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/anthropic-kuantum-944.png"
+  },
+  {
+   "baslik": "Google, kullanıcı verilerinin yapay zeka eğitiminde kullanılmasına yönelik politikasını değiştiriyor",
+   "kaynak": "Webrazzi",
+   "dil": "tr",
+   "tarih": "2026-12-01T12:00:00Z",
+   "link": "https://webrazzi.com/2026/12/01/google-kullanici-verilerinin-yapay-zeka-egitiminde-kullanilmasina-yonelik-politikasini-degistiriyor/",
+   "ozet": "Google, kullanıcıların arama geçmişlerini yapay zeka modellerini eğitmek için kullanmasına olanak tanıyan ve eleştirilere neden olan veri politikasında değişikliğe gidiyor.",
+   "gorsel": "https://cdn.webrazzi.com/uploads/2026/10/google-59.png"
+  },
+  {
+   "baslik": "Apple - OpenAI Davası Uzadıkça Uzuyor: Eski Bir Yönetici, Ayrılmadan İş Mac'ini Kopyalamış!",
+   "kaynak": "Webtekno",
+   "dil": "tr",
+   "tarih": "2026-12-01T10:52:11Z",
+   "link": "https://www.webtekno.com/apple-openai-davasi-uzadikca-uzuyor-h229739.html",
+   "ozet": "Apple, eski yöneticisi Tang Tan'ın şirketten ayrılmadan önce iş bilgisayarındaki gizli dosyaları kopyalayarak OpenAI'a sızdırdığını iddia etti.",
+   "gorsel": "https://imgrosetta.webtekno.com/file/699362/699362-640xauto.jpg"
+  },
+  {
+   "baslik": "Anthropic yeni modelini ertelerken OpenAI ortak güvenlik standartları istiyor",
+   "kaynak": "Webrazzi",
+   "dil": "tr",
+   "tarih": "2026-12-01T10:00:00Z",
+   "link": "https://webrazzi.com/2026/12/01/anthropic-yeni-modelini-ertelerken-openai-ortak-guvenlik-standartlari-istiyor/",
+   "ozet": "Yapay zeka şirketleri arasındaki rekabet hız kesmeden devam ederken sektörün önde gelen iki şirketinden güvenlik konusunda dikkat çekici açıklamalar geldi.",
+   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/ant-294.png"
+  },
+  {
+   "baslik": "Google Artık Arama Geçmişi İçin Yapay Zekâ Eğitiminden Çıkma Seçeneği Sunuyor",
+   "kaynak": "Webtekno",
+   "dil": "tr",
+   "tarih": "2026-12-01T09:23:16Z",
+   "link": "https://www.webtekno.com/google-yapay-zeka-egitiminden-cikma-secenegi-sunuyor-h229732.html",
+   "ozet": "Google, kullanıcıların arama geçmişi özelliklerini açık tutarken verilerinin yapay zekâ eğitiminde kullanılmasını engellemesine olanak tanıyor.",
+   "gorsel": "https://imgrosetta.webtekno.com/file/699358/699358-640xauto.jpg"
+  },
+  {
+   "baslik": "Amazon, yapay zeka destekli Docs, Sheets ve Slides uygulamalarını tanıttı",
+   "kaynak": "Webrazzi",
+   "dil": "tr",
+   "tarih": "2026-12-01T09:00:00Z",
+   "link": "https://webrazzi.com/2026/12/01/amazon-yapay-zeka-destekli-docs-sheets-ve-slides-uygulamalarini-tanitti/",
+   "ozet": "Amazon, yapay zeka destekli üretkenlik uygulamalarıyla Google ve Microsoft'un hakim olduğu ofis yazılımları pazarına giriyor.",
+   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/aws-quick-kapak-88.png"
+  },
+  {
+   "baslik": "Yapay Zekâ Sansür Kaldırma Aracının Geliştiricisi Evinde Ölü Bulundu",
+   "kaynak": "Webtekno",
+   "dil": "tr",
+   "tarih": "2026-12-01T08:26:42Z",
+   "link": "https://www.webtekno.com/yapay-zeka-sansur-kaldirma-aracinin-gelistiricisi-evinde-olu-bulundu-h229726.html",
+   "ozet": "Yapay zekâ sansür kaldırma aracı Heretic'in Alman geliştiricisi Philipp Emanuel Weidmann, GitHub'daki veda mesajından bir gün sonra Hindistan'daki evinde ölü bulundu.",
+   "gorsel": "https://imgrosetta.webtekno.com/file/699391/699391-640xauto.jpg"
+  },
+  {
+   "baslik": "iOS 27.3 Beta 3 Yayınlandı: İşte iPhone'lara Gelen Yeni Özellikler!",
+   "kaynak": "Webtekno",
+   "dil": "tr",
+   "tarih": "2026-12-01T08:02:12Z",
+   "link": "https://www.webtekno.com/ios-27-3-beta-3-yayinlandi-h229717.html",
+   "ozet": "Apple, yenilenen Sağlık uygulaması, gelişmiş Siri yapay zekâ özellikleri ve iPhone Duo yeniliklerini içeren iOS 27.3 beta 3 sürümünü yayınladı.",
+   "gorsel": "https://imgrosetta.webtekno.com/file/699365/699365-640xauto.jpg"
+  },
+  {
+   "baslik": "Apple, Siri AI için BBC ve CNN'in de aralarında bulunduğu haber yayıncılarıyla anlaştı",
+   "kaynak": "Webrazzi",
+   "dil": "tr",
+   "tarih": "2026-12-01T08:00:00Z",
+   "link": "https://webrazzi.com/2026/12/01/apple-siri-ai-icin-bbc-ve-cnn-in-de-aralarinda-bulundugu-haber-yayincilariyla-anlasti/",
+   "ozet": "Apple, yapay zeka asistanı Siri AI'ın kullanıcıların sorularına daha güncel yanıtlar verebilmesi için aralarında BBC, CNN ve The Guardian'ın da bulunduğu haber yayıncılarıyla yeni…",
+   "gorsel": "https://cdn.webrazzi.com/uploads/2024/10/apple-kapak-9-591.jpg"
+  },
+  {
+   "baslik": "Yeni Claude Modeli Ertelendi: Peki Neden?",
+   "kaynak": "Webtekno",
+   "dil": "tr",
+   "tarih": "2026-12-01T06:46:26Z",
+   "link": "https://www.webtekno.com/yeni-claude-modeli-ertelendi-h229708.html",
+   "ozet": "Anthropic, güvenlik önlemlerini artırmak amacıyla yeni Claude modelinin eğitimini ocak ayına erteledi.",
+   "gorsel": "https://imgrosetta.webtekno.com/file/699352/699352-640xauto.jpg"
+  },
+  {
+   "baslik": "State of Open Source on Hugging Face: Fall 2026",
+   "kaynak": "Hugging Face",
+   "dil": "en",
+   "tarih": "2026-11-30T22:15:02Z",
+   "link": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+   "ozet": "",
+   "gorsel": "https://cdn-uploads.huggingface.co/production/uploads/62543749b777cd32720675c2/SnilgYSOf23n9dCGV1AqM.png"
+  },
   {
    "baslik": "How agents are reshaping software engineering",
    "kaynak": "Google AI / Gemini",
@@ -51,15 +177,6 @@
    "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
    "ozet": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
    "gorsel": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Varun_Antigravity_Hero_2784x156.max-600x600.format-webp.webp"
-  },
-  {
-   "baslik": "Introducing Olmicro: Small, efficient hybrid models built in the open",
-   "kaynak": "Hugging Face",
-   "dil": "en",
-   "tarih": "2026-11-30T16:17:39Z",
-   "link": "https://huggingface.co/blog/allenai/olmicro",
-   "ozet": "",
-   "gorsel": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/mj89xo31ZYOSi_sZPnyRM.png"
   },
   {
    "baslik": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
@@ -197,24 +314,6 @@
    "gorsel": "https://cdn.webrazzi.com/uploads/2026/11/imagen-kapak-72.png"
   },
   {
-   "baslik": "Tarayıcı içinde çalışan açık kaynaklı yapay zeka ajanı: WebBrain",
-   "kaynak": "Webrazzi",
-   "dil": "tr",
-   "tarih": "2026-11-27T09:00:00Z",
-   "link": "https://webrazzi.com/2026/11/27/tarayici-icinde-calisan-acik-kaynakli-yapay-zeka-ajani-webbrain/",
-   "ozet": "Yapay zeka ajanlarının web üzerinde kullanıcı adına işlem gerçekleştirmesi, son dönemde hem büyük teknoloji şirketlerinin hem de girişimlerin odaklandığı alanlardan biri haline…",
-   "gorsel": "https://cdn.webrazzi.com/uploads/2026/11/webbrian-262.png"
-  },
-  {
-   "baslik": "Nvidia, Güneydoğu Asya'daki dört ülkeye yapay zeka sunucusu göndermeyi durdurdu",
-   "kaynak": "Webrazzi",
-   "dil": "tr",
-   "tarih": "2026-11-27T08:00:00Z",
-   "link": "https://webrazzi.com/2026/11/27/nvidia-guneydogu-asya-daki-dort-ulkeye-yapay-zeka-sunucusu-gondermeyi-durdurdu/",
-   "ozet": "Yapay zeka çipi üreticisi Nvidia, ABD'nin Çin'e yönelik teknoloji kısıtlamalarını sıkılaştırmasının ardından dört Güneydoğu Asya ülkesine sunucu sevkiyatlarını durdurma kararı…",
-   "gorsel": "https://cdn.webrazzi.com/uploads/2026/11/nvidia-26.png"
-  },
-  {
    "baslik": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
    "kaynak": "Hugging Face",
    "dil": "en",
@@ -242,15 +341,6 @@
    "gorsel": "https://ares.shiftdelete.net/static/img/content/26-11/26/firat-biltag-hackathon-2026-kapak.webp"
   },
   {
-   "baslik": "OpenClaw, yapay zeka ajanlarının gerçek görevlerdeki performansını ölçen ShellBench'i tanıttı",
-   "kaynak": "Webrazzi",
-   "dil": "tr",
-   "tarih": "2026-11-26T14:00:00Z",
-   "link": "https://webrazzi.com/2026/11/26/openclaw-yapay-zeka-ajanlarinin-gercek-gorevlerdeki-performansini-olcen-shellbenchi-tanitti/",
-   "ozet": "OpenClaw, yapay zeka ajanlarının günlük hayattaki görevleri ne kadar başarılı tamamladığını ölçmek amacıyla geliştirdiği ShellBench adlı yeni performans testini tanıttı.",
-   "gorsel": "https://cdn.webrazzi.com/uploads/2026/11/shelbench-86.png"
-  },
-  {
    "baslik": "Kore'de Apple'a iPhone 16 reklamı için ceza yolu",
    "kaynak": "ShiftDelete.Net",
    "dil": "tr",
@@ -269,15 +359,6 @@
    "gorsel": "https://cdn-uploads.huggingface.co/production/uploads/67289c93ff90038d9a6e5675/tbIvyMSISXCm64WYP3atl.png"
   },
   {
-   "baslik": "Amazon ve Meta, Muse'un alışveriş engelini kaldırmak için görüşüyor",
-   "kaynak": "Webrazzi",
-   "dil": "tr",
-   "tarih": "2026-11-26T11:00:00Z",
-   "link": "https://webrazzi.com/2026/11/26/amazon-ve-meta-museun-alisveris-engelini-kaldirmak-icin-gorusuyor/",
-   "ozet": "Amazon ve Meta, Meta'nın yapay zeka ajanı Muse'un Amazon üzerinden alışveriş yapabilmesini sağlayacak bir anlaşma için görüşmeler yürütüyor.",
-   "gorsel": "https://cdn.webrazzi.com/uploads/2026/09/muse-agent-meta-673.png"
-  },
-  {
    "baslik": "ChatGPT'de Astra sınırı %40 daha hızlı doluyor",
    "kaynak": "ShiftDelete.Net",
    "dil": "tr",
@@ -285,15 +366,6 @@
    "link": "https://shiftdelete.net/chatgpt-gpt-6-2-astra-sol-limit-faturalama-hatasi",
    "ozet": "OpenAI, GPT-6.2 Astra ve Sol kullanımını eksik sayan faturalama hatasını düzeltti.",
    "gorsel": "https://ares.shiftdelete.net/static/sdnweb-rehber/2026/11/chatgpt-limit-faturalama-kapak-2611.webp"
-  },
-  {
-   "baslik": "Google, Gemini Notebook'un bilgi kartlarına görsel ve çalışma hatırlatıcıları ekliyor",
-   "kaynak": "Webrazzi",
-   "dil": "tr",
-   "tarih": "2026-11-26T09:00:00Z",
-   "link": "https://webrazzi.com/2026/11/26/google-gemini-notebookun-bilgi-kartlarina-gorsel-ve-calisma-hatirlaticilari-ekliyor/",
-   "ozet": "Google, yapay zeka destekli öğrenme aracı Gemini Notebook'un Flashcards özelliğine üç yeni özellik ekliyor.",
-   "gorsel": "https://cdn.webrazzi.com/uploads/2026/11/gemini-notebook-flashcards-806.png"
   },
   {
    "baslik": "Nothing'in yapay zeka cihazı kulaklık çıktı",
@@ -330,15 +402,6 @@
    "link": "https://shiftdelete.net/turkcell-zeka-gucu-100-teknoloji-sinifi-bursa-bilsem",
    "ozet": "Turkcell'in Zekâ Gücü Projesi, 10.",
    "gorsel": "https://shiftdelete.net/static/img/content/26-11/25/turkcell-zeka-gucu-2.jpeg"
-  },
-  {
-   "baslik": "An Indic Voice Agent with CUGA",
-   "kaynak": "Hugging Face",
-   "dil": "en",
-   "tarih": "2026-11-25T10:22:09Z",
-   "link": "https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga",
-   "ozet": "",
-   "gorsel": "https://cdn-uploads.huggingface.co/production/uploads/67fe070a4e8cc28ba346f53c/-QNcrxSDbjI8VOCBlhi-C.png"
   },
   {
    "baslik": "Turkcell, arızayı temsilciden önce bildiriyor",
@@ -537,15 +600,6 @@
    "link": "https://huggingface.co/blog/inkling2mini",
    "ozet": "",
    "gorsel": "https://huggingface.co/blog/assets/inkling2mini/thumbnail.png"
-  },
-  {
-   "baslik": "Introducing harness adapters: adapt your favorite model to your harness to improve performance and cost",
-   "kaynak": "Hugging Face",
-   "dil": "en",
-   "tarih": "2026-11-20T00:00:00Z",
-   "link": "https://huggingface.co/blog/harness-adapters-at-scale",
-   "ozet": "",
-   "gorsel": "https://huggingface.co/blog/assets/harness-adapters-at-scale/thumbnail.png"
   },
   {
    "baslik": "Introducing Tool Retrieval in the Gemini API",
