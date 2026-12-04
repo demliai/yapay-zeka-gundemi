@@ -1,5 +1,5 @@
 {
- "guncellendi": "2026-12-03T17:19:04Z",
+ "guncellendi": "2026-12-04T09:41:31Z",
  "kaynak_durumu": [
   {
    "kaynak": "Anthropic",
@@ -39,10 +39,37 @@
   {
    "kaynak": "Webtekno",
    "durum": "tamam",
-   "haber": 7
+   "haber": 6
   }
  ],
  "haberler": [
+  {
+   "baslik": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+   "kaynak": "Hugging Face",
+   "dil": "en",
+   "tarih": "2026-12-04T00:00:00Z",
+   "link": "https://huggingface.co/blog/qwen4",
+   "ozet": "",
+   "gorsel": "https://huggingface.co/blog/assets/qwen4/thumbnail.png"
+  },
+  {
+   "baslik": "Introducing mid-conversation instructions in the Gemini API",
+   "kaynak": "Google AI / Gemini",
+   "dil": "en",
+   "tarih": "2026-12-03T18:00:00Z",
+   "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+   "ozet": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
+   "gorsel": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_light_1a_horizon_2784x1566.max-600x600.format-webp.webp"
+  },
+  {
+   "baslik": "The latest AI news we announced in November 2026",
+   "kaynak": "Google AI / Gemini",
+   "dil": "en",
+   "tarih": "2026-12-03T17:00:00Z",
+   "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+   "ozet": "Here are Google’s latest AI updates from November 2026",
+   "gorsel": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AI_Recap_November_hero.max-600x600.format-webp.webp"
+  },
   {
    "baslik": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
    "kaynak": "Hugging Face",
@@ -69,6 +96,15 @@
    "link": "https://openai.com/business/customer-stories/intuit",
    "ozet": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
    "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/2L72uPoBSjK97itM3XrvHr/8c94fd50ce5f79ed125d5791815b46a7/Intuit-NightFalcon-SEO.png?w=1600&h=900&fit=fill"
+  },
+  {
+   "baslik": "3 Gemini holiday trends — and prompts to try",
+   "kaynak": "Google AI / Gemini",
+   "dil": "en",
+   "tarih": "2026-12-03T14:00:00Z",
+   "link": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+   "ozet": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.",
+   "gorsel": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_Holiday_Trends.max-600x600.format-webp.webp"
   },
   {
    "baslik": "OpenAI'dan SpaceX konusunda geri adım: GPT-6 modelleri Grok Build'de kullanılabilecek",
@@ -116,6 +152,15 @@
    "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/ora-kapak-782.png"
   },
   {
+   "baslik": "How we measure alignment",
+   "kaynak": "OpenAI",
+   "dil": "en",
+   "tarih": "2026-12-03T12:00:00Z",
+   "link": "https://openai.com/index/how-we-measure-alignment",
+   "ozet": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing.",
+   "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/4ZS0o1ptFdm4gcLSp43XqE/adba41479316613ef5e7f5dc0c80d873/how-we-measure-alignment-social.png?w=1600&h=900&fit=fill"
+  },
+  {
    "baslik": "Yapay zeka şirketi Discovery Loop, 1,2 milyar dolar tohum yatırım aldı",
    "kaynak": "Webrazzi",
    "dil": "tr",
@@ -132,6 +177,15 @@
    "link": "https://webrazzi.com/2026/12/03/google-uc-kat-daha-hizli-sesli-yanit-veren-gemini-4-live-ve-gemini-4-live-translate-i-tanitti/",
    "ozet": "Google, Gemini 4 model ailesine yeni sesli yapay zeka modelleri ekledi.",
    "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/gemini-4-live-79.png"
+  },
+  {
+   "baslik": "Pillsbury is rethinking access to its collective legal knowledge",
+   "kaynak": "OpenAI",
+   "dil": "en",
+   "tarih": "2026-12-03T08:00:00Z",
+   "link": "https://openai.com/business/customer-stories/pillsbury",
+   "ozet": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
+   "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/4X6eOKOY9LAkPWQjZz0PaA/e24a32e0928ab017396904c0f0568c7a/og.png?w=1600&h=900&fit=fill"
   },
   {
    "baslik": "OpenAI, kişisel asistanı dots'u ChatGPT Plus kullanıcılarına açıyor",
@@ -233,15 +287,6 @@
    "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/mercedesbenz-kapak-419.png"
   },
   {
-   "baslik": "Mercedes-Benz ve Meta Anlaştı: Yapay Zekâ Gözlükleri Otomobillere Geliyor",
-   "kaynak": "Webtekno",
-   "dil": "tr",
-   "tarih": "2026-12-02T11:53:08Z",
-   "link": "https://www.webtekno.com/mercedes-meta-yapay-zeka-gozlukleri-otomobillere-geliyor-h229801.html",
-   "ozet": "Mercedes-Benz, Meta’nın yapay zekâ gözlüklerini otomobillerine doğrudan entegre eden ilk otomobil üreticisi oluyor.",
-   "gorsel": "https://imgrosetta.webtekno.com/file/699577/699577-640xauto.jpg"
-  },
-  {
    "baslik": "Meta, yapay zeka cihazı Muse Charm'ı 299 dolardan satışa sundu",
    "kaynak": "Webrazzi",
    "dil": "tr",
@@ -305,15 +350,6 @@
    "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/49alAjopOl34PzTn0GIOM5/971425960e00216d7f99e56ed24f5c2c/GoDaddy-SEO-1920x1080.png?w=1600&h=900&fit=fill"
   },
   {
-   "baslik": "Bringing dots to more people in ChatGPT",
-   "kaynak": "OpenAI",
-   "dil": "en",
-   "tarih": "2026-12-02T00:00:00Z",
-   "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-   "ozet": "Dots are now available with ChatGPT Plus worldwide.",
-   "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/5Nf5FAzYqmj5rzIShrUEd0/2f12133e0414e412e9894da98bc095bb/SEO_card.png?w=1600&h=900&fit=fill"
-  },
-  {
    "baslik": "Momentic builds software tests that adapt as products change",
    "kaynak": "OpenAI",
    "dil": "en",
@@ -321,6 +357,15 @@
    "link": "https://openai.com/business/customer-stories/momentic",
    "ozet": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
    "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/3ksS0jxpSfU2GlhRNkymbX/7a6b25716dd2ad69bacd76ec317856ea/momentic-quiet-repeat-seo.png?w=1600&h=900&fit=fill"
+  },
+  {
+   "baslik": "Bringing dots to more people in ChatGPT",
+   "kaynak": "OpenAI",
+   "dil": "en",
+   "tarih": "2026-12-02T00:00:00Z",
+   "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+   "ozet": "Dots are now available with ChatGPT Plus worldwide.",
+   "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/5Nf5FAzYqmj5rzIShrUEd0/2f12133e0414e412e9894da98bc095bb/SEO_card.png?w=1600&h=900&fit=fill"
   },
   {
    "baslik": "Voice Code Bench joins the Open ASR Leaderboard",
@@ -431,24 +476,6 @@
    "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/1cciROJdXYO19P5WOvGQYF/4eec6a1c63d6a8dd0b38b93ab7a583c7/netomi-texture-b-seo.png?w=1600&h=900&fit=fill"
   },
   {
-   "baslik": "People must remain in control of the future",
-   "kaynak": "OpenAI",
-   "dil": "en",
-   "tarih": "2026-11-30T00:00:00Z",
-   "link": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-   "ozet": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
-   "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/5n2KVQ4CyOWOTzT21PYhHW/dc7a8045acfed908f9ba8079288a3494/people-must-remain-in-control-of-the-future-seo.png?w=1600&h=900&fit=fill"
-  },
-  {
-   "baslik": "Smart Biz iT builds a cyber coach for small businesses with dots",
-   "kaynak": "OpenAI",
-   "dil": "en",
-   "tarih": "2026-11-30T00:00:00Z",
-   "link": "https://openai.com/business/customer-stories/smart-biz-it-dots",
-   "ozet": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
-   "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/3wpZ4EhQxXBbBI7CUXgvAD/b7e797bbef2740be65994083bbd7b984/smart-biz-it-dots-social.png?w=1600&h=900&fit=fill"
-  },
-  {
    "baslik": "Evaluating agents entirely on the Hub",
    "kaynak": "Hugging Face",
    "dil": "en",
@@ -492,15 +519,6 @@
    "link": "https://shiftdelete.net/apple-iphone-16-apple-intelligence-guney-kore-kftc-aldatici-reklam",
    "ozet": "Kore Adil Ticaret Komisyonu soruşturmacıları, Apple'ın iPhone 16 reklamlarında Apple Intelligence özelliklerinin gecikeceğini gizlediğini söylüyor.",
    "gorsel": "https://ares.shiftdelete.net/static/sdnweb-rehber/2026/11/apple-iphone-16-renkler-kore-kapak-2611.webp"
-  },
-  {
-   "baslik": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
-   "kaynak": "Hugging Face",
-   "dil": "en",
-   "tarih": "2026-11-26T11:37:17Z",
-   "link": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
-   "ozet": "",
-   "gorsel": "https://cdn-uploads.huggingface.co/production/uploads/67289c93ff90038d9a6e5675/tbIvyMSISXCm64WYP3atl.png"
   },
   {
    "baslik": "ChatGPT'de Astra sınırı %40 daha hızlı doluyor",
@@ -717,33 +735,6 @@
    "link": "https://deepmind.google/blog/introducing-gemini-4-hydrogen/",
    "ozet": "",
    "gorsel": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-4-hydrogen__key-art__lockup__16-9.width-1300.jpg"
-  },
-  {
-   "baslik": "Google Search gets a major upgrade with Gemini 4 Hydrogen",
-   "kaynak": "Google AI / Gemini",
-   "dil": "en",
-   "tarih": "2026-11-12T18:00:00Z",
-   "link": "https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/",
-   "ozet": "We are bringing Gemini 4 Hydrogen to Google Search globally to provide you with more helpful, visual, and intuitive responses.",
-   "gorsel": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/HydrogenUI_socialshare.max-600x600.format-webp.webp"
-  },
-  {
-   "baslik": "Gemini Decisions API: Fast, calibrated multimodal decisions",
-   "kaynak": "Google AI / Gemini",
-   "dil": "en",
-   "tarih": "2026-11-11T18:00:00Z",
-   "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/",
-   "ozet": "Meet the Gemini Decisions API, powered by our state-of-the-art model Gemini Decision for fast, calibrated multimodal decisions.",
-   "gorsel": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini__decisions__blog-header_2784x1566.width-1300.png"
-  },
-  {
-   "baslik": "Try Tabletop: Customizable, collaborative spaces for groups to plan, play and do more together.",
-   "kaynak": "Google AI / Gemini",
-   "dil": "en",
-   "tarih": "2026-11-11T16:00:00Z",
-   "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/tabletop/",
-   "ozet": "Tabletop is a new Google Labs experiment for group collaboration.",
-   "gorsel": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/labs_tabletop_blog_image_2784x1.max-600x600.format-webp.webp"
   },
   {
    "baslik": "AlphaGenome 2: Deciphering how cells read DNA to better understand disease",
