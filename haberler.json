@@ -1,5 +1,5 @@
 {
- "guncellendi": "2026-12-05T02:54:47Z",
+ "guncellendi": "2026-12-05T20:29:25Z",
  "kaynak_durumu": [
   {
    "kaynak": "Anthropic",
@@ -39,10 +39,28 @@
   {
    "kaynak": "Webtekno",
    "durum": "tamam",
-   "haber": 6
+   "haber": 5
   }
  ],
  "haberler": [
+  {
+   "baslik": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+   "kaynak": "OpenAI",
+   "dil": "en",
+   "tarih": "2026-12-05T09:00:00Z",
+   "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+   "ozet": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+   "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/2MJtI9kaVZZBILsFWfrO3Y/820e9939bd9ffdd70ee79e74cca8b6de/joint-statement-openai-anthropic-cryptography-social.png?w=1600&h=900&fit=fill"
+  },
+  {
+   "baslik": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+   "kaynak": "Anthropic",
+   "dil": "en",
+   "tarih": "2026-12-05T00:00:00Z",
+   "link": "https://www.anthropic.com/news/joint-statement-cryptography",
+   "ozet": "We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why…",
+   "gorsel": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg"
+  },
   {
    "baslik": "Expanding AI access for California’s public servants",
    "kaynak": "OpenAI",
@@ -215,15 +233,6 @@
    "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/openai-spacex-grok-build-914.png"
   },
   {
-   "baslik": "Dev Şirketlerin Ardından Elon Musk da Konuştu: Bitcoin Şifre Tehdidinden Etkilenecek mi?",
-   "kaynak": "Webtekno",
-   "dil": "tr",
-   "tarih": "2026-12-03T13:38:24Z",
-   "link": "https://www.webtekno.com/bitcoin-sifre-tehdidinden-etkilenecek-mi-h229921.html",
-   "ozet": "Elon Musk yapay zekâ gelişmelerinin Bitcoin şifrelemesini tehdit edebileceği konusunda uyarılarda bulundu.",
-   "gorsel": "https://imgrosetta.webtekno.com/file/699877/699877-640xauto.jpg"
-  },
-  {
    "baslik": "Yapay zeka destekli web altyapısı geliştiren Ora, 75 milyon dolar yatırım aldı",
    "kaynak": "Webrazzi",
    "dil": "tr",
@@ -346,7 +355,7 @@
    "dil": "en",
    "tarih": "2026-12-02T08:00:00Z",
    "link": "https://openai.com/index/joint-statement-post-quantum-cryptography",
-   "ozet": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S.",
+   "ozet": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S.",
    "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/4i5JSEfHzmpKdlymmK1xpy/956a70024fcb0287d1a456f6718c8625/Post-quantum-cryptography-floral-SEO.png?w=1600&h=900&fit=fill"
   },
   {
@@ -384,15 +393,6 @@
    "link": "https://openai.com/business/customer-stories/momentic",
    "ozet": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
    "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/3ksS0jxpSfU2GlhRNkymbX/7a6b25716dd2ad69bacd76ec317856ea/momentic-quiet-repeat-seo.png?w=1600&h=900&fit=fill"
-  },
-  {
-   "baslik": "Bringing dots to more people in ChatGPT",
-   "kaynak": "OpenAI",
-   "dil": "en",
-   "tarih": "2026-12-02T00:00:00Z",
-   "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-   "ozet": "Dots are now available with ChatGPT Plus worldwide.",
-   "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/5Nf5FAzYqmj5rzIShrUEd0/2f12133e0414e412e9894da98bc095bb/SEO_card.png?w=1600&h=900&fit=fill"
   },
   {
    "baslik": "Voice Code Bench joins the Open ASR Leaderboard",
@@ -842,15 +842,6 @@
    "tarih": "2026-10-22T00:00:00Z",
    "link": "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
    "ozet": "We’re donating Agent Skills, the open standard that gives AI agents specialized knowledge and workflows, to the Agentic AI Foundation.",
-   "gorsel": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg"
-  },
-  {
-   "baslik": "Physicist Christopher Stubbs joins Anthropic's Long-Term Benefit Trust",
-   "kaynak": "Anthropic",
-   "dil": "en",
-   "tarih": "2026-10-21T00:00:00Z",
-   "link": "https://www.anthropic.com/news/christopher-stubbs-joins-long-term-benefit-trust",
-   "ozet": "Dr. Christopher Stubbs, an experimental physicist and former Dean of Science at Harvard University, has joined Anthropic’s Long-Term Benefit Trust.",
    "gorsel": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg"
   }
  ]
