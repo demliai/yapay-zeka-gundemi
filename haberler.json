@@ -1,5 +1,5 @@
 {
- "guncellendi": "2026-12-07T13:25:21Z",
+ "guncellendi": "2026-12-08T04:24:23Z",
  "kaynak_durumu": [
   {
    "kaynak": "Anthropic",
@@ -39,10 +39,64 @@
   {
    "kaynak": "Webtekno",
    "durum": "tamam",
-   "haber": 7
+   "haber": 6
   }
  ],
  "haberler": [
+  {
+   "baslik": "Join Google and Kaggle’s new AI Evaluation Intensive",
+   "kaynak": "Google AI / Gemini",
+   "dil": "en",
+   "tarih": "2026-12-07T18:00:00Z",
+   "link": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+   "ozet": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
+   "gorsel": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Kaggle_Technical-Overlay_Benchm.max-600x600.format-webp.webp"
+  },
+  {
+   "baslik": "ChatGPT’nin Yeni Mobil Arayüzü Tepki Çekiyor: \"Sanki Farklı Bir Uygulama Kullanmaya Başladım\"",
+   "kaynak": "Webtekno",
+   "dil": "tr",
+   "tarih": "2026-12-07T15:21:02Z",
+   "link": "https://www.webtekno.com/chatgpt-yeni-mobil-arayuzu-tepki-cekiyor-h230137.html",
+   "ozet": "OpenAI'ın yenilenen ChatGPT mobil arayüzü karmaşıklaşan menüleri, kısıtlanan özelleştirme seçenekleri ve yazılım hatalarıyla tepki toplamaya başladı.",
+   "gorsel": "https://imgrosetta.webtekno.com/file/700291/700291-640xauto.jpg"
+  },
+  {
+   "baslik": "OpenAI’ın Baş Bilim İnsanından Uyarı: \"Yapay Zekâ Gelişimine Sınır Koymalıyız\"",
+   "kaynak": "Webtekno",
+   "dil": "tr",
+   "tarih": "2026-12-07T15:20:51Z",
+   "link": "https://www.webtekno.com/openai-bas-bilim-insanindan-uyari-h230131.html",
+   "ozet": "OpenAI baş bilim insanı Jakub Pachocki, kontrolsüz yapay zekâ yarışını durdurmak için şirketlerin ortak bir gelişim sınırı belirlemesi gerektiğini belirtti.",
+   "gorsel": "https://imgrosetta.webtekno.com/file/700285/700285-640xauto.jpg"
+  },
+  {
+   "baslik": "GTA 6'nın PC Sürümü Torrent Sitelerine Düştü: 100 Bini Aşkın Kişi İndirdi!",
+   "kaynak": "Webtekno",
+   "dil": "tr",
+   "tarih": "2026-12-07T14:52:40Z",
+   "link": "https://www.webtekno.com/gta-6-pc-surumu-torrent-sitelerine-dustu-h230119.html",
+   "ozet": "Sızdırılan GTA 6 dosyaları yapay zekâ ile PC'ye uyarlandı ve korsan torrent paketi 24 saatte 100 binden fazla indirildi.",
+   "gorsel": "https://imgrosetta.webtekno.com/file/700261/700261-640xauto.jpg"
+  },
+  {
+   "baslik": "Apple, yapay zeka ajanlarına özel bir App Store oluşturmayı değerlendiriyor",
+   "kaynak": "Webrazzi",
+   "dil": "tr",
+   "tarih": "2026-12-07T14:00:00Z",
+   "link": "https://webrazzi.com/2026/12/07/apple-yapay-zeka-ajanlarina-ozel-bir-app-store-olusturmayi-degerlendiriyor/",
+   "ozet": "Yapay zeka alanındaki çalışmalarına hız veren Apple, yapay zeka ajanlarını uygulama ekosistemine dahil etmek için yeni bir adım atmaya hazırlanıyor.",
+   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/app-store-siri-783.png"
+  },
+  {
+   "baslik": "OpenAI’ın Yıllık Geliri Belli Oldu: Durma Noktasına Geldi!",
+   "kaynak": "Webtekno",
+   "dil": "tr",
+   "tarih": "2026-12-07T13:34:57Z",
+   "link": "https://www.webtekno.com/openai-yillik-geliri-belli-oldu-h230080.html",
+   "ozet": "OpenAI'ın yıllıklandırılmış geliri 50 milyar dolarda sabit kalmış durumda.",
+   "gorsel": "https://imgrosetta.webtekno.com/file/700162/700162-640xauto.jpg"
+  },
   {
    "baslik": "OpenAI'ın gelir artışı yavaşladı: Yıllıklandırılmış gelir 50 milyar dolarda kaldı",
    "kaynak": "Webrazzi",
@@ -107,6 +161,15 @@
    "gorsel": "https://cdn.webrazzi.com/uploads/2024/10/tsmc-kapak-212.jpg"
   },
   {
+   "baslik": "Harness Adapters for All, Now!",
+   "kaynak": "Hugging Face",
+   "dil": "en",
+   "tarih": "2026-12-07T00:00:00Z",
+   "link": "https://huggingface.co/blog/harness-adapters-for-all",
+   "ozet": "",
+   "gorsel": "https://huggingface.co/blog/assets/harness-adapters-for-all/thumbnail.png"
+  },
+  {
    "baslik": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
    "kaynak": "OpenAI",
    "dil": "en",
@@ -141,51 +204,6 @@
    "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
    "ozet": "",
    "gorsel": "https://cdn-uploads.huggingface.co/production/uploads/68aea9113e6515ab6246bc1a/qlHcLMa3T031GlcmUkMbY.png"
-  },
-  {
-   "baslik": "GTA 6'da Yarış Kazanmanın Çok Basit Bir Yolu Keşfedildi",
-   "kaynak": "Webtekno",
-   "dil": "tr",
-   "tarih": "2026-12-04T15:07:00Z",
-   "link": "https://www.webtekno.com/gta-6-yaris-kazanma-taktigi-h229990.html",
-   "ozet": "GTA 6'nın saldırgan yapay zeka sürücüleriyle başı dertte olan oyuncular, yarış kazanmanın ters köşe bir yolunu buldu.",
-   "gorsel": "https://imgrosetta.webtekno.com/file/700021/700021-640xauto.jpg"
-  },
-  {
-   "baslik": "Vardır Bir Bildikleri: Nokia’dan Tokat Gibi Yapay Zeka Raporu",
-   "kaynak": "Webtekno",
-   "dil": "tr",
-   "tarih": "2026-12-04T15:06:38Z",
-   "link": "https://www.webtekno.com/nokia-yapay-zeka-raporu-siber-saldiri-h229988.html",
-   "ozet": "Nokia'nın yeni Tehdit İstihbaratı Raporu, siber saldırılarda yapay zekanın öne çıkışını küresel telekom ağları üzerinden somut verilerle ortaya koyuyor.",
-   "gorsel": "https://imgrosetta.webtekno.com/file/700009/700009-640xauto.jpg"
-  },
-  {
-   "baslik": "Bill Gates: \"Yapay Zekâ İnsan Zihninin Yerini Alacak, Önlem Almak Zorundayız\"",
-   "kaynak": "Webtekno",
-   "dil": "tr",
-   "tarih": "2026-12-04T15:05:46Z",
-   "link": "https://www.webtekno.com/bill-gates-yapay-zeka-bilissel-donusum-uyarisi-h230026.html",
-   "ozet": "Bill Gates'e göre yapay zekâ, insan bilişinin yerini alarak tarihteki bütün teknolojik kırılmalardan ayrılıyor.",
-   "gorsel": "https://imgrosetta.webtekno.com/file/700112/700112-640xauto.jpg"
-  },
-  {
-   "baslik": "Google, Yapay Zekâyla 3D Oyun Yapmayı Sağlayan Pillowfort Aracını Tanıttı",
-   "kaynak": "Webtekno",
-   "dil": "tr",
-   "tarih": "2026-12-04T15:04:43Z",
-   "link": "https://www.webtekno.com/google-3d-oyun-yapmayi-saglayan-pillowfort-aracini-tanitti-h230017.html",
-   "ozet": "Google'ın Gemini 4 destekli yeni yapay zekâ aracı Pillowfort, ekran çizimleri ve metin komutlarıyla 2B ve 3B oyunlar geliştirmenizi sağlıyor.",
-   "gorsel": "https://imgrosetta.webtekno.com/file/700087/700087-640xauto.jpg"
-  },
-  {
-   "baslik": "Meta Yakında İlk Akıllı Telefonunu Tanıtabilir: Muse Yapay Zekâsıyla Çalışacak!",
-   "kaynak": "Webtekno",
-   "dil": "tr",
-   "tarih": "2026-12-04T15:03:51Z",
-   "link": "https://www.webtekno.com/meta-yakinda-ilk-akilli-telefonunu-tanitabilir-h230011.html",
-   "ozet": "Meta CTO’su Andrew Bosworth, yapay zekâ asistanı Muse’u merkeze alan akıllı telefon benzeri yeni donanım planlarına yeşil ışık yaktı.",
-   "gorsel": "https://imgrosetta.webtekno.com/file/700073/700073-640xauto.jpg"
   },
   {
    "baslik": "Yapay Zeka Gündemi #71",
@@ -312,15 +330,6 @@
    "link": "https://openai.com/index/how-we-measure-alignment",
    "ozet": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing.",
    "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/4ZS0o1ptFdm4gcLSp43XqE/adba41479316613ef5e7f5dc0c80d873/how-we-measure-alignment-social.png?w=1600&h=900&fit=fill"
-  },
-  {
-   "baslik": "Yapay zeka şirketi Discovery Loop, 1,2 milyar dolar tohum yatırım aldı",
-   "kaynak": "Webrazzi",
-   "dil": "tr",
-   "tarih": "2026-12-03T12:00:00Z",
-   "link": "https://webrazzi.com/2026/12/03/yapay-zeka-sirketi-discovery-loop-1-2-milyar-dolar-tohum-yatirim-aldi/",
-   "ozet": "",
-   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/discoveryloop-kapak-647.png"
   },
   {
    "baslik": "Pillsbury is rethinking access to its collective legal knowledge",
@@ -501,15 +510,6 @@
    "link": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
    "ozet": "",
    "gorsel": "https://cdn-uploads.huggingface.co/production/uploads/65a519cac0e637bd9cfb98e2/Vc6p03K7pfy_Lymy4tDGc.jpeg"
-  },
-  {
-   "baslik": "Evaluating agents entirely on the Hub",
-   "kaynak": "Hugging Face",
-   "dil": "en",
-   "tarih": "2026-11-28T00:00:00Z",
-   "link": "https://huggingface.co/blog/agent-evals-on-the-hub",
-   "ozet": "",
-   "gorsel": "https://huggingface.co/blog/assets/agent-evals-on-the-hub/thumbnail.png"
   },
   {
    "baslik": "Samsung, Galaxy AI için gizli bulut hazırlıyor",
@@ -735,15 +735,6 @@
    "link": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/",
    "ozet": "Tasks in Gemini is now free of charge in six countries, with new features starting in the U.S.",
    "gorsel": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Hero_2784_x_1566.max-600x600.format-webp.webp"
-  },
-  {
-   "baslik": "New Ask Maps features to help with holiday travel and prep",
-   "kaynak": "Google AI / Gemini",
-   "dil": "en",
-   "tarih": "2026-11-16T14:00:00Z",
-   "link": "https://blog.google/products-and-platforms/products/maps/ask-maps-holiday-travel-features-2026/",
-   "ozet": "Plan holiday road trips, get route tips, find local appointments, and search your saved lists with new Ask Maps features.",
-   "gorsel": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Ask_Maps_November_herosocial.max-600x600.format-webp.webp"
   },
   {
    "baslik": "Introducing Gemini 4 Hydrogen",
