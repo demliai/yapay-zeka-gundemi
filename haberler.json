@@ -1,5 +1,5 @@
 {
- "guncellendi": "2026-12-08T18:25:52Z",
+ "guncellendi": "2026-12-09T05:45:29Z",
  "kaynak_durumu": [
   {
    "kaynak": "Anthropic",
@@ -43,6 +43,24 @@
   }
  ],
  "haberler": [
+  {
+   "baslik": "SPECTER3: Embeddings for scientific search and patent retrieval",
+   "kaynak": "Hugging Face",
+   "dil": "en",
+   "tarih": "2026-12-08T20:06:21Z",
+   "link": "https://huggingface.co/blog/allenai/specter3",
+   "ozet": "",
+   "gorsel": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/UVYoZDibbfOsHTn8i1wGv.png"
+  },
+  {
+   "baslik": "Scaling a coordinated response to critical vulnerabilities",
+   "kaynak": "OpenAI",
+   "dil": "en",
+   "tarih": "2026-12-08T18:00:00Z",
+   "link": "https://openai.com/index/vulnerability-response-with-ai",
+   "ozet": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+   "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/3CVU88rLjMFTtBOWozIHvQ/1b46d9532542cbe2c7d68a33cef7df8c/vulnerability-response-with-ai-social.png?w=1600&h=900&fit=fill"
+  },
   {
    "baslik": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
    "kaynak": "Google AI / Gemini",
@@ -150,6 +168,15 @@
    "link": "https://www.webtekno.com/reddit-yapay-zeka-destekli-yas-dogrulama-sistemi-geliyor-h230167.html",
    "ozet": "Reddit, 13-17 yaş arası kullanıcıları korumak amacıyla gönderi ve hesap verilerini analiz eden yapay zekâ destekli yaş tespitini devreye aldı.",
    "gorsel": "https://imgrosetta.webtekno.com/file/700384/700384-640xauto.jpg"
+  },
+  {
+   "baslik": "Perplexity builds and secures AI search with Codex and Daybreak",
+   "kaynak": "OpenAI",
+   "dil": "en",
+   "tarih": "2026-12-08T08:00:00Z",
+   "link": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+   "ozet": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+   "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/wGvW7AaxivnlRvLvZU7CE/146fd791b18b52b67dbb0a3692357a72/square.png?w=1600&h=900&fit=fill"
   },
   {
    "baslik": "Nvidia, Microsoft ve OpenAI, yapay zeka ajanlarının birlikte çalışabilmesi için güçlerini birleştirdi",
@@ -350,15 +377,6 @@
    "gorsel": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AI_Recap_November_hero.max-600x600.format-webp.webp"
   },
   {
-   "baslik": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-   "kaynak": "Hugging Face",
-   "dil": "en",
-   "tarih": "2026-12-03T15:55:32Z",
-   "link": "https://huggingface.co/blog/allenai/molmo3",
-   "ozet": "",
-   "gorsel": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/mpLewATi6p_otMCAqA1eR.png"
-  },
-  {
    "baslik": "Intuit and OpenAI build NightFalcon to secure complex workflows",
    "kaynak": "OpenAI",
    "dil": "en",
@@ -440,15 +458,6 @@
    "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/4i5JSEfHzmpKdlymmK1xpy/956a70024fcb0287d1a456f6718c8625/Post-quantum-cryptography-floral-SEO.png?w=1600&h=900&fit=fill"
   },
   {
-   "baslik": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-   "kaynak": "OpenAI",
-   "dil": "en",
-   "tarih": "2026-12-02T01:05:00Z",
-   "link": "https://openai.com/index/expanding-our-salesforce-partnership",
-   "ozet": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
-   "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/17cVvR9c9ngp0cAHLQkWQW/51d77b4b54aca84dcbc0e8b4f41c111d/openai-salesforce-partnership-social.png?w=1600&h=900&fit=fill"
-  },
-  {
    "baslik": "Joint statement on transition to post-quantum cryptography",
    "kaynak": "Anthropic",
    "dil": "en",
@@ -456,15 +465,6 @@
    "link": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
    "ozet": "",
    "gorsel": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg"
-  },
-  {
-   "baslik": "How GoDaddy brings OpenAI Daybreak into everyday security work",
-   "kaynak": "OpenAI",
-   "dil": "en",
-   "tarih": "2026-12-02T00:00:00Z",
-   "link": "https://openai.com/business/customer-stories/godaddy",
-   "ozet": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
-   "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/49alAjopOl34PzTn0GIOM5/971425960e00216d7f99e56ed24f5c2c/GoDaddy-SEO-1920x1080.png?w=1600&h=900&fit=fill"
   },
   {
    "baslik": "Voice Code Bench joins the Open ASR Leaderboard",
