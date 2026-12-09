@@ -1,5 +1,5 @@
 {
- "guncellendi": "2026-12-09T05:45:29Z",
+ "guncellendi": "2026-12-09T20:58:21Z",
  "kaynak_durumu": [
   {
    "kaynak": "Anthropic",
@@ -43,6 +43,132 @@
   }
  ],
  "haberler": [
+  {
+   "baslik": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+   "kaynak": "Hugging Face",
+   "dil": "en",
+   "tarih": "2026-12-09T19:14:53Z",
+   "link": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+   "ozet": "",
+   "gorsel": "https://cdn-uploads.huggingface.co/production/uploads/6a725daa5ca641a21ab61956/xwsPBv6EmWbRSZIAiZMyB.png"
+  },
+  {
+   "baslik": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+   "kaynak": "OpenAI",
+   "dil": "en",
+   "tarih": "2026-12-09T18:00:00Z",
+   "link": "https://openai.com/index/violence-interventions-in-chatgpt",
+   "ozet": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+   "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/6DVsyPAAqIbAIekonBYrY7/c3feed6f527e0580b14a9b3c8061d0b7/violence-interventions-in-chatgpt-social.png?w=1600&h=900&fit=fill"
+  },
+  {
+   "baslik": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+   "kaynak": "Hugging Face",
+   "dil": "en",
+   "tarih": "2026-12-09T17:04:49Z",
+   "link": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+   "ozet": "",
+   "gorsel": "https://cdn-uploads.huggingface.co/production/uploads/649d9ad1500fd8d51a675a93/bU3HqSuURgkn_11rg9haM.png"
+  },
+  {
+   "baslik": "We’re co-designing an AI research assistant for policymakers.",
+   "kaynak": "Google AI / Gemini",
+   "dil": "en",
+   "tarih": "2026-12-09T17:00:00Z",
+   "link": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+   "ozet": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa.",
+   "gorsel": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/01_Body_Photo_-_Policy_Compass_.max-600x600.format-webp.webp"
+  },
+  {
+   "baslik": "How Mazda and OpenAI are rethinking automotive design with Astra",
+   "kaynak": "OpenAI",
+   "dil": "en",
+   "tarih": "2026-12-09T16:00:00Z",
+   "link": "https://openai.com/index/mazda-openai-automotive-design-astra",
+   "ozet": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+   "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/1bnaBYCERiCxW37ZXdSIFr/77e342c3a6ef97573d2b02a24a586029/mazda-openai-automotive-design-astra-social.png?w=1600&h=900&fit=fill"
+  },
+  {
+   "baslik": "Google Meet’e Beklenen Türkçe Desteği Geldi: Toplantıda Not Alma Derdi Bitiyor!",
+   "kaynak": "Webtekno",
+   "dil": "tr",
+   "tarih": "2026-12-09T13:29:50Z",
+   "link": "https://www.webtekno.com/google-meet-turkce-dil-destegi-h230326.html",
+   "ozet": "Google Meet’in toplantıları otomatik özetleyen ve yazıya döken yapay zeka araçları nihayet Türkçe dil desteği kazandı.",
+   "gorsel": "https://imgrosetta.webtekno.com/file/701167/701167-640xauto.jpg"
+  },
+  {
+   "baslik": "Robotik Kollu Yeni Apple HomeView Geliyor: İşte Çıkış Tarihi ve Özellikleri!",
+   "kaynak": "Webtekno",
+   "dil": "tr",
+   "tarih": "2026-12-09T12:30:35Z",
+   "link": "https://www.webtekno.com/robotik-kollu-yeni-apple-homeview-geliyor-h230320.html",
+   "ozet": "Apple, 360 derece dönebilen hareketli robotik kola ve 9 inç ekrana sahip yeni yapay zekâ destekli HomeView modelini 2027 yılında satışa sunmayı planlıyor.",
+   "gorsel": "https://imgrosetta.webtekno.com/file/700709/700709-640xauto.jpg"
+  },
+  {
+   "baslik": "Mecka, 1,4 milyar dolar değerleme üzerinden 126 milyon dolar yatırım aldı",
+   "kaynak": "Webrazzi",
+   "dil": "tr",
+   "tarih": "2026-12-09T12:30:00Z",
+   "link": "https://webrazzi.com/2026/12/09/mecka-14-milyar-dolar-degerleme-uzerinden-126-milyon-dolar-yatirim-aldi/",
+   "ozet": "Robotların eğitilmesi için gerçek dünya verileri toplayan Mecka, 126 milyon dolar yatırım aldı.",
+   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/mecka-kapak-2-988.png"
+  },
+  {
+   "baslik": "Google'ın Ana Sayfa Tasarımı Yıllar Sonra Değişti (E Gemini Olmuş Bu?)",
+   "kaynak": "Webtekno",
+   "dil": "tr",
+   "tarih": "2026-12-09T11:33:51Z",
+   "link": "https://www.webtekno.com/google-ana-sayfa-tasarimi-yillar-sonra-degisti-h230314.html",
+   "ozet": "Google, masaüstü ana sayfasındaki klasik arama düğmesini kaldırarak yerine Gemini destekli yapay zekâ kısayolları ve sohbet çubuğu ekledi.",
+   "gorsel": "https://imgrosetta.webtekno.com/file/700705/700705-640xauto.jpg"
+  },
+  {
+   "baslik": "Canva, yeni yapay zeka asistanı Cora'yı kullanıma sundu",
+   "kaynak": "Webrazzi",
+   "dil": "tr",
+   "tarih": "2026-12-09T10:30:00Z",
+   "link": "https://webrazzi.com/2026/12/09/canva-yeni-yapay-zeka-asistani-cora-yi-kullanima-sundu/",
+   "ozet": "Canva, tasarım süreçlerini tek bir yapay zeka asistanı üzerinden yönetmeyi sağlayan yeni ürünü Cora'yı kullanıma sunuyor.",
+   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/cora-kapak-yeni-892.png"
+  },
+  {
+   "baslik": "Google'dan görselleri katmanlara ayırabilen yeni görsel üretim modeli: Nano Banana 3",
+   "kaynak": "Webrazzi",
+   "dil": "tr",
+   "tarih": "2026-12-09T06:55:33Z",
+   "link": "https://webrazzi.com/2026/12/09/googledan-gorselleri-katmanlara-ayirabilen-yeni-gorsel-uretim-modeli-nano-banana-3/",
+   "ozet": "Google, görsel üretim modeli Nano Banana’nın üçüncü sürümünü duyurdu.",
+   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/nano-banana-3-800.png"
+  },
+  {
+   "baslik": "\"Hafıza Doldu\" Derdi Bitiyor: WhatsApp’a Telefon Hafızasını Rahatlatacak Yapay Zekâ Özelliği Geliyor",
+   "kaynak": "Webtekno",
+   "dil": "tr",
+   "tarih": "2026-12-09T06:46:04Z",
+   "link": "https://www.webtekno.com/whatsapp-yapay-zeka-depolama-alani-temizleme-h230251.html",
+   "ozet": "WhatsApp, telefon hafızasını şişiren gereksiz medya dosyalarından kurtulmanızı sağlayacak yeni bir yapay zekâ aracını test ediyor.",
+   "gorsel": "https://imgrosetta.webtekno.com/file/700621/700621-640xauto.jpg"
+  },
+  {
+   "baslik": "Nothing, yapay zeka destekli not alabilen kablosuz kulaklığı Ear (note)'u tanıttı",
+   "kaynak": "Webrazzi",
+   "dil": "tr",
+   "tarih": "2026-12-09T06:30:00Z",
+   "link": "https://webrazzi.com/2026/12/09/nothing-yapay-zeka-destekli-not-alabilen-kablosuz-kulakligi-ear-noteu-tanitti/",
+   "ozet": "Akıllı telefonları ve kablosuz kulaklıklarıyla tanınan Nothing, yapay zeka destekli üretkenlik araçları pazarına adım attı.",
+   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/nothing-ear-note-833.png"
+  },
+  {
+   "baslik": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+   "kaynak": "Hugging Face",
+   "dil": "en",
+   "tarih": "2026-12-09T00:00:00Z",
+   "link": "https://huggingface.co/blog/recall-eval",
+   "ozet": "",
+   "gorsel": "https://huggingface.co/blog/assets/recall-eval/thumbnail.jpg"
+  },
   {
    "baslik": "SPECTER3: Embeddings for scientific search and patent retrieval",
    "kaynak": "Hugging Face",
@@ -161,15 +287,6 @@
    "gorsel": "https://cdn.webrazzi.com/uploads/2026/10/muse-kapak-43.png"
   },
   {
-   "baslik": "Reddit'e Yapay Zekâ Destekli Yaş Doğrulama Sistemi Geliyor: Nasıl Çalışacak?",
-   "kaynak": "Webtekno",
-   "dil": "tr",
-   "tarih": "2026-12-08T09:47:15Z",
-   "link": "https://www.webtekno.com/reddit-yapay-zeka-destekli-yas-dogrulama-sistemi-geliyor-h230167.html",
-   "ozet": "Reddit, 13-17 yaş arası kullanıcıları korumak amacıyla gönderi ve hesap verilerini analiz eden yapay zekâ destekli yaş tespitini devreye aldı.",
-   "gorsel": "https://imgrosetta.webtekno.com/file/700384/700384-640xauto.jpg"
-  },
-  {
    "baslik": "Perplexity builds and secures AI search with Codex and Daybreak",
    "kaynak": "OpenAI",
    "dil": "en",
@@ -215,33 +332,6 @@
    "gorsel": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Kaggle_Technical-Overlay_Benchm.max-600x600.format-webp.webp"
   },
   {
-   "baslik": "ChatGPT’nin Yeni Mobil Arayüzü Tepki Çekiyor: \"Sanki Farklı Bir Uygulama Kullanmaya Başladım\"",
-   "kaynak": "Webtekno",
-   "dil": "tr",
-   "tarih": "2026-12-07T15:21:02Z",
-   "link": "https://www.webtekno.com/chatgpt-yeni-mobil-arayuzu-tepki-cekiyor-h230137.html",
-   "ozet": "OpenAI'ın yenilenen ChatGPT mobil arayüzü karmaşıklaşan menüleri, kısıtlanan özelleştirme seçenekleri ve yazılım hatalarıyla tepki toplamaya başladı.",
-   "gorsel": "https://imgrosetta.webtekno.com/file/700291/700291-640xauto.jpg"
-  },
-  {
-   "baslik": "OpenAI’ın Baş Bilim İnsanından Uyarı: \"Yapay Zekâ Gelişimine Sınır Koymalıyız\"",
-   "kaynak": "Webtekno",
-   "dil": "tr",
-   "tarih": "2026-12-07T15:20:51Z",
-   "link": "https://www.webtekno.com/openai-bas-bilim-insanindan-uyari-h230131.html",
-   "ozet": "OpenAI baş bilim insanı Jakub Pachocki, kontrolsüz yapay zekâ yarışını durdurmak için şirketlerin ortak bir gelişim sınırı belirlemesi gerektiğini belirtti.",
-   "gorsel": "https://imgrosetta.webtekno.com/file/700285/700285-640xauto.jpg"
-  },
-  {
-   "baslik": "GTA 6'nın PC Sürümü Torrent Sitelerine Düştü: 100 Bini Aşkın Kişi İndirdi!",
-   "kaynak": "Webtekno",
-   "dil": "tr",
-   "tarih": "2026-12-07T14:52:40Z",
-   "link": "https://www.webtekno.com/gta-6-pc-surumu-torrent-sitelerine-dustu-h230119.html",
-   "ozet": "Sızdırılan GTA 6 dosyaları yapay zekâ ile PC'ye uyarlandı ve korsan torrent paketi 24 saatte 100 binden fazla indirildi.",
-   "gorsel": "https://imgrosetta.webtekno.com/file/700261/700261-640xauto.jpg"
-  },
-  {
    "baslik": "Apple, yapay zeka ajanlarına özel bir App Store oluşturmayı değerlendiriyor",
    "kaynak": "Webrazzi",
    "dil": "tr",
@@ -258,42 +348,6 @@
    "link": "https://webrazzi.com/2026/12/07/openai-in-gelir-artisi-yavasladi-yilliklandirilmis-gelir-50-milyar-dolarda-kaldi/",
    "ozet": "OpenAI'ın gelir artışı, yılın son çeyreğinde hız kaybetti.",
    "gorsel": "https://cdn.webrazzi.com/uploads/2025/11/sam-altman-openai-404.png"
-  },
-  {
-   "baslik": "YouTube, tamamen yapay zeka ile üretilen müzikleri abonelik ödemelerinin dışında bırakacak",
-   "kaynak": "Webrazzi",
-   "dil": "tr",
-   "tarih": "2026-12-07T11:30:00Z",
-   "link": "https://webrazzi.com/2026/12/07/youtube-tamamen-yapay-zeka-ile-uretilen-muzikleri-abonelik-odemelerinin-disinda-birakacak/",
-   "ozet": "",
-   "gorsel": "https://cdn.webrazzi.com/uploads/2024/07/youtube-music-425.png"
-  },
-  {
-   "baslik": "OpenAI'ın geliştirdiği yeni cihaz, yapay zeka ajanı Dots'u merkeze alabilir",
-   "kaynak": "Webrazzi",
-   "dil": "tr",
-   "tarih": "2026-12-07T11:00:00Z",
-   "link": "https://webrazzi.com/2026/12/07/openaiin-gelistirdigi-yeni-cihaz-yapay-zeka-ajani-dotsu-merkeze-alabilir/",
-   "ozet": "OpenAI'ın Apple'ın eski tasarım yöneticisi Jony Ive ile birlikte geliştirdiği donanım ürününe ilişkin yeni detaylar ortaya çıktı.",
-   "gorsel": "https://cdn.webrazzi.com/uploads/2026/09/dots-1-723.jpg"
-  },
-  {
-   "baslik": "Vibe-coding girişimi Anything, yapay zeka destekli uygulama geliştirme platformunu kapatıyor",
-   "kaynak": "Webrazzi",
-   "dil": "tr",
-   "tarih": "2026-12-07T09:30:00Z",
-   "link": "https://webrazzi.com/2026/12/07/vibe-coding-girisimi-anything-yapay-zeka-destekli-uygulama-gelistirme-platformunu-kapatiyor/",
-   "ozet": "San Francisco merkezli Anything, yapay zeka destekli uygulama oluşturma platformunu kapatma kararı aldı.",
-   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/anything-kapak-741.png"
-  },
-  {
-   "baslik": "TSMC, Arizona'daki üretim kampüsüne 100 milyar dolar daha yatırım yapacak",
-   "kaynak": "Webrazzi",
-   "dil": "tr",
-   "tarih": "2026-12-07T07:00:00Z",
-   "link": "https://webrazzi.com/2026/12/07/tsmc-arizona-daki-uretim-kampusune-100-milyar-dolar-daha-yatirim-yapacak/",
-   "ozet": "Dünyanın en büyük gelişmiş çip üreticisi TSMC, ABD'deki üretim kapasitesini genişletmek için Arizona'ya 100 milyar dolar daha yatırım yapacağını açıkladı.",
-   "gorsel": "https://cdn.webrazzi.com/uploads/2024/10/tsmc-kapak-212.jpg"
   },
   {
    "baslik": "Harness Adapters for All, Now!",
@@ -431,15 +485,6 @@
    "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/6OmckQSE6VeSswlbPSOkbg/755013556a6364910570cbdf1f3ea5fd/the-demand-for-frontier-intelligence-cover.png?w=1600&h=900&fit=fill"
   },
   {
-   "baslik": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-   "kaynak": "OpenAI",
-   "dil": "en",
-   "tarih": "2026-12-02T20:00:00Z",
-   "link": "https://openai.com/business/customer-stories/leave-a-nest",
-   "ozet": "The day before a seminar, George Yoshida’s dot spotted an outdated slide.",
-   "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/CAjwnGJWxQUNX7WtcAUCF/9910cec342fd6396fd1b19cdd28371c6/leave-a-nest-knowledge-seo.png?w=1600&h=900&fit=fill"
-  },
-  {
    "baslik": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
    "kaynak": "Hugging Face",
    "dil": "en",
@@ -447,15 +492,6 @@
    "link": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
    "ozet": "",
    "gorsel": "https://cdn-uploads.huggingface.co/production/uploads/64e7ac350c47bf287ca307ef/pcji9hpt2j-SvIv8MLOPS.png"
-  },
-  {
-   "baslik": "Joint statement on transition to post-quantum cryptography",
-   "kaynak": "OpenAI",
-   "dil": "en",
-   "tarih": "2026-12-02T08:00:00Z",
-   "link": "https://openai.com/index/joint-statement-post-quantum-cryptography",
-   "ozet": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S.",
-   "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/4i5JSEfHzmpKdlymmK1xpy/956a70024fcb0287d1a456f6718c8625/Post-quantum-cryptography-floral-SEO.png?w=1600&h=900&fit=fill"
   },
   {
    "baslik": "Joint statement on transition to post-quantum cryptography",
@@ -494,15 +530,6 @@
    "gorsel": "https://lh3.googleusercontent.com/ekkQ6Btl85pQ3igeIjWSa4QxXw_zZDmP_UCzT1wPNQvevAb7eyrgl2BEeUK31HvN0ElX1H8kiDADcz26CslS_kvoa3t30JLB9fGhxL3eOk5wQ7pV3g=w528-h297-n-nu-rw-lo"
   },
   {
-   "baslik": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
-   "kaynak": "Hugging Face",
-   "dil": "en",
-   "tarih": "2026-12-01T15:50:26Z",
-   "link": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
-   "ozet": "",
-   "gorsel": "https://cdn-uploads.huggingface.co/production/uploads/648aad9d4b0743d63f8b4c7f/OFJ9xeeZWJLjyj_G7Gh2e.png"
-  },
-  {
    "baslik": "State of Open Source on Hugging Face: Fall 2026",
    "kaynak": "Hugging Face",
    "dil": "en",
@@ -521,15 +548,6 @@
    "gorsel": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Varun_Antigravity_Hero_2784x156.max-600x600.format-webp.webp"
   },
   {
-   "baslik": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
-   "kaynak": "Hugging Face",
-   "dil": "en",
-   "tarih": "2026-11-30T15:10:01Z",
-   "link": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
-   "ozet": "",
-   "gorsel": "https://cdn-uploads.huggingface.co/production/uploads/63c64fdd77caf00391006211/w26nJ_bJx4XwNsIpoSSLJ.png"
-  },
-  {
    "baslik": "We're rolling out a new model training control for Search Services History.",
    "kaynak": "Google AI / Gemini",
    "dil": "en",
@@ -537,15 +555,6 @@
    "link": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
    "ozet": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history.",
    "gorsel": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Search_Control_social.max-600x600.format-webp.webp"
-  },
-  {
-   "baslik": "AutoFA: Towards Targeted AI Improvement",
-   "kaynak": "Hugging Face",
-   "dil": "en",
-   "tarih": "2026-11-30T13:56:10Z",
-   "link": "https://huggingface.co/blog/nvidia/autofa",
-   "ozet": "",
-   "gorsel": "https://cdn-uploads.huggingface.co/production/uploads/69aab74c580c07b8490490b2/dWTfDZquH-ILNmu-ysmu3.png"
   },
   {
    "baslik": "Samsung, Galaxy AI için gizli bulut hazırlıyor",
@@ -708,15 +717,6 @@
    "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
    "ozet": "Give your agents access to hundreds of tools while using fewer tokens with Tool Retrieval, now in preview in the Gemini API.",
    "gorsel": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Tool_retrieval_hero.max-600x600.format-webp.webp"
-  },
-  {
-   "baslik": "Walter Isaacson on curiosity and creativity in the AI age.",
-   "kaynak": "Google AI / Gemini",
-   "dil": "en",
-   "tarih": "2026-11-19T17:00:00Z",
-   "link": "https://blog.google/innovation-and-ai/technology/ai/dialogues-walter-isaacson/",
-   "ozet": "Walter Isaacson joins Google to discuss how history’s greatest innovators inspire creativity and human judgment in the AI age.",
-   "gorsel": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Dialogues.max-600x600.format-webp.webp"
   },
   {
    "baslik": "Introducing Gemini 4 Neon",
