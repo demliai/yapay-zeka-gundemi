@@ -1,5 +1,5 @@
 {
- "guncellendi": "2026-12-09T20:58:21Z",
+ "guncellendi": "2026-12-10T09:37:23Z",
  "kaynak_durumu": [
   {
    "kaynak": "Anthropic",
@@ -39,10 +39,46 @@
   {
    "kaynak": "Webtekno",
    "durum": "tamam",
-   "haber": 7
+   "haber": 6
   }
  ],
  "haberler": [
+  {
+   "baslik": "ChatGPT Çöktü: Kullanıcılar Erişim Sorunu Yaşıyor!",
+   "kaynak": "Webtekno",
+   "dil": "tr",
+   "tarih": "2026-12-10T09:34:53Z",
+   "link": "https://www.webtekno.com/chatgpt-coktu-kullanicilar-erisim-sorunu-yasiyor-h230389.html",
+   "ozet": "ChatGPT kullanıcıları bugün bazı sohbetlere erişim konusunda sorun yaşadıklarını bildiriyor.",
+   "gorsel": "https://imgrosetta.webtekno.com/file/702385/702385-640xauto.jpg"
+  },
+  {
+   "baslik": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+   "kaynak": "Hugging Face",
+   "dil": "en",
+   "tarih": "2026-12-10T09:18:08Z",
+   "link": "https://huggingface.co/blog/qvac/transcribepsy2",
+   "ozet": "",
+   "gorsel": "https://cdn-uploads.huggingface.co/production/uploads/6468b319b2321e47d3267049/UlkIoHF8utiV_2uPcieKD.gif"
+  },
+  {
+   "baslik": "Yapay zeka agent'ları yarışı: Google minis'i duyurdu, Muse Messenger'a geliyor",
+   "kaynak": "Webrazzi",
+   "dil": "tr",
+   "tarih": "2026-12-10T09:00:00Z",
+   "link": "https://webrazzi.com/2026/12/10/yapay-zeka-agentlari-yarisi-google-minisi-duyurdu-muse-messengera-geliyor/",
+   "ozet": "Google, işletmelere yönelik Gemini agent’ını web ve mobilde dünya genelinde kullanıma açtığını duyurdu.",
+   "gorsel": "https://cdn.webrazzi.com/uploads/2024/05/google-meta-584.png"
+  },
+  {
+   "baslik": "Try your Google AI Ultra plan in eligible coding agents",
+   "kaynak": "Google AI / Gemini",
+   "dil": "en",
+   "tarih": "2026-12-09T22:30:00Z",
+   "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+   "ozet": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
+   "gorsel": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/google-ai-ultra-3p-hero-2784x15.max-600x600.format-webp_EbHudC1.webp"
+  },
   {
    "baslik": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
    "kaynak": "Hugging Face",
@@ -132,6 +168,15 @@
    "link": "https://webrazzi.com/2026/12/09/canva-yeni-yapay-zeka-asistani-cora-yi-kullanima-sundu/",
    "ozet": "Canva, tasarım süreçlerini tek bir yapay zeka asistanı üzerinden yönetmeyi sağlayan yeni ürünü Cora'yı kullanıma sunuyor.",
    "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/cora-kapak-yeni-892.png"
+  },
+  {
+   "baslik": "How much water and electricity does AI use?",
+   "kaynak": "OpenAI",
+   "dil": "en",
+   "tarih": "2026-12-09T09:00:00Z",
+   "link": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+   "ozet": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries.",
+   "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/7Aae6wokZ2a4HDnvg2n2sD/a3684220c0b37e946e680650fa819426/how-much-water-and-electricity-does-ai-use-social.png?w=1600&h=900&fit=fill"
   },
   {
    "baslik": "Google'dan görselleri katmanlara ayırabilen yeni görsel üretim modeli: Nano Banana 3",
@@ -233,24 +278,6 @@
    "gorsel": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana__blog-header__light__16-9.width-1300.png"
   },
   {
-   "baslik": "iOS 27.3 Güncellemesinin Çıkış Tarihi Belli Oldu: iPhone’lara Yeni Yapay Zekâ Özellikleri Geliyor",
-   "kaynak": "Webtekno",
-   "dil": "tr",
-   "tarih": "2026-12-08T13:37:36Z",
-   "link": "https://www.webtekno.com/ios-27-3-cikis-tarihi-yeni-yapay-zeka-ozellikleri-h230200.html",
-   "ozet": "Apple, iOS 27.3’ün son test sürümünü geliştiricilere açtı.",
-   "gorsel": "https://imgrosetta.webtekno.com/file/700486/700486-640xauto.jpg"
-  },
-  {
-   "baslik": "Instagram, Genç Hesaplarına Yeni Bir Özellik Geliyor: İçerik Akışı Düzenlenebilecek!",
-   "kaynak": "Webtekno",
-   "dil": "tr",
-   "tarih": "2026-12-08T13:37:25Z",
-   "link": "https://www.webtekno.com/instagram-genc-hesaplarina-yeni-bir-ozellik-geliyor-h230209.html",
-   "ozet": "Instagram, ebeveynlere genç hesaplarının Ana Sayfa ve Reels akışlarından önerilen içerikleri kaldırma ve yapay zekâ sohbetlerini yönetme yetkisi verdi.",
-   "gorsel": "https://imgrosetta.webtekno.com/file/700495/700495-640xauto.jpg"
-  },
-  {
    "baslik": "The New York Times, Grok nedeniyle Elon Musk'ın yapay zeka şirketine dava açtı",
    "kaynak": "Webrazzi",
    "dil": "tr",
@@ -339,15 +366,6 @@
    "link": "https://webrazzi.com/2026/12/07/apple-yapay-zeka-ajanlarina-ozel-bir-app-store-olusturmayi-degerlendiriyor/",
    "ozet": "Yapay zeka alanındaki çalışmalarına hız veren Apple, yapay zeka ajanlarını uygulama ekosistemine dahil etmek için yeni bir adım atmaya hazırlanıyor.",
    "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/app-store-siri-783.png"
-  },
-  {
-   "baslik": "OpenAI'ın gelir artışı yavaşladı: Yıllıklandırılmış gelir 50 milyar dolarda kaldı",
-   "kaynak": "Webrazzi",
-   "dil": "tr",
-   "tarih": "2026-12-07T12:30:00Z",
-   "link": "https://webrazzi.com/2026/12/07/openai-in-gelir-artisi-yavasladi-yilliklandirilmis-gelir-50-milyar-dolarda-kaldi/",
-   "ozet": "OpenAI'ın gelir artışı, yılın son çeyreğinde hız kaybetti.",
-   "gorsel": "https://cdn.webrazzi.com/uploads/2025/11/sam-altman-openai-404.png"
   },
   {
    "baslik": "Harness Adapters for All, Now!",
@@ -465,24 +483,6 @@
    "link": "https://openai.com/business/customer-stories/pillsbury",
    "ozet": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
    "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/4X6eOKOY9LAkPWQjZz0PaA/e24a32e0928ab017396904c0f0568c7a/og.png?w=1600&h=900&fit=fill"
-  },
-  {
-   "baslik": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
-   "kaynak": "Hugging Face",
-   "dil": "en",
-   "tarih": "2026-12-03T05:01:31Z",
-   "link": "https://huggingface.co/blog/qvac/visionpsy2-blog",
-   "ozet": "",
-   "gorsel": "https://cdn-uploads.huggingface.co/production/uploads/651ed3351719ac0cec1e8991/SVoG1rAQtaQMihUK_P5RG.gif"
-  },
-  {
-   "baslik": "The demand for frontier intelligence",
-   "kaynak": "OpenAI",
-   "dil": "en",
-   "tarih": "2026-12-02T20:00:00Z",
-   "link": "https://openai.com/index/the-demand-for-frontier-intelligence",
-   "ozet": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
-   "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/6OmckQSE6VeSswlbPSOkbg/755013556a6364910570cbdf1f3ea5fd/the-demand-for-frontier-intelligence-cover.png?w=1600&h=900&fit=fill"
   },
   {
    "baslik": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
@@ -708,15 +708,6 @@
    "link": "https://www.anthropic.com/news/ipo-close",
    "ozet": "Today Anthropic, PBC announced the closing of its initial public offering of an aggregate of 1,127,000,000 shares of its Class A common stock at a public offering price of $83.00…",
    "gorsel": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg"
-  },
-  {
-   "baslik": "Introducing Tool Retrieval in the Gemini API",
-   "kaynak": "Google AI / Gemini",
-   "dil": "en",
-   "tarih": "2026-11-19T18:00:00Z",
-   "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
-   "ozet": "Give your agents access to hundreds of tools while using fewer tokens with Tool Retrieval, now in preview in the Gemini API.",
-   "gorsel": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Tool_retrieval_hero.max-600x600.format-webp.webp"
   },
   {
    "baslik": "Introducing Gemini 4 Neon",
