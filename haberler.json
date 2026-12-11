@@ -1,5 +1,5 @@
 {
- "guncellendi": "2026-12-10T09:37:23Z",
+ "guncellendi": "2026-12-11T05:52:23Z",
  "kaynak_durumu": [
   {
    "kaynak": "Anthropic",
@@ -39,17 +39,206 @@
   {
    "kaynak": "Webtekno",
    "durum": "tamam",
-   "haber": 6
+   "haber": 8
   }
  ],
  "haberler": [
   {
-   "baslik": "ChatGPT Çöktü: Kullanıcılar Erişim Sorunu Yaşıyor!",
+   "baslik": "The Open Data Behind Nemotron Models",
+   "kaynak": "Hugging Face",
+   "dil": "en",
+   "tarih": "2026-12-10T19:15:09Z",
+   "link": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+   "ozet": "",
+   "gorsel": "https://cdn-uploads.huggingface.co/production/uploads/68d2fec8856b85d927e44d32/bYDLlZ7wNENkPPLdi-NfX.png"
+  },
+  {
+   "baslik": "Accurate, robust transcription for real-world audio",
+   "kaynak": "Google DeepMind",
+   "dil": "en",
+   "tarih": "2026-12-10T17:06:40Z",
+   "link": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+   "ozet": "",
+   "gorsel": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_transcribe_bundle__blog-header.width-1300.jpg"
+  },
+  {
+   "baslik": "New updates to SynthID Detector",
+   "kaynak": "Google AI / Gemini",
+   "dil": "en",
+   "tarih": "2026-12-10T17:00:00Z",
+   "link": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+   "ozet": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API.",
+   "gorsel": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SynthID_Detector_-_Content_Cred.max-600x600.format-webp.webp"
+  },
+  {
+   "baslik": "Playground is expanding to more countries and languages around the world.",
+   "kaynak": "Google AI / Gemini",
+   "dil": "en",
+   "tarih": "2026-12-10T17:00:00Z",
+   "link": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+   "ozet": "Google Playground expands to 30+ new countries and 40+ languages.",
+   "gorsel": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/playgroundbanner.max-600x600.format-webp.webp"
+  },
+  {
+   "baslik": "Search Live adds new visual responses for your voice conversations.",
+   "kaynak": "Google AI / Gemini",
+   "dil": "en",
+   "tarih": "2026-12-10T17:00:00Z",
+   "link": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+   "ozet": "Google Search Live now delivers visual responses to support voice conversations.",
+   "gorsel": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SearchLive_socialshare.max-600x600.format-webp.webp"
+  },
+  {
+   "baslik": "Our work with the Farm Bureau to support U.S. farmers",
+   "kaynak": "Google AI / Gemini",
+   "dil": "en",
+   "tarih": "2026-12-10T16:00:00Z",
+   "link": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
+   "ozet": "We’re working with the American Farm Bureau Federation to back rural startups, offer no-cost training, and hear directly from farmers.",
+   "gorsel": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Indiana_Geo.max-600x600.format-webp.webp"
+  },
+  {
+   "baslik": "Training the next Olmo with Google Cloud TPUs",
+   "kaynak": "Hugging Face",
+   "dil": "en",
+   "tarih": "2026-12-10T15:05:52Z",
+   "link": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+   "ozet": "",
+   "gorsel": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/Wk_3rI123oP2lzt2RJjVt.png"
+  },
+  {
+   "baslik": "Investing in San Francisco",
+   "kaynak": "OpenAI",
+   "dil": "en",
+   "tarih": "2026-12-10T15:00:00Z",
+   "link": "https://openai.com/index/investing-in-san-francisco-housing",
+   "ozet": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund.",
+   "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/5jEQZpUot57PqIUPJZOgCH/be3a1a57c4721b9ad05cb7de89fe6d33/investing-in-san-francisco-social.png?w=1600&h=900&fit=fill"
+  },
+  {
+   "baslik": "Time Dergisi, ‘Yılın Kişisini’ Seçti",
    "kaynak": "Webtekno",
    "dil": "tr",
-   "tarih": "2026-12-10T09:34:53Z",
+   "tarih": "2026-12-10T14:48:04Z",
+   "link": "https://www.webtekno.com/time-2026-yilin-insani-anthropic-ceo-dario-amodei-h230438.html",
+   "ozet": "Dünyanın en prestijli yayınlarından TIME dergisi, 2026 Yılın İnsanı unvanını Claude'un geliştiricisi Anthropic'in CEO'su Dario Amodei'ye verdi.",
+   "gorsel": "https://imgrosetta.webtekno.com/file/702541/702541-640xauto.jpg"
+  },
+  {
+   "baslik": "Yapay zeka destekli kurumsal yazılım geliştirme girişimi Hercules, 41 milyon dolar yatırım aldı",
+   "kaynak": "Webrazzi",
+   "dil": "tr",
+   "tarih": "2026-12-10T14:30:00Z",
+   "link": "https://webrazzi.com/2026/12/10/yapay-zeka-destekli-kurumsal-yazilim-gelistirme-girisimi-hercules-41-milyon-dolar-yatirim-aldi/",
+   "ozet": "",
+   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/hercules-kapak-153.png"
+  },
+  {
+   "baslik": "Honoring human rights defenders",
+   "kaynak": "OpenAI",
+   "dil": "en",
+   "tarih": "2026-12-10T14:00:00Z",
+   "link": "https://openai.com/index/honoring-human-rights-defenders",
+   "ozet": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI.",
+   "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/Xdmtv5tdXIocz3bPm5yfj/5edcd08c885e9947fdc6349dfeedd7a9/honoring-human-rights-defenders-social.png?w=1600&h=900&fit=fill"
+  },
+  {
+   "baslik": "Exa, 7 milyar dolar değerleme üzerinden 500 milyon dolar yatırım aldı",
+   "kaynak": "Webrazzi",
+   "dil": "tr",
+   "tarih": "2026-12-10T14:00:00Z",
+   "link": "https://webrazzi.com/2026/12/10/exa-7-milyar-dolar-degerleme-uzerinden-500-milyon-dolar-yatirim-aldi/",
+   "ozet": "Yapay zeka şirketi Exa, 500 milyon dolar yatırım aldı.",
+   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/exa-kapak-264.png"
+  },
+  {
+   "baslik": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+   "kaynak": "Google DeepMind",
+   "dil": "en",
+   "tarih": "2026-12-10T13:59:25Z",
+   "link": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+   "ozet": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
+   "gorsel": "https://lh3.googleusercontent.com/LRLxiEEuPLUDi2M9RN3Q4FlHLiiT5Fkopb62MESMICuaWPtGDEUdUjohML21wO36hzHdNdfTA8vxArYGFdCyhapMLVnrc-hiOB4Eu9Xzs0WsHeIdOaE=w528-h297-n-nu-rw-lo"
+  },
+  {
+   "baslik": "ChatGPT'de Şiddet İçerikli Sohbetler Kesilecek: Israr Eden Hesaplar 24 Saat Kilitlenecek",
+   "kaynak": "Webtekno",
+   "dil": "tr",
+   "tarih": "2026-12-10T13:34:16Z",
+   "link": "https://www.webtekno.com/chatgpt-siddet-sohbet-24-saat-hesap-kilitleme-h230435.html",
+   "ozet": "Yapay zekâdan tehlikeli senaryolar yazmasını isteyip ısrar edenleri artık sadece \"bu konuda yardımcı olamam\" cevabı beklemiyor.",
+   "gorsel": "https://imgrosetta.webtekno.com/file/702535/702535-640xauto.jpg"
+  },
+  {
+   "baslik": "OpenAI, şiddet riskine karşı ChatGPT'de yeni güvenlik önlemlerini devreye alıyor",
+   "kaynak": "Webrazzi",
+   "dil": "tr",
+   "tarih": "2026-12-10T13:00:00Z",
+   "link": "https://webrazzi.com/2026/12/10/openai-siddet-riskine-karsi-chatgptde-yeni-guvenlik-onlemlerini-devreye-aliyor/",
+   "ozet": "OpenAI, ChatGPT üzerinden şiddet riski taşıyan davranışlara daha erken müdahale etmek amacıyla yeni güvenlik önlemleri geliştiriyor.",
+   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/chatgpt-kapak-397.png"
+  },
+  {
+   "baslik": "Additional privacy information for Australian users",
+   "kaynak": "OpenAI",
+   "dil": "en",
+   "tarih": "2026-12-10T12:00:00Z",
+   "link": "https://openai.com/policies/au-privacy-information",
+   "ozet": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+   "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/2ZvnganSbDqeRLZ86SMUZU/897adb4c64135c37304a5999b96f77aa/au-privacy-information-social.png?w=1600&h=900&fit=fill"
+  },
+  {
+   "baslik": "OpenAI, yapay zeka ajanı Dots'un kullanıcılar adına telefon görüşmeleri yapmasını test ediyor",
+   "kaynak": "Webrazzi",
+   "dil": "tr",
+   "tarih": "2026-12-10T12:00:00Z",
+   "link": "https://webrazzi.com/2026/12/10/openai-yapay-zeka-ajani-dots-un-kullanicilar-adina-telefon-gorusmeleri-yapmasini-test-ediyor/",
+   "ozet": "OpenAI, kişisel yapay zeka ajanı Dots'un yeteneklerini genişletmeye devam ediyor.",
+   "gorsel": "https://cdn.webrazzi.com/uploads/2026/09/dots-1-723.jpg"
+  },
+  {
+   "baslik": "Microsoft Uyardı: Yapay Zekâlar İnsanların Anlayamadığı Bir Dil Geliştiriyor",
+   "kaynak": "Webtekno",
+   "dil": "tr",
+   "tarih": "2026-12-10T11:23:33Z",
+   "link": "https://www.webtekno.com/microsoft-uyardi-yapay-zekalar-insanlarin-anlayamadigi-dil-gelistiriyor-h230398.html",
+   "ozet": "Teknoloji devleri arasındaki rekabet hız kesmeden sürerken, yapay zekâ güvenliğine dair bugüne kadarki en sert uyarı Microsoft'tan geldi.",
+   "gorsel": "https://imgrosetta.webtekno.com/file/702397/702397-640xauto.jpg"
+  },
+  {
+   "baslik": "Nvidia CEO’su Jensen Huang’ın Maaşı ‘1 Dolara’ Düşürüldü",
+   "kaynak": "Webtekno",
+   "dil": "tr",
+   "tarih": "2026-12-10T11:21:58Z",
+   "link": "https://www.webtekno.com/nvidia-ceo-jensen-huang-maasi-1-dolara-dusuruldu-h230380.html",
+   "ozet": "Yapay zekâ devini sarsan ilişki skandalının ardından görevine dönen Nvidia CEO'su Jensen Huang, 2028 mali yılının sonuna kadar yıllık yalnızca 1 dolar temel maaş alacak.",
+   "gorsel": "https://imgrosetta.webtekno.com/file/702364/702364-640xauto.jpg"
+  },
+  {
+   "baslik": "ChatGPT, 2026'da da ABD'de en çok indirilen ücretsiz iPhone uygulaması oldu",
+   "kaynak": "Webrazzi",
+   "dil": "tr",
+   "tarih": "2026-12-10T11:00:00Z",
+   "link": "https://webrazzi.com/2026/12/10/chatgpt-2026-da-da-abd-de-en-cok-indirilen-ucretsiz-iphone-uygulamasi-oldu/",
+   "ozet": "Apple, geçtiğimiz hafta 2026 App Store Ödülleri'nin kazananlarını açıklamasının ardından yılın en çok indirilen uygulama ve oyunlarını paylaştı.",
+   "gorsel": "https://cdn.webrazzi.com/uploads/2025/11/chatgpt-kapak-1-728.png"
+  },
+  {
+   "baslik": "Nvidia, CEO'su Jensen Huang'ın yıllık maaşını 1 dolara düşürdü",
+   "kaynak": "Webrazzi",
+   "dil": "tr",
+   "tarih": "2026-12-10T10:00:00Z",
+   "link": "https://webrazzi.com/2026/12/10/nvidia-ceosu-jensen-huangin-yillik-maasini-1-dolara-dusurdu/",
+   "ozet": "Son dönemde Çin'e yönelik çip ihracatı ve CEO'su Jensen Huang hakkındaki iddialarla gündeme gelen Nvidia, üst düzey yöneticilerinin ücretlendirme politikalarında değişikliğe gitti.",
+   "gorsel": "https://cdn.webrazzi.com/uploads/2025/03/jensen-huang-965.png"
+  },
+  {
+   "baslik": "ChatGPT Çöktü mü?",
+   "kaynak": "Webtekno",
+   "dil": "tr",
+   "tarih": "2026-12-10T09:36:26Z",
    "link": "https://www.webtekno.com/chatgpt-coktu-kullanicilar-erisim-sorunu-yasiyor-h230389.html",
-   "ozet": "ChatGPT kullanıcıları bugün bazı sohbetlere erişim konusunda sorun yaşadıklarını bildiriyor.",
+   "ozet": "Son dakika... ChatGPT çöktü mü?",
    "gorsel": "https://imgrosetta.webtekno.com/file/702385/702385-640xauto.jpg"
   },
   {
@@ -69,6 +258,51 @@
    "link": "https://webrazzi.com/2026/12/10/yapay-zeka-agentlari-yarisi-google-minisi-duyurdu-muse-messengera-geliyor/",
    "ozet": "Google, işletmelere yönelik Gemini agent’ını web ve mobilde dünya genelinde kullanıma açtığını duyurdu.",
    "gorsel": "https://cdn.webrazzi.com/uploads/2024/05/google-meta-584.png"
+  },
+  {
+   "baslik": "Reconstructing molecular structures with AI",
+   "kaynak": "OpenAI",
+   "dil": "en",
+   "tarih": "2026-12-10T08:00:00Z",
+   "link": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+   "ozet": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks.",
+   "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/5cpdDuGFAF9RnbxGAmqKTr/daaa9e353a4e501bd6f036d2f6834bab/reconstructing-molecular-structures-with-ai-social.png?w=1600&h=900&fit=fill"
+  },
+  {
+   "baslik": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+   "kaynak": "Anthropic",
+   "dil": "en",
+   "tarih": "2026-12-10T00:00:00Z",
+   "link": "https://www.anthropic.com/news/risk-report-updates",
+   "ozet": "We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.",
+   "gorsel": "https://assets.claude.com/b045a1480ff2256200b6f35aa7ed5cf75a3fda97.jpg"
+  },
+  {
+   "baslik": "Phonon TTS now speaks 15 languages",
+   "kaynak": "Hugging Face",
+   "dil": "en",
+   "tarih": "2026-12-10T00:00:00Z",
+   "link": "https://huggingface.co/blog/phonon-15-languages",
+   "ozet": "",
+   "gorsel": "https://huggingface.co/blog/assets/phonon-15-languages/thumbnail.png"
+  },
+  {
+   "baslik": "Accelerating Color’s beta development with open models",
+   "kaynak": "Hugging Face",
+   "dil": "en",
+   "tarih": "2026-12-10T00:00:00Z",
+   "link": "https://huggingface.co/blog/color-speech",
+   "ozet": "",
+   "gorsel": "https://huggingface.co/blog/assets/color-speech/thumbnail.png"
+  },
+  {
+   "baslik": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+   "kaynak": "Hugging Face",
+   "dil": "en",
+   "tarih": "2026-12-10T00:00:00Z",
+   "link": "https://huggingface.co/blog/evaleval-eu-ai-office",
+   "ozet": "",
+   "gorsel": "https://huggingface.co/blog/assets/evaleval-eu-ai-office/thumbnail.png"
   },
   {
    "baslik": "Try your Google AI Ultra plan in eligible coding agents",
@@ -188,15 +422,6 @@
    "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/nano-banana-3-800.png"
   },
   {
-   "baslik": "\"Hafıza Doldu\" Derdi Bitiyor: WhatsApp’a Telefon Hafızasını Rahatlatacak Yapay Zekâ Özelliği Geliyor",
-   "kaynak": "Webtekno",
-   "dil": "tr",
-   "tarih": "2026-12-09T06:46:04Z",
-   "link": "https://www.webtekno.com/whatsapp-yapay-zeka-depolama-alani-temizleme-h230251.html",
-   "ozet": "WhatsApp, telefon hafızasını şişiren gereksiz medya dosyalarından kurtulmanızı sağlayacak yeni bir yapay zekâ aracını test ediyor.",
-   "gorsel": "https://imgrosetta.webtekno.com/file/700621/700621-640xauto.jpg"
-  },
-  {
    "baslik": "Nothing, yapay zeka destekli not alabilen kablosuz kulaklığı Ear (note)'u tanıttı",
    "kaynak": "Webrazzi",
    "dil": "tr",
@@ -213,15 +438,6 @@
    "link": "https://huggingface.co/blog/recall-eval",
    "ozet": "",
    "gorsel": "https://huggingface.co/blog/assets/recall-eval/thumbnail.jpg"
-  },
-  {
-   "baslik": "SPECTER3: Embeddings for scientific search and patent retrieval",
-   "kaynak": "Hugging Face",
-   "dil": "en",
-   "tarih": "2026-12-08T20:06:21Z",
-   "link": "https://huggingface.co/blog/allenai/specter3",
-   "ozet": "",
-   "gorsel": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/UVYoZDibbfOsHTn8i1wGv.png"
   },
   {
    "baslik": "Scaling a coordinated response to critical vulnerabilities",
@@ -251,15 +467,6 @@
    "gorsel": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Trends_and_Holiday_Google_Analy.max-600x600.format-webp.webp"
   },
   {
-   "baslik": "Yapay Zekâ, 3D Mikroskop Görüntülerindeki Eksik Parçaları Tamamlayacak",
-   "kaynak": "Webtekno",
-   "dil": "tr",
-   "tarih": "2026-12-08T14:58:54Z",
-   "link": "https://www.webtekno.com/hucrelerin-icini-3-boyutlu-haritalayan-yapay-zeka-isovem-h230239.html",
-   "ozet": "Bilim insanları, IsoVEM adlı yeni bir yapay zekâ modeli tanıttı.",
-   "gorsel": "https://imgrosetta.webtekno.com/file/700600/700600-640xauto.jpg"
-  },
-  {
    "baslik": "DatologyAI, 1 milyar dolar üzerinden 100 milyon dolar yatırım aldı",
    "kaynak": "Webrazzi",
    "dil": "tr",
@@ -278,42 +485,6 @@
    "gorsel": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana__blog-header__light__16-9.width-1300.png"
   },
   {
-   "baslik": "The New York Times, Grok nedeniyle Elon Musk'ın yapay zeka şirketine dava açtı",
-   "kaynak": "Webrazzi",
-   "dil": "tr",
-   "tarih": "2026-12-08T13:30:00Z",
-   "link": "https://webrazzi.com/2026/12/08/the-new-york-times-grok-nedeniyle-elon-muskin-yapay-zeka-sirketine-dava-acti/",
-   "ozet": "The New York Times, Elon Musk'ın yapay zeka şirketi SpaceX Super Intelligence'a (SpaceXSI), eski adıyla xAI'a, telif hakkı ihlali gerekçesiyle dava açtı.",
-   "gorsel": "https://cdn.webrazzi.com/uploads/2023/12/the-new-york-times-692.png"
-  },
-  {
-   "baslik": "Viktor, 2 milyar dolar değerleme üzerinden 100 milyon dolar yatırım aldı",
-   "kaynak": "Webrazzi",
-   "dil": "tr",
-   "tarih": "2026-12-08T12:30:00Z",
-   "link": "https://webrazzi.com/2026/12/08/viktor-2-milyar-dolar-degerleme-uzerinden-100-milyon-dolar-yatirim-aldi/",
-   "ozet": "Yapay zeka destekli iş süreçleri otomasyonu girişimi Viktor, 100 milyon dolar yatırım aldı.",
-   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/viktor-kapak-yeni-416.png"
-  },
-  {
-   "baslik": "Cohere, ses tanıma modeli Transcribe 2'yi ve 450 milyon parametreli Nano sürümünü tanıttı",
-   "kaynak": "Webrazzi",
-   "dil": "tr",
-   "tarih": "2026-12-08T11:30:00Z",
-   "link": "https://webrazzi.com/2026/12/08/cohere-ses-tanima-modeli-transcribe-2yi-ve-450-milyon-parametreli-nano-surumunu-tanitti/",
-   "ozet": "Kanada merkezli yapay zeka şirketi Cohere, ses kayıtlarını metne dönüştüren yapay zeka modelinin yeni sürümü Transcribe 2'yi ve daha küçük boyutlu Transcribe 2 Nano modelini…",
-   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/transcribe-2-525.png"
-  },
-  {
-   "baslik": "Meta, kişisel yapay zeka agent'ı Muse'u Avrupa Birliği'nde kullanıma sundu",
-   "kaynak": "Webrazzi",
-   "dil": "tr",
-   "tarih": "2026-12-08T10:30:00Z",
-   "link": "https://webrazzi.com/2026/12/08/meta-kisisel-yapay-zeka-agenti-museu-avrupa-birliginde-kullanima-sundu/",
-   "ozet": "Meta, kişisel yapay zeka agent’ı Muse’u 7 Aralık itibarıyla Avrupa Birliği’nde kullanıma sundu.",
-   "gorsel": "https://cdn.webrazzi.com/uploads/2026/10/muse-kapak-43.png"
-  },
-  {
    "baslik": "Perplexity builds and secures AI search with Codex and Daybreak",
    "kaynak": "OpenAI",
    "dil": "en",
@@ -321,15 +492,6 @@
    "link": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
    "ozet": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
    "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/wGvW7AaxivnlRvLvZU7CE/146fd791b18b52b67dbb0a3692357a72/square.png?w=1600&h=900&fit=fill"
-  },
-  {
-   "baslik": "Nvidia, Microsoft ve OpenAI, yapay zeka ajanlarının birlikte çalışabilmesi için güçlerini birleştirdi",
-   "kaynak": "Webrazzi",
-   "dil": "tr",
-   "tarih": "2026-12-08T07:00:00Z",
-   "link": "https://webrazzi.com/2026/12/08/nvidia-microsoft-ve-openai-yapay-zeka-ajanlarinin-birlikte-calisabilmesi-icin-guclerini-birlestirdi/",
-   "ozet": "Nvidia, Microsoft, OpenAI ve üretkenlik platformu Notion, yapay zeka ajanlarının farklı platformlar arasında veri paylaşabilmesini ve birbiriyle uyumlu çalışabilmesini sağlamak…",
-   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/nvidia-notion-759.png"
   },
   {
    "baslik": "Millennium expands access to OpenAI models and expertise",
@@ -357,15 +519,6 @@
    "link": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
    "ozet": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
    "gorsel": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Kaggle_Technical-Overlay_Benchm.max-600x600.format-webp.webp"
-  },
-  {
-   "baslik": "Apple, yapay zeka ajanlarına özel bir App Store oluşturmayı değerlendiriyor",
-   "kaynak": "Webrazzi",
-   "dil": "tr",
-   "tarih": "2026-12-07T14:00:00Z",
-   "link": "https://webrazzi.com/2026/12/07/apple-yapay-zeka-ajanlarina-ozel-bir-app-store-olusturmayi-degerlendiriyor/",
-   "ozet": "Yapay zeka alanındaki çalışmalarına hız veren Apple, yapay zeka ajanlarını uygulama ekosistemine dahil etmek için yeni bir adım atmaya hazırlanıyor.",
-   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/app-store-siri-783.png"
   },
   {
    "baslik": "Harness Adapters for All, Now!",
@@ -413,24 +566,6 @@
    "gorsel": "https://cdn-uploads.huggingface.co/production/uploads/68aea9113e6515ab6246bc1a/qlHcLMa3T031GlcmUkMbY.png"
   },
   {
-   "baslik": "Sierra completes 3 months of work in 2 days with Codex",
-   "kaynak": "OpenAI",
-   "dil": "en",
-   "tarih": "2026-12-04T00:00:00Z",
-   "link": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-   "ozet": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
-   "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/5mpKOX08Mu3GehDy7Tc9Ts/67d3138e9e55851fb909c1ff4a566710/Sierra-SEO-1920.png?w=1600&h=900&fit=fill"
-  },
-  {
-   "baslik": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-   "kaynak": "Hugging Face",
-   "dil": "en",
-   "tarih": "2026-12-04T00:00:00Z",
-   "link": "https://huggingface.co/blog/qwen4",
-   "ozet": "",
-   "gorsel": "https://huggingface.co/blog/assets/qwen4/thumbnail.png"
-  },
-  {
    "baslik": "Introducing mid-conversation instructions in the Gemini API",
    "kaynak": "Google AI / Gemini",
    "dil": "en",
@@ -449,15 +584,6 @@
    "gorsel": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AI_Recap_November_hero.max-600x600.format-webp.webp"
   },
   {
-   "baslik": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-   "kaynak": "OpenAI",
-   "dil": "en",
-   "tarih": "2026-12-03T14:00:00Z",
-   "link": "https://openai.com/business/customer-stories/intuit",
-   "ozet": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
-   "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/2L72uPoBSjK97itM3XrvHr/8c94fd50ce5f79ed125d5791815b46a7/Intuit-NightFalcon-SEO.png?w=1600&h=900&fit=fill"
-  },
-  {
    "baslik": "3 Gemini holiday trends — and prompts to try",
    "kaynak": "Google AI / Gemini",
    "dil": "en",
@@ -467,33 +593,6 @@
    "gorsel": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_Holiday_Trends.max-600x600.format-webp.webp"
   },
   {
-   "baslik": "How we measure alignment",
-   "kaynak": "OpenAI",
-   "dil": "en",
-   "tarih": "2026-12-03T12:00:00Z",
-   "link": "https://openai.com/index/how-we-measure-alignment",
-   "ozet": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing.",
-   "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/4ZS0o1ptFdm4gcLSp43XqE/adba41479316613ef5e7f5dc0c80d873/how-we-measure-alignment-social.png?w=1600&h=900&fit=fill"
-  },
-  {
-   "baslik": "Pillsbury is rethinking access to its collective legal knowledge",
-   "kaynak": "OpenAI",
-   "dil": "en",
-   "tarih": "2026-12-03T08:00:00Z",
-   "link": "https://openai.com/business/customer-stories/pillsbury",
-   "ozet": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
-   "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/4X6eOKOY9LAkPWQjZz0PaA/e24a32e0928ab017396904c0f0568c7a/og.png?w=1600&h=900&fit=fill"
-  },
-  {
-   "baslik": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
-   "kaynak": "Hugging Face",
-   "dil": "en",
-   "tarih": "2026-12-02T15:06:47Z",
-   "link": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
-   "ozet": "",
-   "gorsel": "https://cdn-uploads.huggingface.co/production/uploads/64e7ac350c47bf287ca307ef/pcji9hpt2j-SvIv8MLOPS.png"
-  },
-  {
    "baslik": "Joint statement on transition to post-quantum cryptography",
    "kaynak": "Anthropic",
    "dil": "en",
@@ -501,15 +600,6 @@
    "link": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
    "ozet": "",
    "gorsel": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg"
-  },
-  {
-   "baslik": "Voice Code Bench joins the Open ASR Leaderboard",
-   "kaynak": "Hugging Face",
-   "dil": "en",
-   "tarih": "2026-12-02T00:00:00Z",
-   "link": "https://huggingface.co/blog/voice-code-bench",
-   "ozet": "",
-   "gorsel": "https://huggingface.co/blog/assets/voice-code-bench/thumbnail.png"
   },
   {
    "baslik": "CellGemma: Predicting cell responses to help accelerate cancer research",
@@ -528,33 +618,6 @@
    "link": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
    "ozet": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
    "gorsel": "https://lh3.googleusercontent.com/ekkQ6Btl85pQ3igeIjWSa4QxXw_zZDmP_UCzT1wPNQvevAb7eyrgl2BEeUK31HvN0ElX1H8kiDADcz26CslS_kvoa3t30JLB9fGhxL3eOk5wQ7pV3g=w528-h297-n-nu-rw-lo"
-  },
-  {
-   "baslik": "State of Open Source on Hugging Face: Fall 2026",
-   "kaynak": "Hugging Face",
-   "dil": "en",
-   "tarih": "2026-11-30T22:15:02Z",
-   "link": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
-   "ozet": "",
-   "gorsel": "https://cdn-uploads.huggingface.co/production/uploads/62543749b777cd32720675c2/SnilgYSOf23n9dCGV1AqM.png"
-  },
-  {
-   "baslik": "How agents are reshaping software engineering",
-   "kaynak": "Google AI / Gemini",
-   "dil": "en",
-   "tarih": "2026-11-30T17:00:00Z",
-   "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
-   "ozet": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
-   "gorsel": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Varun_Antigravity_Hero_2784x156.max-600x600.format-webp.webp"
-  },
-  {
-   "baslik": "We're rolling out a new model training control for Search Services History.",
-   "kaynak": "Google AI / Gemini",
-   "dil": "en",
-   "tarih": "2026-11-30T15:00:00Z",
-   "link": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
-   "ozet": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history.",
-   "gorsel": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Search_Control_social.max-600x600.format-webp.webp"
   },
   {
    "baslik": "Samsung, Galaxy AI için gizli bulut hazırlıyor",
@@ -665,15 +728,6 @@
    "gorsel": "https://ares.shiftdelete.net/static/sdnweb-rehber/2026/11/canva-mcp-genel-kullanim-kapak-2411.webp"
   },
   {
-   "baslik": "How Gemini is changing the game for Golden State's organization and fans.",
-   "kaynak": "Google AI / Gemini",
-   "dil": "en",
-   "tarih": "2026-11-24T16:00:00Z",
-   "link": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
-   "ozet": "Google Gemini partners with Golden State to power fan experiences and business operations for the Warriors, Valkyries, and Chase Center.",
-   "gorsel": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Google_Gemini_1.max-600x600.format-webp.webp"
-  },
-  {
    "baslik": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
    "kaynak": "Google DeepMind",
    "dil": "en",
@@ -681,15 +735,6 @@
    "link": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
    "ozet": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
    "gorsel": "https://lh3.googleusercontent.com/CtAfS_JWygw2R9cuDNty3xd0S4WFRzVew1vtNDiPaN1ZOGa88hCwTiCLxtgCtpSFER2t3jFO-moRkPnQYPjXziNgMvKHVc0wkOkzBTdGRoOYL3Ld=w528-h297-n-nu-rw-lo"
-  },
-  {
-   "baslik": "A more tailored Google Search that’s uniquely yours",
-   "kaynak": "Google AI / Gemini",
-   "dil": "en",
-   "tarih": "2026-11-23T17:00:00Z",
-   "link": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
-   "ozet": "Get more helpful Search responses by securely opting in to connect Google Wallet, Drive, and the Gemini app to Personal Intelligence in AI Mode.",
-   "gorsel": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_pContext_Drive_1118.max-600x600.format-webp.webp"
   },
   {
    "baslik": "Finding faster quantum algorithms with agents and formal verification",
@@ -764,24 +809,6 @@
    "gorsel": "https://lh3.googleusercontent.com/VPOhADdGu1T7kK_gWBiGzyVawQbKCjpL3-B0L0wxpYCyr8cHxviYmo9Hghy4f1laeIo2YKwuz8E07TR9HWWk2b0EONi0uvju-8TDLHX6YWHG4dXe3w=w528-h297-n-nu-rw-lo"
   },
   {
-   "baslik": "Gemini 4 Carbon is now available",
-   "kaynak": "Google DeepMind",
-   "dil": "en",
-   "tarih": "2026-11-10T16:03:47Z",
-   "link": "https://deepmind.google/blog/gemini-4-carbon-is-now-available/",
-   "ozet": "",
-   "gorsel": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_4_carbon_key_art_16-9_lockup.width-1300.jpg"
-  },
-  {
-   "baslik": "Introducing AlphaProof Code: a breakthrough in verifying complex software at depth",
-   "kaynak": "Google DeepMind",
-   "dil": "en",
-   "tarih": "2026-11-10T12:02:28Z",
-   "link": "https://deepmind.google/blog/introducing-alphaproof-code/",
-   "ozet": "AlphaProof Code agents wrote three million lines of proofs in Lean to verify Signal’s core encryption.",
-   "gorsel": "https://lh3.googleusercontent.com/hn6AiI6lYFo6chi1mL6uJ9nOW9UXfsAKnSyOApiie2urHNU2tmSPUmGn0hNfWyYLRcsWCGjCIrBZSCt1ihZmvW-LDJPfyolsr5w-yvzlknZVzmaH=w528-h297-n-nu-rw-lo"
-  },
-  {
    "baslik": "Anthropic launches roadshow for proposed initial public offering",
    "kaynak": "Anthropic",
    "dil": "en",
@@ -843,15 +870,6 @@
    "link": "https://www.anthropic.com/news/open-call-guest-investigators-life-sciences",
    "ozet": "Today, we’re inviting members of the life sciences community to apply to work with us on special projects.",
    "gorsel": "https://assets.claude.com/34e1c1e6b1c7c99870d9e2ad0dc4aa563e5b2365.jpg"
-  },
-  {
-   "baslik": "Donating Agent Skills to the Agentic AI Foundation",
-   "kaynak": "Anthropic",
-   "dil": "en",
-   "tarih": "2026-10-22T00:00:00Z",
-   "link": "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
-   "ozet": "We’re donating Agent Skills, the open standard that gives AI agents specialized knowledge and workflows, to the Agentic AI Foundation.",
-   "gorsel": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg"
   }
  ]
 }
