@@ -1,5 +1,5 @@
 {
- "guncellendi": "2026-12-11T05:52:23Z",
+ "guncellendi": "2026-12-11T23:30:33Z",
  "kaynak_durumu": [
   {
    "kaynak": "Anthropic",
@@ -43,6 +43,159 @@
   }
  ],
  "haberler": [
+  {
+   "baslik": "Introducing GPT‑6.3 Astra",
+   "kaynak": "OpenAI",
+   "dil": "en",
+   "tarih": "2026-12-11T19:00:00Z",
+   "link": "https://openai.com/index/introducing-gpt-6-3-astra",
+   "ozet": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+   "gorsel": "https://cdn.openai.com/mdx-assets/53ee3208-92f2-4220-bf6a-045fcc4ed950/d04bac52-f7d9-4cdb-8046-d4de651ee1ea.318c52cd.jpg"
+  },
+  {
+   "baslik": "Easing power grid congestion",
+   "kaynak": "Google DeepMind",
+   "dil": "en",
+   "tarih": "2026-12-11T14:59:34Z",
+   "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+   "ozet": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+   "gorsel": "https://lh3.googleusercontent.com/l4xAyNdFqTvf7Gq0-vFFb9rOxZsT83EKtwMwrEHPJZ6lWW6tN64FrGiY75EouIScIGGzc34TLs6oUc65zE5BBb4uKSbocqsRCK16hE8mypUIeQlK2w=w528-h297-n-nu-rw-lo"
+  },
+  {
+   "baslik": "Anthropic, yapay zeka risk değerlendirmesini güncelledi: Yeni modelin eğitimi ertelendi",
+   "kaynak": "Webrazzi",
+   "dil": "tr",
+   "tarih": "2026-12-11T14:00:00Z",
+   "link": "https://webrazzi.com/2026/12/11/anthropic-yapay-zeka-risk-degerlendirmesini-guncelledi-yeni-modelin-egitimi-ertelendi/",
+   "ozet": "Anthropic, ağustos ayında yayınladığı risk değerlendirme raporuna ilişkin iki yeni güncelleme paylaştı.",
+   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/anthropic-logo-618.png"
+  },
+  {
+   "baslik": "14 Yıllık Google Mühendisi Yapay Zekâ Güvenliği Nedeniyle İstifa Etti",
+   "kaynak": "Webtekno",
+   "dil": "tr",
+   "tarih": "2026-12-11T13:34:48Z",
+   "link": "https://www.webtekno.com/google-muhendisi-istifa-h230515.html",
+   "ozet": "Google'da 14 yıl çalışan Jeff Klingner, yapay zekânın hızlı gelişimi ve otonom silahlarla ilgili endişeleri nedeniyle istifa etti.",
+   "gorsel": "https://imgrosetta.webtekno.com/file/702673/702673-640xauto.jpg"
+  },
+  {
+   "baslik": "MEB Yapay Zekâ Sözlüğü Yayımlandı: 283 Kavramın Türkçe Karşılığı",
+   "kaynak": "Webtekno",
+   "dil": "tr",
+   "tarih": "2026-12-11T13:23:42Z",
+   "link": "https://www.webtekno.com/meb-yapay-zeka-sozlugu-h230506.html",
+   "ozet": "Millî Eğitim Bakanlığı, 283 yapay zekâ kavramı ve terimini içeren yeni sözlüğünü yayımladı.",
+   "gorsel": "https://imgrosetta.webtekno.com/file/702661/702661-640xauto.jpg"
+  },
+  {
+   "baslik": "Anthropic'ten Çarpıcı Tahmin: ''Bilimsel Keşiflerin Neredeyse Tamamında Yapay Zekâ Olacak''",
+   "kaynak": "Webtekno",
+   "dil": "tr",
+   "tarih": "2026-12-11T13:22:18Z",
+   "link": "https://www.webtekno.com/anthropic-tahmin-bilimsel-kesifler-h230512.html",
+   "ozet": "Anthropic’in baş bilim insanı Jared Kaplan, yapay zekânın gelecekte bilimsel araştırmaların önemli bir parçası haline geleceğini düşünüyor.",
+   "gorsel": "https://imgrosetta.webtekno.com/file/702668/702668-640xauto.jpg"
+  },
+  {
+   "baslik": "Rogo, 3,75 milyar dolar değerleme üzerinden 400 milyon dolar yatırım aldı",
+   "kaynak": "Webrazzi",
+   "dil": "tr",
+   "tarih": "2026-12-11T13:00:00Z",
+   "link": "https://webrazzi.com/2026/12/11/rogo-3-75-milyar-dolar-degerleme-uzerinden-400-milyon-dolar-yatirim-aldi/",
+   "ozet": "Yapay zeka destekli fintech şirketi Rogo, 400 milyon dolar yatırım aldı.",
+   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/rogo-kapak-893.png"
+  },
+  {
+   "baslik": "Chrome'daki Gemini, kaydedilen yapay zeka becerilerini otomatik olarak kullanabilecek",
+   "kaynak": "Webrazzi",
+   "dil": "tr",
+   "tarih": "2026-12-11T12:00:00Z",
+   "link": "https://webrazzi.com/2026/12/11/chrome-daki-gemini-kaydedilen-yapay-zeka-becerilerini-otomatik-olarak-kullanabilecek/",
+   "ozet": "Google, Chrome'a entegre ettiği yapay zeka asistanı Gemini'ın Skills (beceriler) özelliğini üç yeni güncellemeyle geliştirdiğini duyurdu.",
+   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/skills-chrome-347.png"
+  },
+  {
+   "baslik": "Runlayer, 850 milyon dolar değerleme üzerinden 90 milyon dolar yatırım aldı",
+   "kaynak": "Webrazzi",
+   "dil": "tr",
+   "tarih": "2026-12-11T11:00:00Z",
+   "link": "https://webrazzi.com/2026/12/11/runlayer-850-milyon-dolar-degerleme-uzerinden-90-milyon-dolar-yatirim-aldi/",
+   "ozet": "Kurumsal yapay zeka güvenliği şirketi Runlayer, 90 milyon dolar yatırım aldı.",
+   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/runlayer-221.png"
+  },
+  {
+   "baslik": "Grok Bot, Apple Watch'a geldi",
+   "kaynak": "Webrazzi",
+   "dil": "tr",
+   "tarih": "2026-12-11T10:00:00Z",
+   "link": "https://webrazzi.com/2026/12/11/grok-bot-apple-watch-a-geldi/",
+   "ozet": "Grok Bot, dün aldığı güncellemeyle Apple Watch’a geldi.",
+   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/grok-bot-watch-8.png"
+  },
+  {
+   "baslik": "TÜBİTAK'ın geliştirdiği Türkçe büyük dil modeli ailesi BİLGE kullanıma sunuldu",
+   "kaynak": "Webrazzi",
+   "dil": "tr",
+   "tarih": "2026-12-11T09:44:53Z",
+   "link": "https://webrazzi.com/2026/12/11/tubitakin-gelistirdigi-turkce-buyuk-dil-modeli-ailesi-bilge-kullanima-sunuldu/",
+   "ozet": "TÜBİTAK Bilişim ve Bilgi Güvenliği İleri Teknolojiler Araştırma Merkezi (BİLGEM) tarafından geliştirilen Türkçe büyük dil modeli ailesi BİLGE, bugün kullanıma sunuldu.",
+   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/bilge-tubitak-574.png"
+  },
+  {
+   "baslik": "Anthropic, Claude Duet'i Türkiye dahil 153 ülkede kullanıma sundu",
+   "kaynak": "Webrazzi",
+   "dil": "tr",
+   "tarih": "2026-12-11T09:00:00Z",
+   "link": "https://webrazzi.com/2026/12/11/anthropic-claude-dueti-turkiye-dahil-153-ulkede-kullanima-sundu/",
+   "ozet": "Anthropic'in ekim ayında, görevleri arka planda yürüten yapay zeka ajanı Claude Duet'i tanıttığını sizlere aktarmıştık.",
+   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/claude-duet-905.png"
+  },
+  {
+   "baslik": "Conduct, 1,35 milyar dolar değerleme üzerinden 100 milyon dolar yatırım aldı",
+   "kaynak": "Webrazzi",
+   "dil": "tr",
+   "tarih": "2026-12-11T08:00:00Z",
+   "link": "https://webrazzi.com/2026/12/11/conduct-1-35-milyar-dolar-degerleme-uzerinden-100-milyon-dolar-yatirim-aldi/",
+   "ozet": "Yapay zeka destekli kurumsal yazılım şirketi Conduct, 100 milyon dolar yatırım aldı.",
+   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/conduct-kapak-240.png"
+  },
+  {
+   "baslik": "Google, sesi metne dönüştüren iki yeni yapay zeka modelini tanıttı",
+   "kaynak": "Webrazzi",
+   "dil": "tr",
+   "tarih": "2026-12-11T07:00:00Z",
+   "link": "https://webrazzi.com/2026/12/11/google-sesi-metne-donusturen-iki-yeni-yapay-zeka-modelini-tanitti/",
+   "ozet": "Google, ses tanıma ve konuşmaları metne dönüştürme yeteneklerini geliştirmek amacıyla Gemini Transcribe 1 ve Gemini Transcribe Live 1 adlı iki yeni yapay zeka modelini tanıttı.",
+   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/gemini-transcribe-489.png"
+  },
+  {
+   "baslik": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+   "kaynak": "OpenAI",
+   "dil": "en",
+   "tarih": "2026-12-11T00:00:00Z",
+   "link": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+   "ozet": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber.",
+   "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/5OH75rfTFeORS6gHNTNelA/4082d4baf7c39f79525de0e9857f0970/Mozilla_SEO.png?w=1600&h=900&fit=fill"
+  },
+  {
+   "baslik": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+   "kaynak": "Hugging Face",
+   "dil": "en",
+   "tarih": "2026-12-11T00:00:00Z",
+   "link": "https://huggingface.co/blog/training-swarms-part-2",
+   "ozet": "",
+   "gorsel": "https://huggingface.co/blog/assets/training-swarms-part-2/thumbnail.png"
+  },
+  {
+   "baslik": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+   "kaynak": "Hugging Face",
+   "dil": "en",
+   "tarih": "2026-12-11T00:00:00Z",
+   "link": "https://huggingface.co/blog/hf-s3ream",
+   "ozet": "",
+   "gorsel": "https://huggingface.co/blog/assets/hf-s3ream/thumbnail.png"
+  },
   {
    "baslik": "The Open Data Behind Nemotron Models",
    "kaynak": "Hugging Face",
@@ -188,15 +341,6 @@
    "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/2ZvnganSbDqeRLZ86SMUZU/897adb4c64135c37304a5999b96f77aa/au-privacy-information-social.png?w=1600&h=900&fit=fill"
   },
   {
-   "baslik": "OpenAI, yapay zeka ajanı Dots'un kullanıcılar adına telefon görüşmeleri yapmasını test ediyor",
-   "kaynak": "Webrazzi",
-   "dil": "tr",
-   "tarih": "2026-12-10T12:00:00Z",
-   "link": "https://webrazzi.com/2026/12/10/openai-yapay-zeka-ajani-dots-un-kullanicilar-adina-telefon-gorusmeleri-yapmasini-test-ediyor/",
-   "ozet": "OpenAI, kişisel yapay zeka ajanı Dots'un yeteneklerini genişletmeye devam ediyor.",
-   "gorsel": "https://cdn.webrazzi.com/uploads/2026/09/dots-1-723.jpg"
-  },
-  {
    "baslik": "Microsoft Uyardı: Yapay Zekâlar İnsanların Anlayamadığı Bir Dil Geliştiriyor",
    "kaynak": "Webtekno",
    "dil": "tr",
@@ -215,24 +359,6 @@
    "gorsel": "https://imgrosetta.webtekno.com/file/702364/702364-640xauto.jpg"
   },
   {
-   "baslik": "ChatGPT, 2026'da da ABD'de en çok indirilen ücretsiz iPhone uygulaması oldu",
-   "kaynak": "Webrazzi",
-   "dil": "tr",
-   "tarih": "2026-12-10T11:00:00Z",
-   "link": "https://webrazzi.com/2026/12/10/chatgpt-2026-da-da-abd-de-en-cok-indirilen-ucretsiz-iphone-uygulamasi-oldu/",
-   "ozet": "Apple, geçtiğimiz hafta 2026 App Store Ödülleri'nin kazananlarını açıklamasının ardından yılın en çok indirilen uygulama ve oyunlarını paylaştı.",
-   "gorsel": "https://cdn.webrazzi.com/uploads/2025/11/chatgpt-kapak-1-728.png"
-  },
-  {
-   "baslik": "Nvidia, CEO'su Jensen Huang'ın yıllık maaşını 1 dolara düşürdü",
-   "kaynak": "Webrazzi",
-   "dil": "tr",
-   "tarih": "2026-12-10T10:00:00Z",
-   "link": "https://webrazzi.com/2026/12/10/nvidia-ceosu-jensen-huangin-yillik-maasini-1-dolara-dusurdu/",
-   "ozet": "Son dönemde Çin'e yönelik çip ihracatı ve CEO'su Jensen Huang hakkındaki iddialarla gündeme gelen Nvidia, üst düzey yöneticilerinin ücretlendirme politikalarında değişikliğe gitti.",
-   "gorsel": "https://cdn.webrazzi.com/uploads/2025/03/jensen-huang-965.png"
-  },
-  {
    "baslik": "ChatGPT Çöktü mü?",
    "kaynak": "Webtekno",
    "dil": "tr",
@@ -249,15 +375,6 @@
    "link": "https://huggingface.co/blog/qvac/transcribepsy2",
    "ozet": "",
    "gorsel": "https://cdn-uploads.huggingface.co/production/uploads/6468b319b2321e47d3267049/UlkIoHF8utiV_2uPcieKD.gif"
-  },
-  {
-   "baslik": "Yapay zeka agent'ları yarışı: Google minis'i duyurdu, Muse Messenger'a geliyor",
-   "kaynak": "Webrazzi",
-   "dil": "tr",
-   "tarih": "2026-12-10T09:00:00Z",
-   "link": "https://webrazzi.com/2026/12/10/yapay-zeka-agentlari-yarisi-google-minisi-duyurdu-muse-messengera-geliyor/",
-   "ozet": "Google, işletmelere yönelik Gemini agent’ını web ve mobilde dünya genelinde kullanıma açtığını duyurdu.",
-   "gorsel": "https://cdn.webrazzi.com/uploads/2024/05/google-meta-584.png"
   },
   {
    "baslik": "Reconstructing molecular structures with AI",
@@ -359,51 +476,6 @@
    "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/1bnaBYCERiCxW37ZXdSIFr/77e342c3a6ef97573d2b02a24a586029/mazda-openai-automotive-design-astra-social.png?w=1600&h=900&fit=fill"
   },
   {
-   "baslik": "Google Meet’e Beklenen Türkçe Desteği Geldi: Toplantıda Not Alma Derdi Bitiyor!",
-   "kaynak": "Webtekno",
-   "dil": "tr",
-   "tarih": "2026-12-09T13:29:50Z",
-   "link": "https://www.webtekno.com/google-meet-turkce-dil-destegi-h230326.html",
-   "ozet": "Google Meet’in toplantıları otomatik özetleyen ve yazıya döken yapay zeka araçları nihayet Türkçe dil desteği kazandı.",
-   "gorsel": "https://imgrosetta.webtekno.com/file/701167/701167-640xauto.jpg"
-  },
-  {
-   "baslik": "Robotik Kollu Yeni Apple HomeView Geliyor: İşte Çıkış Tarihi ve Özellikleri!",
-   "kaynak": "Webtekno",
-   "dil": "tr",
-   "tarih": "2026-12-09T12:30:35Z",
-   "link": "https://www.webtekno.com/robotik-kollu-yeni-apple-homeview-geliyor-h230320.html",
-   "ozet": "Apple, 360 derece dönebilen hareketli robotik kola ve 9 inç ekrana sahip yeni yapay zekâ destekli HomeView modelini 2027 yılında satışa sunmayı planlıyor.",
-   "gorsel": "https://imgrosetta.webtekno.com/file/700709/700709-640xauto.jpg"
-  },
-  {
-   "baslik": "Mecka, 1,4 milyar dolar değerleme üzerinden 126 milyon dolar yatırım aldı",
-   "kaynak": "Webrazzi",
-   "dil": "tr",
-   "tarih": "2026-12-09T12:30:00Z",
-   "link": "https://webrazzi.com/2026/12/09/mecka-14-milyar-dolar-degerleme-uzerinden-126-milyon-dolar-yatirim-aldi/",
-   "ozet": "Robotların eğitilmesi için gerçek dünya verileri toplayan Mecka, 126 milyon dolar yatırım aldı.",
-   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/mecka-kapak-2-988.png"
-  },
-  {
-   "baslik": "Google'ın Ana Sayfa Tasarımı Yıllar Sonra Değişti (E Gemini Olmuş Bu?)",
-   "kaynak": "Webtekno",
-   "dil": "tr",
-   "tarih": "2026-12-09T11:33:51Z",
-   "link": "https://www.webtekno.com/google-ana-sayfa-tasarimi-yillar-sonra-degisti-h230314.html",
-   "ozet": "Google, masaüstü ana sayfasındaki klasik arama düğmesini kaldırarak yerine Gemini destekli yapay zekâ kısayolları ve sohbet çubuğu ekledi.",
-   "gorsel": "https://imgrosetta.webtekno.com/file/700705/700705-640xauto.jpg"
-  },
-  {
-   "baslik": "Canva, yeni yapay zeka asistanı Cora'yı kullanıma sundu",
-   "kaynak": "Webrazzi",
-   "dil": "tr",
-   "tarih": "2026-12-09T10:30:00Z",
-   "link": "https://webrazzi.com/2026/12/09/canva-yeni-yapay-zeka-asistani-cora-yi-kullanima-sundu/",
-   "ozet": "Canva, tasarım süreçlerini tek bir yapay zeka asistanı üzerinden yönetmeyi sağlayan yeni ürünü Cora'yı kullanıma sunuyor.",
-   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/cora-kapak-yeni-892.png"
-  },
-  {
    "baslik": "How much water and electricity does AI use?",
    "kaynak": "OpenAI",
    "dil": "en",
@@ -411,24 +483,6 @@
    "link": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
    "ozet": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries.",
    "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/7Aae6wokZ2a4HDnvg2n2sD/a3684220c0b37e946e680650fa819426/how-much-water-and-electricity-does-ai-use-social.png?w=1600&h=900&fit=fill"
-  },
-  {
-   "baslik": "Google'dan görselleri katmanlara ayırabilen yeni görsel üretim modeli: Nano Banana 3",
-   "kaynak": "Webrazzi",
-   "dil": "tr",
-   "tarih": "2026-12-09T06:55:33Z",
-   "link": "https://webrazzi.com/2026/12/09/googledan-gorselleri-katmanlara-ayirabilen-yeni-gorsel-uretim-modeli-nano-banana-3/",
-   "ozet": "Google, görsel üretim modeli Nano Banana’nın üçüncü sürümünü duyurdu.",
-   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/nano-banana-3-800.png"
-  },
-  {
-   "baslik": "Nothing, yapay zeka destekli not alabilen kablosuz kulaklığı Ear (note)'u tanıttı",
-   "kaynak": "Webrazzi",
-   "dil": "tr",
-   "tarih": "2026-12-09T06:30:00Z",
-   "link": "https://webrazzi.com/2026/12/09/nothing-yapay-zeka-destekli-not-alabilen-kablosuz-kulakligi-ear-noteu-tanitti/",
-   "ozet": "Akıllı telefonları ve kablosuz kulaklıklarıyla tanınan Nothing, yapay zeka destekli üretkenlik araçları pazarına adım attı.",
-   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/nothing-ear-note-833.png"
   },
   {
    "baslik": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
@@ -465,15 +519,6 @@
    "link": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
    "ozet": "Review your 2026 results with Ask Advisor in Google Analytics.",
    "gorsel": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Trends_and_Holiday_Google_Analy.max-600x600.format-webp.webp"
-  },
-  {
-   "baslik": "DatologyAI, 1 milyar dolar üzerinden 100 milyon dolar yatırım aldı",
-   "kaynak": "Webrazzi",
-   "dil": "tr",
-   "tarih": "2026-12-08T14:30:00Z",
-   "link": "https://webrazzi.com/2026/12/08/datologyai-1-milyar-dolar-uzerinden-100-milyon-dolar-yatirim-aldi/",
-   "ozet": "Yapay zeka ve veri bilimi girişimi DatologyAI, 100 milyon dolar yatırım aldı.",
-   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/datologyai-kapak-310.png"
   },
   {
    "baslik": "Nano Banana 3 brings precise creative control to your images",
@@ -521,24 +566,6 @@
    "gorsel": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Kaggle_Technical-Overlay_Benchm.max-600x600.format-webp.webp"
   },
   {
-   "baslik": "Harness Adapters for All, Now!",
-   "kaynak": "Hugging Face",
-   "dil": "en",
-   "tarih": "2026-12-07T00:00:00Z",
-   "link": "https://huggingface.co/blog/harness-adapters-for-all",
-   "ozet": "",
-   "gorsel": "https://huggingface.co/blog/assets/harness-adapters-for-all/thumbnail.png"
-  },
-  {
-   "baslik": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-   "kaynak": "OpenAI",
-   "dil": "en",
-   "tarih": "2026-12-05T09:00:00Z",
-   "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-   "ozet": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
-   "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/2MJtI9kaVZZBILsFWfrO3Y/820e9939bd9ffdd70ee79e74cca8b6de/joint-statement-openai-anthropic-cryptography-social.png?w=1600&h=900&fit=fill"
-  },
-  {
    "baslik": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
    "kaynak": "Anthropic",
    "dil": "en",
@@ -546,24 +573,6 @@
    "link": "https://www.anthropic.com/news/joint-statement-cryptography",
    "ozet": "We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why…",
    "gorsel": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg"
-  },
-  {
-   "baslik": "Expanding AI access for California’s public servants",
-   "kaynak": "OpenAI",
-   "dil": "en",
-   "tarih": "2026-12-04T16:00:00Z",
-   "link": "https://openai.com/index/expanding-ai-access-california-government",
-   "ozet": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage.",
-   "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/6wcHLEkeEtCghCAbtZsWQS/f4328839de693e50df949dce0aeb57d9/expanding-ai-access-california-public-servants-social.png?w=1600&h=900&fit=fill"
-  },
-  {
-   "baslik": "Ash: a leading Physical AI model built for the edge",
-   "kaynak": "Hugging Face",
-   "dil": "en",
-   "tarih": "2026-12-04T15:30:06Z",
-   "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-   "ozet": "",
-   "gorsel": "https://cdn-uploads.huggingface.co/production/uploads/68aea9113e6515ab6246bc1a/qlHcLMa3T031GlcmUkMbY.png"
   },
   {
    "baslik": "Introducing mid-conversation instructions in the Gemini API",
@@ -798,15 +807,6 @@
    "link": "https://deepmind.google/blog/introducing-gemini-4-hydrogen/",
    "ozet": "",
    "gorsel": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-4-hydrogen__key-art__lockup__16-9.width-1300.jpg"
-  },
-  {
-   "baslik": "AlphaGenome 2: Deciphering how cells read DNA to better understand disease",
-   "kaynak": "Google DeepMind",
-   "dil": "en",
-   "tarih": "2026-11-11T15:00:15Z",
-   "link": "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/",
-   "ozet": "Predicting how DNA sequences and their variations impact specific human cell types and disease.",
-   "gorsel": "https://lh3.googleusercontent.com/VPOhADdGu1T7kK_gWBiGzyVawQbKCjpL3-B0L0wxpYCyr8cHxviYmo9Hghy4f1laeIo2YKwuz8E07TR9HWWk2b0EONi0uvju-8TDLHX6YWHG4dXe3w=w528-h297-n-nu-rw-lo"
   },
   {
    "baslik": "Anthropic launches roadshow for proposed initial public offering",
