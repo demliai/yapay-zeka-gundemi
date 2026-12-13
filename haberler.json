@@ -1,5 +1,5 @@
 {
- "guncellendi": "2026-12-11T23:30:33Z",
+ "guncellendi": "2026-12-13T21:35:45Z",
  "kaynak_durumu": [
   {
    "kaynak": "Anthropic",
@@ -39,7 +39,7 @@
   {
    "kaynak": "Webtekno",
    "durum": "tamam",
-   "haber": 8
+   "haber": 3
   }
  ],
  "haberler": [
@@ -269,15 +269,6 @@
    "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/5jEQZpUot57PqIUPJZOgCH/be3a1a57c4721b9ad05cb7de89fe6d33/investing-in-san-francisco-social.png?w=1600&h=900&fit=fill"
   },
   {
-   "baslik": "Time Dergisi, ‘Yılın Kişisini’ Seçti",
-   "kaynak": "Webtekno",
-   "dil": "tr",
-   "tarih": "2026-12-10T14:48:04Z",
-   "link": "https://www.webtekno.com/time-2026-yilin-insani-anthropic-ceo-dario-amodei-h230438.html",
-   "ozet": "Dünyanın en prestijli yayınlarından TIME dergisi, 2026 Yılın İnsanı unvanını Claude'un geliştiricisi Anthropic'in CEO'su Dario Amodei'ye verdi.",
-   "gorsel": "https://imgrosetta.webtekno.com/file/702541/702541-640xauto.jpg"
-  },
-  {
    "baslik": "Yapay zeka destekli kurumsal yazılım geliştirme girişimi Hercules, 41 milyon dolar yatırım aldı",
    "kaynak": "Webrazzi",
    "dil": "tr",
@@ -314,15 +305,6 @@
    "gorsel": "https://lh3.googleusercontent.com/LRLxiEEuPLUDi2M9RN3Q4FlHLiiT5Fkopb62MESMICuaWPtGDEUdUjohML21wO36hzHdNdfTA8vxArYGFdCyhapMLVnrc-hiOB4Eu9Xzs0WsHeIdOaE=w528-h297-n-nu-rw-lo"
   },
   {
-   "baslik": "ChatGPT'de Şiddet İçerikli Sohbetler Kesilecek: Israr Eden Hesaplar 24 Saat Kilitlenecek",
-   "kaynak": "Webtekno",
-   "dil": "tr",
-   "tarih": "2026-12-10T13:34:16Z",
-   "link": "https://www.webtekno.com/chatgpt-siddet-sohbet-24-saat-hesap-kilitleme-h230435.html",
-   "ozet": "Yapay zekâdan tehlikeli senaryolar yazmasını isteyip ısrar edenleri artık sadece \"bu konuda yardımcı olamam\" cevabı beklemiyor.",
-   "gorsel": "https://imgrosetta.webtekno.com/file/702535/702535-640xauto.jpg"
-  },
-  {
    "baslik": "OpenAI, şiddet riskine karşı ChatGPT'de yeni güvenlik önlemlerini devreye alıyor",
    "kaynak": "Webrazzi",
    "dil": "tr",
@@ -339,33 +321,6 @@
    "link": "https://openai.com/policies/au-privacy-information",
    "ozet": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
    "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/2ZvnganSbDqeRLZ86SMUZU/897adb4c64135c37304a5999b96f77aa/au-privacy-information-social.png?w=1600&h=900&fit=fill"
-  },
-  {
-   "baslik": "Microsoft Uyardı: Yapay Zekâlar İnsanların Anlayamadığı Bir Dil Geliştiriyor",
-   "kaynak": "Webtekno",
-   "dil": "tr",
-   "tarih": "2026-12-10T11:23:33Z",
-   "link": "https://www.webtekno.com/microsoft-uyardi-yapay-zekalar-insanlarin-anlayamadigi-dil-gelistiriyor-h230398.html",
-   "ozet": "Teknoloji devleri arasındaki rekabet hız kesmeden sürerken, yapay zekâ güvenliğine dair bugüne kadarki en sert uyarı Microsoft'tan geldi.",
-   "gorsel": "https://imgrosetta.webtekno.com/file/702397/702397-640xauto.jpg"
-  },
-  {
-   "baslik": "Nvidia CEO’su Jensen Huang’ın Maaşı ‘1 Dolara’ Düşürüldü",
-   "kaynak": "Webtekno",
-   "dil": "tr",
-   "tarih": "2026-12-10T11:21:58Z",
-   "link": "https://www.webtekno.com/nvidia-ceo-jensen-huang-maasi-1-dolara-dusuruldu-h230380.html",
-   "ozet": "Yapay zekâ devini sarsan ilişki skandalının ardından görevine dönen Nvidia CEO'su Jensen Huang, 2028 mali yılının sonuna kadar yıllık yalnızca 1 dolar temel maaş alacak.",
-   "gorsel": "https://imgrosetta.webtekno.com/file/702364/702364-640xauto.jpg"
-  },
-  {
-   "baslik": "ChatGPT Çöktü mü?",
-   "kaynak": "Webtekno",
-   "dil": "tr",
-   "tarih": "2026-12-10T09:36:26Z",
-   "link": "https://www.webtekno.com/chatgpt-coktu-kullanicilar-erisim-sorunu-yasiyor-h230389.html",
-   "ozet": "Son dakika... ChatGPT çöktü mü?",
-   "gorsel": "https://imgrosetta.webtekno.com/file/702385/702385-640xauto.jpg"
   },
   {
    "baslik": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
