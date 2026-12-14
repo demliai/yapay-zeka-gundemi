@@ -1,5 +1,5 @@
 {
- "guncellendi": "2026-12-13T21:35:45Z",
+ "guncellendi": "2026-12-14T14:04:34Z",
  "kaynak_durumu": [
   {
    "kaynak": "Anthropic",
@@ -39,10 +39,73 @@
   {
    "kaynak": "Webtekno",
    "durum": "tamam",
-   "haber": 3
+   "haber": 2
   }
  ],
  "haberler": [
+  {
+   "baslik": "Anthropic CEO'su Dario Amodei: Yapay zeka modellerinin nasıl çalıştığını bilmiyoruz",
+   "kaynak": "Webrazzi",
+   "dil": "tr",
+   "tarih": "2026-12-14T13:30:00Z",
+   "link": "https://webrazzi.com/2026/12/14/anthropic-ceo-su-dario-amodei-yapay-zeka-modellerinin-nasil-calistigini-bilmiyoruz/",
+   "ozet": "Claude'un geliştiricisi Anthropic'in kurucu ortağı ve CEO'su Dario Amodei, yapay zeka teknolojilerinin gelişimine ve beraberinde getirdiği risklere ilişkin açıklamalarda bulundu.",
+   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/dario-amodei-459.png"
+  },
+  {
+   "baslik": "OpenAI’ın İlk Yapay Zekâ Cihazının Özellikleri Sızdırıldı: Tasarımı Çok Konuşulacak!",
+   "kaynak": "Webtekno",
+   "dil": "tr",
+   "tarih": "2026-12-14T13:06:53Z",
+   "link": "https://www.webtekno.com/openai-ilk-yapay-zeka-cihazinin-ozellikleri-sizdirildi-h230581.html",
+   "ozet": "OpenAI’ın 2027’de tanıtacağı 400 dolarlık, kameralı ve ekransız halka şeklindeki yeni yapay zekâ cihazının özellikleri ve tasarımı sızdırıldı.",
+   "gorsel": "https://imgrosetta.webtekno.com/file/702784/702784-640xauto.jpg"
+  },
+  {
+   "baslik": "OpenAI, Jony Ive ile geliştirdiği yapay zeka cihazının tanıtımını 2027'ye erteledi",
+   "kaynak": "Webrazzi",
+   "dil": "tr",
+   "tarih": "2026-12-14T11:00:00Z",
+   "link": "https://webrazzi.com/2026/12/14/openai-jony-ive-ile-gelistirdigi-yapay-zeka-cihazinin-tanitimini-2027-ye-erteledi/",
+   "ozet": "OpenAI, eski Apple tasarım şefi Jony Ive ile birlikte geliştirdiği ilk tüketici cihazının tanıtımını 2027'ye erteledi.",
+   "gorsel": "https://cdn.webrazzi.com/uploads/2025/11/sam-altman-openai-404.png"
+  },
+  {
+   "baslik": "OpenAI ve Anthropic'in eski çalışanlarından yapay zeka güvenliğinde yasal düzenleme çağrısı",
+   "kaynak": "Webrazzi",
+   "dil": "tr",
+   "tarih": "2026-12-14T10:00:00Z",
+   "link": "https://webrazzi.com/2026/12/14/openai-ve-anthropic-in-eski-calisanlarindan-yapay-zeka-guvenliginde-yasal-duzenleme-cagrisi/",
+   "ozet": "Yapay zeka şirketleri arasındaki rekabetin güvenlik çalışmalarını geri plana ittiğini düşünen eski OpenAI ve Anthropic çalışanları, ABD’de yapay zeka alanındaki yasal…",
+   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/yapay-zeka-534.png"
+  },
+  {
+   "baslik": "İstanbul sokaklarındaki gündelik nesneleri dijital bir ansiklopediye dönüştüren girişim: City Katalog",
+   "kaynak": "Webrazzi",
+   "dil": "tr",
+   "tarih": "2026-12-14T09:00:00Z",
+   "link": "https://webrazzi.com/2026/12/14/istanbul-sokaklarindaki-gundelik-nesneleri-dijital-bir-ansiklopediye-donusturen-girisim-city-katalog/",
+   "ozet": "Her gün önünden geçtiğimiz bir simit tezgahı, mahallemizdeki bir kedi evi ya da iki bina arasına gerilmiş bir çamaşır ipi, yaşadığımız şehri tanımlayan unsurlar arasında yer…",
+   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/city-katalog-564.png"
+  },
+  {
+   "baslik": "Microsoft Başkanı'ndan Uyarı: \"Yapay Zekâya Önümüzdeki İki Ay İçinde Dikkat Edilmeli\"",
+   "kaynak": "Webtekno",
+   "dil": "tr",
+   "tarih": "2026-12-14T07:33:31Z",
+   "link": "https://www.webtekno.com/microsoft-baskanindan-yapay-zeka-uyarisi-h230545.html",
+   "ozet": "Microsoft Başkanı Brad Smith, kontrolsüz gelişen yapay zekânın 60 gün içinde kritik altyapılarda büyük bir kazaya yol açabileceği uyarısında bulundu.",
+   "gorsel": "https://imgrosetta.webtekno.com/file/702703/702703-640xauto.jpg"
+  },
+  {
+   "baslik": "OpenAI, yeni yapay zeka modeli GPT-6.3 Astra'yı tanıttı",
+   "kaynak": "Webrazzi",
+   "dil": "tr",
+   "tarih": "2026-12-14T07:00:00Z",
+   "link": "https://webrazzi.com/2026/12/14/openai-yeni-yapay-zeka-modeli-gpt-63-astrayi-tanitti/",
+   "ozet": "OpenAI, GPT-6.2 Astra'nın piyasaya sürülmesinden yaklaşık bir ay sonra yeni amiral gemisi yapay zeka modeli GPT-6.3 Astra'yı tanıttı.",
+   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/gpt-63-astra-24.png"
+  },
   {
    "baslik": "Introducing GPT‑6.3 Astra",
    "kaynak": "OpenAI",
@@ -69,33 +132,6 @@
    "link": "https://webrazzi.com/2026/12/11/anthropic-yapay-zeka-risk-degerlendirmesini-guncelledi-yeni-modelin-egitimi-ertelendi/",
    "ozet": "Anthropic, ağustos ayında yayınladığı risk değerlendirme raporuna ilişkin iki yeni güncelleme paylaştı.",
    "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/anthropic-logo-618.png"
-  },
-  {
-   "baslik": "14 Yıllık Google Mühendisi Yapay Zekâ Güvenliği Nedeniyle İstifa Etti",
-   "kaynak": "Webtekno",
-   "dil": "tr",
-   "tarih": "2026-12-11T13:34:48Z",
-   "link": "https://www.webtekno.com/google-muhendisi-istifa-h230515.html",
-   "ozet": "Google'da 14 yıl çalışan Jeff Klingner, yapay zekânın hızlı gelişimi ve otonom silahlarla ilgili endişeleri nedeniyle istifa etti.",
-   "gorsel": "https://imgrosetta.webtekno.com/file/702673/702673-640xauto.jpg"
-  },
-  {
-   "baslik": "MEB Yapay Zekâ Sözlüğü Yayımlandı: 283 Kavramın Türkçe Karşılığı",
-   "kaynak": "Webtekno",
-   "dil": "tr",
-   "tarih": "2026-12-11T13:23:42Z",
-   "link": "https://www.webtekno.com/meb-yapay-zeka-sozlugu-h230506.html",
-   "ozet": "Millî Eğitim Bakanlığı, 283 yapay zekâ kavramı ve terimini içeren yeni sözlüğünü yayımladı.",
-   "gorsel": "https://imgrosetta.webtekno.com/file/702661/702661-640xauto.jpg"
-  },
-  {
-   "baslik": "Anthropic'ten Çarpıcı Tahmin: ''Bilimsel Keşiflerin Neredeyse Tamamında Yapay Zekâ Olacak''",
-   "kaynak": "Webtekno",
-   "dil": "tr",
-   "tarih": "2026-12-11T13:22:18Z",
-   "link": "https://www.webtekno.com/anthropic-tahmin-bilimsel-kesifler-h230512.html",
-   "ozet": "Anthropic’in baş bilim insanı Jared Kaplan, yapay zekânın gelecekte bilimsel araştırmaların önemli bir parçası haline geleceğini düşünüyor.",
-   "gorsel": "https://imgrosetta.webtekno.com/file/702668/702668-640xauto.jpg"
   },
   {
    "baslik": "Rogo, 3,75 milyar dolar değerleme üzerinden 400 milyon dolar yatırım aldı",
@@ -150,24 +186,6 @@
    "link": "https://webrazzi.com/2026/12/11/anthropic-claude-dueti-turkiye-dahil-153-ulkede-kullanima-sundu/",
    "ozet": "Anthropic'in ekim ayında, görevleri arka planda yürüten yapay zeka ajanı Claude Duet'i tanıttığını sizlere aktarmıştık.",
    "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/claude-duet-905.png"
-  },
-  {
-   "baslik": "Conduct, 1,35 milyar dolar değerleme üzerinden 100 milyon dolar yatırım aldı",
-   "kaynak": "Webrazzi",
-   "dil": "tr",
-   "tarih": "2026-12-11T08:00:00Z",
-   "link": "https://webrazzi.com/2026/12/11/conduct-1-35-milyar-dolar-degerleme-uzerinden-100-milyon-dolar-yatirim-aldi/",
-   "ozet": "Yapay zeka destekli kurumsal yazılım şirketi Conduct, 100 milyon dolar yatırım aldı.",
-   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/conduct-kapak-240.png"
-  },
-  {
-   "baslik": "Google, sesi metne dönüştüren iki yeni yapay zeka modelini tanıttı",
-   "kaynak": "Webrazzi",
-   "dil": "tr",
-   "tarih": "2026-12-11T07:00:00Z",
-   "link": "https://webrazzi.com/2026/12/11/google-sesi-metne-donusturen-iki-yeni-yapay-zeka-modelini-tanitti/",
-   "ozet": "Google, ses tanıma ve konuşmaları metne dönüştürme yeteneklerini geliştirmek amacıyla Gemini Transcribe 1 ve Gemini Transcribe Live 1 adlı iki yeni yapay zeka modelini tanıttı.",
-   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/gemini-transcribe-489.png"
   },
   {
    "baslik": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
@@ -269,15 +287,6 @@
    "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/5jEQZpUot57PqIUPJZOgCH/be3a1a57c4721b9ad05cb7de89fe6d33/investing-in-san-francisco-social.png?w=1600&h=900&fit=fill"
   },
   {
-   "baslik": "Yapay zeka destekli kurumsal yazılım geliştirme girişimi Hercules, 41 milyon dolar yatırım aldı",
-   "kaynak": "Webrazzi",
-   "dil": "tr",
-   "tarih": "2026-12-10T14:30:00Z",
-   "link": "https://webrazzi.com/2026/12/10/yapay-zeka-destekli-kurumsal-yazilim-gelistirme-girisimi-hercules-41-milyon-dolar-yatirim-aldi/",
-   "ozet": "",
-   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/hercules-kapak-153.png"
-  },
-  {
    "baslik": "Honoring human rights defenders",
    "kaynak": "OpenAI",
    "dil": "en",
@@ -287,15 +296,6 @@
    "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/Xdmtv5tdXIocz3bPm5yfj/5edcd08c885e9947fdc6349dfeedd7a9/honoring-human-rights-defenders-social.png?w=1600&h=900&fit=fill"
   },
   {
-   "baslik": "Exa, 7 milyar dolar değerleme üzerinden 500 milyon dolar yatırım aldı",
-   "kaynak": "Webrazzi",
-   "dil": "tr",
-   "tarih": "2026-12-10T14:00:00Z",
-   "link": "https://webrazzi.com/2026/12/10/exa-7-milyar-dolar-degerleme-uzerinden-500-milyon-dolar-yatirim-aldi/",
-   "ozet": "Yapay zeka şirketi Exa, 500 milyon dolar yatırım aldı.",
-   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/exa-kapak-264.png"
-  },
-  {
    "baslik": "AlphaFold Kinome: Mapping the internal wiring of the cell",
    "kaynak": "Google DeepMind",
    "dil": "en",
@@ -303,15 +303,6 @@
    "link": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
    "ozet": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
    "gorsel": "https://lh3.googleusercontent.com/LRLxiEEuPLUDi2M9RN3Q4FlHLiiT5Fkopb62MESMICuaWPtGDEUdUjohML21wO36hzHdNdfTA8vxArYGFdCyhapMLVnrc-hiOB4Eu9Xzs0WsHeIdOaE=w528-h297-n-nu-rw-lo"
-  },
-  {
-   "baslik": "OpenAI, şiddet riskine karşı ChatGPT'de yeni güvenlik önlemlerini devreye alıyor",
-   "kaynak": "Webrazzi",
-   "dil": "tr",
-   "tarih": "2026-12-10T13:00:00Z",
-   "link": "https://webrazzi.com/2026/12/10/openai-siddet-riskine-karsi-chatgptde-yeni-guvenlik-onlemlerini-devreye-aliyor/",
-   "ozet": "OpenAI, ChatGPT üzerinden şiddet riski taşıyan davranışlara daha erken müdahale etmek amacıyla yeni güvenlik önlemleri geliştiriyor.",
-   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/chatgpt-kapak-397.png"
   },
   {
    "baslik": "Additional privacy information for Australian users",
