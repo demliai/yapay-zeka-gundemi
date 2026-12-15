@@ -1,5 +1,5 @@
 {
- "guncellendi": "2026-12-14T14:04:34Z",
+ "guncellendi": "2026-12-15T12:00:39Z",
  "kaynak_durumu": [
   {
    "kaynak": "Anthropic",
@@ -39,10 +39,136 @@
   {
    "kaynak": "Webtekno",
    "durum": "tamam",
-   "haber": 2
+   "haber": 6
   }
  ],
  "haberler": [
+  {
+   "baslik": "Claude ile artık telefonunuzun ana ekranı için kendi widget'larınızı oluşturabileceksiniz",
+   "kaynak": "Webrazzi",
+   "dil": "tr",
+   "tarih": "2026-12-15T11:00:00Z",
+   "link": "https://webrazzi.com/2026/12/15/claude-ile-artik-telefonunuzun-ana-ekrani-icin-kendi-widget-larinizi-olusturabileceksiniz/",
+   "ozet": "Anthropic, yapay zeka asistanı Claude'un mobil uygulamasına yeni bir özellik ekledi.",
+   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/claude-widget-890.png"
+  },
+  {
+   "baslik": "Next Big App'in çağrı merkezlerine özel geliştirdiği Türkçe ses modeli: Nilly Mini",
+   "kaynak": "Webrazzi",
+   "dil": "tr",
+   "tarih": "2026-12-15T10:00:00Z",
+   "link": "https://webrazzi.com/2026/12/15/next-big-appin-cagri-merkezlerine-ozel-gelistirdigi-turkce-ses-modeli-nilly-mini/",
+   "ozet": "Yapay zeka odaklı ürün stüdyosu Next Big App'in, Webrazzi GSYF'den 3 milyon dolar değerleme üzerinden 300 bin dolar yatırım aldığını geçtiğimiz yılın aralık ayında sizlere…",
+   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/nilly-mini-k-g-997.png"
+  },
+  {
+   "baslik": "OpenAI, ChatGPT’ye Klavye ve Fare Kullanmayı Tarihe Gömecek Bir Özellik Ekledi",
+   "kaynak": "Webtekno",
+   "dil": "tr",
+   "tarih": "2026-12-15T09:23:12Z",
+   "link": "https://www.webtekno.com/chatgpt-klavye-ve-fare-kullanmayi-tarihe-gomecek-ozellik-h230620.html",
+   "ozet": "OpenAI’ın yeni özelliği Skydive, Mac kullanıcılarının bilgisayarlarını ve uygulamalarını yalnızca sesli komutlarla hızlıca yönetmesini sağlıyor.",
+   "gorsel": "https://imgrosetta.webtekno.com/file/702973/702973-640xauto.jpg"
+  },
+  {
+   "baslik": "iOS 27.3 Yayımlandı: İşte Türkçe Siri’den Yapay Zekaya Tüm Yeni Özellikler",
+   "kaynak": "Webtekno",
+   "dil": "tr",
+   "tarih": "2026-12-15T09:19:59Z",
+   "link": "https://www.webtekno.com/ios-27-3-yayimlandi-turkce-siri-yapay-zeka-ozellikleri-h230623.html",
+   "ozet": "Apple, yenilenen Siri’ye Türkçe desteği getiren iOS 27.3 güncellemesini yayımladı.",
+   "gorsel": "https://imgrosetta.webtekno.com/file/702980/702980-640xauto.jpg"
+  },
+  {
+   "baslik": "Nvidia'dan yatırım alan Perplexity'nin değerlemesi 35 milyar dolara ulaştı",
+   "kaynak": "Webrazzi",
+   "dil": "tr",
+   "tarih": "2026-12-15T08:04:33Z",
+   "link": "https://webrazzi.com/2026/12/15/nvidia-dan-yatirim-alan-perplexity-nin-degerlemesi-35-milyar-dolara-ulasti/",
+   "ozet": "Yapay zeka destekli arama motoru Perplexity'nin 20 milyar dolar değerleme üzerinden 200 milyon dolar yatırım aldığının bildirildiğini geçtiğimiz yılın eylül ayında sizlere…",
+   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/perplexity-nvidia-469.png"
+  },
+  {
+   "baslik": "Google, kullanıcılar adına telefon görüşmeleri yapabilen yeni yapay zeka ajanı Gemini Agent'ı tanıttı",
+   "kaynak": "Webrazzi",
+   "dil": "tr",
+   "tarih": "2026-12-15T07:30:00Z",
+   "link": "https://webrazzi.com/2026/12/15/google-kullanicilar-adina-telefon-gorusmeleri-yapabilen-yeni-yapay-zeka-ajani-gemini-agent-i-tanitti/",
+   "ozet": "Yapay zeka ajanları alanındaki çalışmalarına hız veren Google, günlük işlerin yönetimine odaklanan yeni yapay zeka ajanı Gemini Agent'ı tanıttı.",
+   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/gemini-agent-746.png"
+  },
+  {
+   "baslik": "Apple’dan iPhone Satışlarını Uçuracak Yapay Zeka Hamlesi",
+   "kaynak": "Webtekno",
+   "dil": "tr",
+   "tarih": "2026-12-15T06:48:11Z",
+   "link": "https://www.webtekno.com/apple-iphone-yapay-zeka-sunucu-guncellemesi-2027-h230611.html",
+   "ozet": "Apple’ın 2027’de yapay zekâya ayırdığı en büyük yatırım, iPhone’un içinde değil.",
+   "gorsel": "https://imgrosetta.webtekno.com/file/702952/702952-640xauto.jpg"
+  },
+  {
+   "baslik": "OpenAI, bilgisayarı sesle kontrol etmeyi sağlayan Skydive'ı tanıttı",
+   "kaynak": "Webrazzi",
+   "dil": "tr",
+   "tarih": "2026-12-15T06:28:00Z",
+   "link": "https://webrazzi.com/2026/12/15/openai-bilgisayari-sesle-kontrol-etmeyi-saglayan-skydive-i-tanitti/",
+   "ozet": "OpenAI, ChatGPT’nin masaüstü uygulaması için bilgisayarı sesle veya yazıyla kontrol etmeyi sağlayan Skydive’ı kullanıma sundu.",
+   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/skydive-461.png"
+  },
+  {
+   "baslik": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+   "kaynak": "Hugging Face",
+   "dil": "en",
+   "tarih": "2026-12-14T21:49:44Z",
+   "link": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+   "ozet": "",
+   "gorsel": "https://cdn-uploads.huggingface.co/production/uploads/607a8623921db717010c7cae/e-Fg8AtOzE899JCL8V6EK.gif"
+  },
+  {
+   "baslik": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+   "kaynak": "OpenAI",
+   "dil": "en",
+   "tarih": "2026-12-14T20:00:00Z",
+   "link": "https://openai.com/index/norad-tracks-santa-2026",
+   "ozet": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop.",
+   "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/3qAK7ydYzWLqLz2V7SA735/25c75cfd76c2c2ea4ace4556296e4e97/norad-tracks-santa-2026-social.jpg?w=1600&h=900&fit=fill"
+  },
+  {
+   "baslik": "Meet Skydive",
+   "kaynak": "OpenAI",
+   "dil": "en",
+   "tarih": "2026-12-14T18:00:00Z",
+   "link": "https://openai.com/index/meet-skydive",
+   "ozet": "Skydive lets ChatGPT see and operate your Mac in real time.",
+   "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/6y5aYY5EyCijGgcWMLBTyH/741474c664d176a852c575a1244b08ef/meet-skydive-open-graph.png?w=1600&h=900&fit=fill"
+  },
+  {
+   "baslik": "Is insurance the answer?",
+   "kaynak": "OpenAI",
+   "dil": "en",
+   "tarih": "2026-12-14T18:00:00Z",
+   "link": "https://openai.com/index/is-insurance-the-answer",
+   "ozet": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+   "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/2Mgkb9Q7cC8HCLQEnRuBu4/65a5d38010ff739865088900e33b24dc/is-insurance-the-answer-social.png?w=1600&h=900&fit=fill"
+  },
+  {
+   "baslik": "Gemini Live Artık Aynı Sohbette Hem Yazmanıza Hem Konuşmanıza İzin Veriyor",
+   "kaynak": "Webtekno",
+   "dil": "tr",
+   "tarih": "2026-12-14T14:41:29Z",
+   "link": "https://www.webtekno.com/gemini-live-hem-yazmaniza-hem-konusmaniza-izin-veriyor-h230590.html",
+   "ozet": "Google'ın yeni Gemini Live güncellemesi, oturumu sonlandırmadan aynı sohbet içinde hem sesli hem de yazılı iletişim kurmanızı sağlıyor.",
+   "gorsel": "https://imgrosetta.webtekno.com/file/702790/702790-640xauto.jpg"
+  },
+  {
+   "baslik": "Google, yapay zeka girişimi Mercor ile çalışmalarını askıya aldı",
+   "kaynak": "Webrazzi",
+   "dil": "tr",
+   "tarih": "2026-12-14T14:30:00Z",
+   "link": "https://webrazzi.com/2026/12/14/google-yapay-zeka-girisimi-mercor-ile-calismalarini-askiya-aldi/",
+   "ozet": "Google'ın yapay zeka modellerinin eğitimi için veri etiketleme hizmetleri sunan Mercor ile çalışmalarını askıya aldığı bildirildi.",
+   "gorsel": "https://cdn.webrazzi.com/uploads/2025/10/google-992.png"
+  },
   {
    "baslik": "Anthropic CEO'su Dario Amodei: Yapay zeka modellerinin nasıl çalıştığını bilmiyoruz",
    "kaynak": "Webrazzi",
@@ -60,6 +186,15 @@
    "link": "https://www.webtekno.com/openai-ilk-yapay-zeka-cihazinin-ozellikleri-sizdirildi-h230581.html",
    "ozet": "OpenAI’ın 2027’de tanıtacağı 400 dolarlık, kameralı ve ekransız halka şeklindeki yeni yapay zekâ cihazının özellikleri ve tasarımı sızdırıldı.",
    "gorsel": "https://imgrosetta.webtekno.com/file/702784/702784-640xauto.jpg"
+  },
+  {
+   "baslik": "Preserving human understanding in the age of superintelligence",
+   "kaynak": "OpenAI",
+   "dil": "en",
+   "tarih": "2026-12-14T12:00:00Z",
+   "link": "https://openai.com/index/preserving-human-understanding",
+   "ozet": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+   "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/5hNEV9qo2B6yt59RS3AYGq/1d0ce408f0ac9c8bab9de60362c1344b/preserving-human-understanding-social.png?w=1600&h=900&fit=fill"
   },
   {
    "baslik": "OpenAI, Jony Ive ile geliştirdiği yapay zeka cihazının tanıtımını 2027'ye erteledi",
@@ -107,6 +242,33 @@
    "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/gpt-63-astra-24.png"
   },
   {
+   "baslik": "How teams across MIXI build software with Codex",
+   "kaynak": "OpenAI",
+   "dil": "en",
+   "tarih": "2026-12-14T00:00:00Z",
+   "link": "https://openai.com/business/customer-stories/mixi-codex",
+   "ozet": "MIXI uses Codex to test mobile games and build tools across teams.",
+   "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/7MwRMqOYBAQlhPCLOS5lIQ/d5a1ee8a10dfb6b4d9b6431a4312fc11/MIXI-Codex-SEO.png?w=1600&h=900&fit=fill"
+  },
+  {
+   "baslik": "At CodeRabbit, a designer turns ideas into software with Codex",
+   "kaynak": "OpenAI",
+   "dil": "en",
+   "tarih": "2026-12-14T00:00:00Z",
+   "link": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+   "ozet": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+   "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/5D7ibX3F3SfydZv2nlxRtG/bfeb6bcb73c0e33a5b644601e5bb025a/CodeRabbit-Apricot-SEO.png?w=1600&h=900&fit=fill"
+  },
+  {
+   "baslik": "Ollive AI keeps agents in check with the Decisions API and Codex",
+   "kaynak": "OpenAI",
+   "dil": "en",
+   "tarih": "2026-12-14T00:00:00Z",
+   "link": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+   "ozet": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+   "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/tOrPMx3iF4DzejSEW2A98/c3a4f860afa1ab3a2adb6ff846f5fd66/Ollive-AI-SEO.png?w=1600&h=900&fit=fill"
+  },
+  {
    "baslik": "Introducing GPT‑6.3 Astra",
    "kaynak": "OpenAI",
    "dil": "en",
@@ -132,60 +294,6 @@
    "link": "https://webrazzi.com/2026/12/11/anthropic-yapay-zeka-risk-degerlendirmesini-guncelledi-yeni-modelin-egitimi-ertelendi/",
    "ozet": "Anthropic, ağustos ayında yayınladığı risk değerlendirme raporuna ilişkin iki yeni güncelleme paylaştı.",
    "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/anthropic-logo-618.png"
-  },
-  {
-   "baslik": "Rogo, 3,75 milyar dolar değerleme üzerinden 400 milyon dolar yatırım aldı",
-   "kaynak": "Webrazzi",
-   "dil": "tr",
-   "tarih": "2026-12-11T13:00:00Z",
-   "link": "https://webrazzi.com/2026/12/11/rogo-3-75-milyar-dolar-degerleme-uzerinden-400-milyon-dolar-yatirim-aldi/",
-   "ozet": "Yapay zeka destekli fintech şirketi Rogo, 400 milyon dolar yatırım aldı.",
-   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/rogo-kapak-893.png"
-  },
-  {
-   "baslik": "Chrome'daki Gemini, kaydedilen yapay zeka becerilerini otomatik olarak kullanabilecek",
-   "kaynak": "Webrazzi",
-   "dil": "tr",
-   "tarih": "2026-12-11T12:00:00Z",
-   "link": "https://webrazzi.com/2026/12/11/chrome-daki-gemini-kaydedilen-yapay-zeka-becerilerini-otomatik-olarak-kullanabilecek/",
-   "ozet": "Google, Chrome'a entegre ettiği yapay zeka asistanı Gemini'ın Skills (beceriler) özelliğini üç yeni güncellemeyle geliştirdiğini duyurdu.",
-   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/skills-chrome-347.png"
-  },
-  {
-   "baslik": "Runlayer, 850 milyon dolar değerleme üzerinden 90 milyon dolar yatırım aldı",
-   "kaynak": "Webrazzi",
-   "dil": "tr",
-   "tarih": "2026-12-11T11:00:00Z",
-   "link": "https://webrazzi.com/2026/12/11/runlayer-850-milyon-dolar-degerleme-uzerinden-90-milyon-dolar-yatirim-aldi/",
-   "ozet": "Kurumsal yapay zeka güvenliği şirketi Runlayer, 90 milyon dolar yatırım aldı.",
-   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/runlayer-221.png"
-  },
-  {
-   "baslik": "Grok Bot, Apple Watch'a geldi",
-   "kaynak": "Webrazzi",
-   "dil": "tr",
-   "tarih": "2026-12-11T10:00:00Z",
-   "link": "https://webrazzi.com/2026/12/11/grok-bot-apple-watch-a-geldi/",
-   "ozet": "Grok Bot, dün aldığı güncellemeyle Apple Watch’a geldi.",
-   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/grok-bot-watch-8.png"
-  },
-  {
-   "baslik": "TÜBİTAK'ın geliştirdiği Türkçe büyük dil modeli ailesi BİLGE kullanıma sunuldu",
-   "kaynak": "Webrazzi",
-   "dil": "tr",
-   "tarih": "2026-12-11T09:44:53Z",
-   "link": "https://webrazzi.com/2026/12/11/tubitakin-gelistirdigi-turkce-buyuk-dil-modeli-ailesi-bilge-kullanima-sunuldu/",
-   "ozet": "TÜBİTAK Bilişim ve Bilgi Güvenliği İleri Teknolojiler Araştırma Merkezi (BİLGEM) tarafından geliştirilen Türkçe büyük dil modeli ailesi BİLGE, bugün kullanıma sunuldu.",
-   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/bilge-tubitak-574.png"
-  },
-  {
-   "baslik": "Anthropic, Claude Duet'i Türkiye dahil 153 ülkede kullanıma sundu",
-   "kaynak": "Webrazzi",
-   "dil": "tr",
-   "tarih": "2026-12-11T09:00:00Z",
-   "link": "https://webrazzi.com/2026/12/11/anthropic-claude-dueti-turkiye-dahil-153-ulkede-kullanima-sundu/",
-   "ozet": "Anthropic'in ekim ayında, görevleri arka planda yürüten yapay zeka ajanı Claude Duet'i tanıttığını sizlere aktarmıştık.",
-   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/claude-duet-905.png"
   },
   {
    "baslik": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
@@ -323,15 +431,6 @@
    "gorsel": "https://cdn-uploads.huggingface.co/production/uploads/6468b319b2321e47d3267049/UlkIoHF8utiV_2uPcieKD.gif"
   },
   {
-   "baslik": "Reconstructing molecular structures with AI",
-   "kaynak": "OpenAI",
-   "dil": "en",
-   "tarih": "2026-12-10T08:00:00Z",
-   "link": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-   "ozet": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks.",
-   "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/5cpdDuGFAF9RnbxGAmqKTr/daaa9e353a4e501bd6f036d2f6834bab/reconstructing-molecular-structures-with-ai-social.png?w=1600&h=900&fit=fill"
-  },
-  {
    "baslik": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
    "kaynak": "Anthropic",
    "dil": "en",
@@ -386,24 +485,6 @@
    "gorsel": "https://cdn-uploads.huggingface.co/production/uploads/6a725daa5ca641a21ab61956/xwsPBv6EmWbRSZIAiZMyB.png"
   },
   {
-   "baslik": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-   "kaynak": "OpenAI",
-   "dil": "en",
-   "tarih": "2026-12-09T18:00:00Z",
-   "link": "https://openai.com/index/violence-interventions-in-chatgpt",
-   "ozet": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
-   "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/6DVsyPAAqIbAIekonBYrY7/c3feed6f527e0580b14a9b3c8061d0b7/violence-interventions-in-chatgpt-social.png?w=1600&h=900&fit=fill"
-  },
-  {
-   "baslik": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
-   "kaynak": "Hugging Face",
-   "dil": "en",
-   "tarih": "2026-12-09T17:04:49Z",
-   "link": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
-   "ozet": "",
-   "gorsel": "https://cdn-uploads.huggingface.co/production/uploads/649d9ad1500fd8d51a675a93/bU3HqSuURgkn_11rg9haM.png"
-  },
-  {
    "baslik": "We’re co-designing an AI research assistant for policymakers.",
    "kaynak": "Google AI / Gemini",
    "dil": "en",
@@ -413,24 +494,6 @@
    "gorsel": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/01_Body_Photo_-_Policy_Compass_.max-600x600.format-webp.webp"
   },
   {
-   "baslik": "How Mazda and OpenAI are rethinking automotive design with Astra",
-   "kaynak": "OpenAI",
-   "dil": "en",
-   "tarih": "2026-12-09T16:00:00Z",
-   "link": "https://openai.com/index/mazda-openai-automotive-design-astra",
-   "ozet": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
-   "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/1bnaBYCERiCxW37ZXdSIFr/77e342c3a6ef97573d2b02a24a586029/mazda-openai-automotive-design-astra-social.png?w=1600&h=900&fit=fill"
-  },
-  {
-   "baslik": "How much water and electricity does AI use?",
-   "kaynak": "OpenAI",
-   "dil": "en",
-   "tarih": "2026-12-09T09:00:00Z",
-   "link": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-   "ozet": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries.",
-   "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/7Aae6wokZ2a4HDnvg2n2sD/a3684220c0b37e946e680650fa819426/how-much-water-and-electricity-does-ai-use-social.png?w=1600&h=900&fit=fill"
-  },
-  {
    "baslik": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
    "kaynak": "Hugging Face",
    "dil": "en",
@@ -438,15 +501,6 @@
    "link": "https://huggingface.co/blog/recall-eval",
    "ozet": "",
    "gorsel": "https://huggingface.co/blog/assets/recall-eval/thumbnail.jpg"
-  },
-  {
-   "baslik": "Scaling a coordinated response to critical vulnerabilities",
-   "kaynak": "OpenAI",
-   "dil": "en",
-   "tarih": "2026-12-08T18:00:00Z",
-   "link": "https://openai.com/index/vulnerability-response-with-ai",
-   "ozet": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
-   "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/3CVU88rLjMFTtBOWozIHvQ/1b46d9532542cbe2c7d68a33cef7df8c/vulnerability-response-with-ai-social.png?w=1600&h=900&fit=fill"
   },
   {
    "baslik": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
@@ -474,24 +528,6 @@
    "link": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
    "ozet": "",
    "gorsel": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana__blog-header__light__16-9.width-1300.png"
-  },
-  {
-   "baslik": "Perplexity builds and secures AI search with Codex and Daybreak",
-   "kaynak": "OpenAI",
-   "dil": "en",
-   "tarih": "2026-12-08T08:00:00Z",
-   "link": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
-   "ozet": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
-   "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/wGvW7AaxivnlRvLvZU7CE/146fd791b18b52b67dbb0a3692357a72/square.png?w=1600&h=900&fit=fill"
-  },
-  {
-   "baslik": "Millennium expands access to OpenAI models and expertise",
-   "kaynak": "OpenAI",
-   "dil": "en",
-   "tarih": "2026-12-08T05:00:00Z",
-   "link": "https://openai.com/index/millennium-expands-openai-access",
-   "ozet": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement.",
-   "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/5pt7orUcBpvyslllK9o1Wx/0ebb634a9199ac3dc43c8b18035b6aba/millennium-expands-openai-access-social.png?w=1600&h=900&fit=fill"
   },
   {
    "baslik": "Post-quantum SSH on the Hub",
