@@ -1,5 +1,5 @@
 {
- "guncellendi": "2026-12-15T12:00:39Z",
+ "guncellendi": "2026-12-16T05:56:54Z",
  "kaynak_durumu": [
   {
    "kaynak": "Anthropic",
@@ -44,6 +44,123 @@
  ],
  "haberler": [
   {
+   "baslik": "Lyria 4: Evolving music generation into co-production",
+   "kaynak": "Google DeepMind",
+   "dil": "en",
+   "tarih": "2026-12-15T18:01:30Z",
+   "link": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+   "ozet": "",
+   "gorsel": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/lyria_blog_social-share_16-9.width-1300.png"
+  },
+  {
+   "baslik": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+   "kaynak": "Hugging Face",
+   "dil": "en",
+   "tarih": "2026-12-15T18:00:53Z",
+   "link": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+   "ozet": "",
+   "gorsel": "https://cdn-uploads.huggingface.co/production/uploads/6a3a5406ee74945e9f5fa547/u9vCeCzVpPfYz-xp9lgbe.png"
+  },
+  {
+   "baslik": "The judgement bubble",
+   "kaynak": "OpenAI",
+   "dil": "en",
+   "tarih": "2026-12-15T18:00:00Z",
+   "link": "https://openai.com/index/the-judgement-bubble",
+   "ozet": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+   "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/rQkvxp3xCHgrPE6rHmw1t/b87ef2638b8f0555ae8b85c12577f2ca/judgement-bubble-01.png?w=1600&h=900&fit=fill"
+  },
+  {
+   "baslik": "Dynamic Weird Machine Programming",
+   "kaynak": "OpenAI",
+   "dil": "en",
+   "tarih": "2026-12-15T18:00:00Z",
+   "link": "https://openai.com/index/dynamic-weird-machine-programming",
+   "ozet": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability.",
+   "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/6d9tdxmDBdbL2DutOYBSfU/3283c238f891d74f56a0124f12097157/dynamic-weird-machine-programming-social.png?w=1600&h=900&fit=fill"
+  },
+  {
+   "baslik": "A more helpful creative agent in Google Flow",
+   "kaynak": "Google AI / Gemini",
+   "dil": "en",
+   "tarih": "2026-12-15T18:00:00Z",
+   "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+   "ozet": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
+   "gorsel": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/GoogleFlowAgent_BlogHero_FINAL_.max-600x600.format-webp.webp"
+  },
+  {
+   "baslik": "How Gemini 4 is helping scientists accelerate their research",
+   "kaynak": "Google DeepMind",
+   "dil": "en",
+   "tarih": "2026-12-15T17:53:30Z",
+   "link": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+   "ozet": "",
+   "gorsel": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/accelerating-science__header__16x9.width-1300.png"
+  },
+  {
+   "baslik": "How Gemini 4 is helping scientists accelerate their research",
+   "kaynak": "Google AI / Gemini",
+   "dil": "en",
+   "tarih": "2026-12-15T17:30:00Z",
+   "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+   "ozet": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
+   "gorsel": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/accelerating-science__header__1.max-600x600.format-webp.webp"
+  },
+  {
+   "baslik": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+   "kaynak": "Hugging Face",
+   "dil": "en",
+   "tarih": "2026-12-15T15:47:52Z",
+   "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+   "ozet": "",
+   "gorsel": "https://cdn-uploads.huggingface.co/production/uploads/668e37fd9c9aa124a3c867e8/B6XIdSgjxasvDx-HgSSHe.png"
+  },
+  {
+   "baslik": "Building Robust and Domain-Adapted Tabular Foundation Models",
+   "kaynak": "Hugging Face",
+   "dil": "en",
+   "tarih": "2026-12-15T15:13:08Z",
+   "link": "https://huggingface.co/blog/ibm-research/rad-tfm",
+   "ozet": "",
+   "gorsel": "https://cdn-uploads.huggingface.co/production/uploads/6b19bd9b9cdf7926bd6b22ab/WKT9yxLwroriz9-1ZiCtM.gif"
+  },
+  {
+   "baslik": "Meta, Yapay Zekâyı Eğitmek İçin 20 Milyon Basılı Kitabı Satın Alıp Parçalamayı Planlamış!",
+   "kaynak": "Webtekno",
+   "dil": "tr",
+   "tarih": "2026-12-15T15:08:15Z",
+   "link": "https://www.webtekno.com/meta-yapay-zeka-egitimi-20-milyon-kitap-plani-h230671.html",
+   "ozet": "Gizliliği kaldırılan mahkeme belgelerine göre Meta, yapay zekâ modellerini eğitmek için milyonlarca basılı kitabı satın alıp sırtlarını keserek sayfa sayfa taramayı planlamış.",
+   "gorsel": "https://imgrosetta.webtekno.com/file/703093/703093-640xauto.jpg"
+  },
+  {
+   "baslik": "How scientists really use AI, according to new data",
+   "kaynak": "Google AI / Gemini",
+   "dil": "en",
+   "tarih": "2026-12-15T15:00:00Z",
+   "link": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+   "ozet": "New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions.",
+   "gorsel": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Hero-ais-dark.max-600x600.format-webp.webp"
+  },
+  {
+   "baslik": "3 things we learned from 60 million AI interactions",
+   "kaynak": "Google AI / Gemini",
+   "dil": "en",
+   "tarih": "2026-12-15T14:00:00Z",
+   "link": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+   "ozet": "AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work.",
+   "gorsel": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Hero-atlas-2.0-dark.max-600x600.format-webp.webp"
+  },
+  {
+   "baslik": "Apple, Siri AI'a Türkçe dil desteği getirirken iki yapay zeka özelliğini erteledi",
+   "kaynak": "Webrazzi",
+   "dil": "tr",
+   "tarih": "2026-12-15T13:00:00Z",
+   "link": "https://webrazzi.com/2026/12/15/apple-siri-ai-a-turkce-dil-destegi-getirirken-iki-yapay-zeka-ozelligini-erteledi/",
+   "ozet": "Apple, yapay zeka destekli sesli asistanı Siri AI'ın yeteneklerini genişletmeye devam ediyor.",
+   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/siri-ai-615.png"
+  },
+  {
    "baslik": "Claude ile artık telefonunuzun ana ekranı için kendi widget'larınızı oluşturabileceksiniz",
    "kaynak": "Webrazzi",
    "dil": "tr",
@@ -60,6 +177,15 @@
    "link": "https://webrazzi.com/2026/12/15/next-big-appin-cagri-merkezlerine-ozel-gelistirdigi-turkce-ses-modeli-nilly-mini/",
    "ozet": "Yapay zeka odaklı ürün stüdyosu Next Big App'in, Webrazzi GSYF'den 3 milyon dolar değerleme üzerinden 300 bin dolar yatırım aldığını geçtiğimiz yılın aralık ayında sizlere…",
    "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/nilly-mini-k-g-997.png"
+  },
+  {
+   "baslik": "Gemini Decision 2: A frontier decision model",
+   "kaynak": "Google DeepMind",
+   "dil": "en",
+   "tarih": "2026-12-15T09:55:26Z",
+   "link": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+   "ozet": "",
+   "gorsel": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-decision-2__key-artlockup__light.width-1300.png"
   },
   {
    "baslik": "OpenAI, ChatGPT’ye Klavye ve Fare Kullanmayı Tarihe Gömecek Bir Özellik Ekledi",
@@ -89,6 +215,15 @@
    "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/perplexity-nvidia-469.png"
   },
   {
+   "baslik": "How Meesho lets AI clear low-risk pull requests",
+   "kaynak": "OpenAI",
+   "dil": "en",
+   "tarih": "2026-12-15T08:00:00Z",
+   "link": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+   "ozet": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+   "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/1ZxLeBjivfDXeYCjecRiM5/97480570d4b4c9a6afa77ecb7b76e762/meesho-vellum-seo-layout-proof.png?w=1600&h=900&fit=fill"
+  },
+  {
    "baslik": "Google, kullanıcılar adına telefon görüşmeleri yapabilen yeni yapay zeka ajanı Gemini Agent'ı tanıttı",
    "kaynak": "Webrazzi",
    "dil": "tr",
@@ -116,13 +251,49 @@
    "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/skydive-461.png"
   },
   {
-   "baslik": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+   "baslik": "AI use is accelerating. So is the gap between companies.",
+   "kaynak": "OpenAI",
+   "dil": "en",
+   "tarih": "2026-12-15T06:00:00Z",
+   "link": "https://openai.com/index/enterprise-ai-in-2027",
+   "ozet": "Enterprise AI use more than doubled in 2026, and agents spread across industries.",
+   "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/6fxNSk4ecVDGBNzgE87Q96/c93ce5d7c13c3070617e7dd4626da8c6/ai-use-is-accelerating-social-violet.png?w=1600&h=900&fit=fill"
+  },
+  {
+   "baslik": "Policy principles for embedding independent evaluators in frontier AI companies",
+   "kaynak": "Anthropic",
+   "dil": "en",
+   "tarih": "2026-12-15T00:00:00Z",
+   "link": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+   "ozet": "Seven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government action.",
+   "gorsel": "https://assets.claude.com/8b97bc734afd803d127c621680d270f04e9a56f6.jpg"
+  },
+  {
+   "baslik": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
+   "kaynak": "Anthropic",
+   "dil": "en",
+   "tarih": "2026-12-15T00:00:00Z",
+   "link": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+   "ozet": "Our report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Ukraine, and how we responded.",
+   "gorsel": "https://assets.claude.com/0e4f1f705b3d2e48f42be98bdf6e572af63647a0.webp"
+  },
+  {
+   "baslik": "Introducing Diffusers.js: local image, video and music generation in your browser",
    "kaynak": "Hugging Face",
    "dil": "en",
-   "tarih": "2026-12-14T21:49:44Z",
-   "link": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+   "tarih": "2026-12-15T00:00:00Z",
+   "link": "https://huggingface.co/blog/diffusersjs",
    "ozet": "",
-   "gorsel": "https://cdn-uploads.huggingface.co/production/uploads/607a8623921db717010c7cae/e-Fg8AtOzE899JCL8V6EK.gif"
+   "gorsel": "https://huggingface.co/blog/assets/diffusersjs/thumbnail.png"
+  },
+  {
+   "baslik": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+   "kaynak": "Hugging Face",
+   "dil": "en",
+   "tarih": "2026-12-15T00:00:00Z",
+   "link": "https://huggingface.co/blog/phonon-small",
+   "ozet": "",
+   "gorsel": "https://huggingface.co/blog/assets/phonon-small/thumbnail.png"
   },
   {
    "baslik": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
@@ -224,15 +395,6 @@
    "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/city-katalog-564.png"
   },
   {
-   "baslik": "Microsoft Başkanı'ndan Uyarı: \"Yapay Zekâya Önümüzdeki İki Ay İçinde Dikkat Edilmeli\"",
-   "kaynak": "Webtekno",
-   "dil": "tr",
-   "tarih": "2026-12-14T07:33:31Z",
-   "link": "https://www.webtekno.com/microsoft-baskanindan-yapay-zeka-uyarisi-h230545.html",
-   "ozet": "Microsoft Başkanı Brad Smith, kontrolsüz gelişen yapay zekânın 60 gün içinde kritik altyapılarda büyük bir kazaya yol açabileceği uyarısında bulundu.",
-   "gorsel": "https://imgrosetta.webtekno.com/file/702703/702703-640xauto.jpg"
-  },
-  {
    "baslik": "OpenAI, yeni yapay zeka modeli GPT-6.3 Astra'yı tanıttı",
    "kaynak": "Webrazzi",
    "dil": "tr",
@@ -242,13 +404,13 @@
    "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/gpt-63-astra-24.png"
   },
   {
-   "baslik": "How teams across MIXI build software with Codex",
+   "baslik": "Ollive AI keeps agents in check with the Decisions API and Codex",
    "kaynak": "OpenAI",
    "dil": "en",
    "tarih": "2026-12-14T00:00:00Z",
-   "link": "https://openai.com/business/customer-stories/mixi-codex",
-   "ozet": "MIXI uses Codex to test mobile games and build tools across teams.",
-   "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/7MwRMqOYBAQlhPCLOS5lIQ/d5a1ee8a10dfb6b4d9b6431a4312fc11/MIXI-Codex-SEO.png?w=1600&h=900&fit=fill"
+   "link": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+   "ozet": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+   "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/tOrPMx3iF4DzejSEW2A98/c3a4f860afa1ab3a2adb6ff846f5fd66/Ollive-AI-SEO.png?w=1600&h=900&fit=fill"
   },
   {
    "baslik": "At CodeRabbit, a designer turns ideas into software with Codex",
@@ -260,13 +422,13 @@
    "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/5D7ibX3F3SfydZv2nlxRtG/bfeb6bcb73c0e33a5b644601e5bb025a/CodeRabbit-Apricot-SEO.png?w=1600&h=900&fit=fill"
   },
   {
-   "baslik": "Ollive AI keeps agents in check with the Decisions API and Codex",
+   "baslik": "How teams across MIXI build software with Codex",
    "kaynak": "OpenAI",
    "dil": "en",
    "tarih": "2026-12-14T00:00:00Z",
-   "link": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
-   "ozet": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
-   "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/tOrPMx3iF4DzejSEW2A98/c3a4f860afa1ab3a2adb6ff846f5fd66/Ollive-AI-SEO.png?w=1600&h=900&fit=fill"
+   "link": "https://openai.com/business/customer-stories/mixi-codex",
+   "ozet": "MIXI uses Codex to test mobile games and build tools across teams.",
+   "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/7MwRMqOYBAQlhPCLOS5lIQ/d5a1ee8a10dfb6b4d9b6431a4312fc11/MIXI-Codex-SEO.png?w=1600&h=900&fit=fill"
   },
   {
    "baslik": "Introducing GPT‑6.3 Astra",
@@ -287,24 +449,6 @@
    "gorsel": "https://lh3.googleusercontent.com/l4xAyNdFqTvf7Gq0-vFFb9rOxZsT83EKtwMwrEHPJZ6lWW6tN64FrGiY75EouIScIGGzc34TLs6oUc65zE5BBb4uKSbocqsRCK16hE8mypUIeQlK2w=w528-h297-n-nu-rw-lo"
   },
   {
-   "baslik": "Anthropic, yapay zeka risk değerlendirmesini güncelledi: Yeni modelin eğitimi ertelendi",
-   "kaynak": "Webrazzi",
-   "dil": "tr",
-   "tarih": "2026-12-11T14:00:00Z",
-   "link": "https://webrazzi.com/2026/12/11/anthropic-yapay-zeka-risk-degerlendirmesini-guncelledi-yeni-modelin-egitimi-ertelendi/",
-   "ozet": "Anthropic, ağustos ayında yayınladığı risk değerlendirme raporuna ilişkin iki yeni güncelleme paylaştı.",
-   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/anthropic-logo-618.png"
-  },
-  {
-   "baslik": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-   "kaynak": "OpenAI",
-   "dil": "en",
-   "tarih": "2026-12-11T00:00:00Z",
-   "link": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-   "ozet": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber.",
-   "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/5OH75rfTFeORS6gHNTNelA/4082d4baf7c39f79525de0e9857f0970/Mozilla_SEO.png?w=1600&h=900&fit=fill"
-  },
-  {
    "baslik": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
    "kaynak": "Hugging Face",
    "dil": "en",
@@ -321,15 +465,6 @@
    "link": "https://huggingface.co/blog/hf-s3ream",
    "ozet": "",
    "gorsel": "https://huggingface.co/blog/assets/hf-s3ream/thumbnail.png"
-  },
-  {
-   "baslik": "The Open Data Behind Nemotron Models",
-   "kaynak": "Hugging Face",
-   "dil": "en",
-   "tarih": "2026-12-10T19:15:09Z",
-   "link": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
-   "ozet": "",
-   "gorsel": "https://cdn-uploads.huggingface.co/production/uploads/68d2fec8856b85d927e44d32/bYDLlZ7wNENkPPLdi-NfX.png"
   },
   {
    "baslik": "Accurate, robust transcription for real-world audio",
@@ -386,24 +521,6 @@
    "gorsel": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/Wk_3rI123oP2lzt2RJjVt.png"
   },
   {
-   "baslik": "Investing in San Francisco",
-   "kaynak": "OpenAI",
-   "dil": "en",
-   "tarih": "2026-12-10T15:00:00Z",
-   "link": "https://openai.com/index/investing-in-san-francisco-housing",
-   "ozet": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund.",
-   "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/5jEQZpUot57PqIUPJZOgCH/be3a1a57c4721b9ad05cb7de89fe6d33/investing-in-san-francisco-social.png?w=1600&h=900&fit=fill"
-  },
-  {
-   "baslik": "Honoring human rights defenders",
-   "kaynak": "OpenAI",
-   "dil": "en",
-   "tarih": "2026-12-10T14:00:00Z",
-   "link": "https://openai.com/index/honoring-human-rights-defenders",
-   "ozet": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI.",
-   "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/Xdmtv5tdXIocz3bPm5yfj/5edcd08c885e9947fdc6349dfeedd7a9/honoring-human-rights-defenders-social.png?w=1600&h=900&fit=fill"
-  },
-  {
    "baslik": "AlphaFold Kinome: Mapping the internal wiring of the cell",
    "kaynak": "Google DeepMind",
    "dil": "en",
@@ -411,15 +528,6 @@
    "link": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
    "ozet": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
    "gorsel": "https://lh3.googleusercontent.com/LRLxiEEuPLUDi2M9RN3Q4FlHLiiT5Fkopb62MESMICuaWPtGDEUdUjohML21wO36hzHdNdfTA8vxArYGFdCyhapMLVnrc-hiOB4Eu9Xzs0WsHeIdOaE=w528-h297-n-nu-rw-lo"
-  },
-  {
-   "baslik": "Additional privacy information for Australian users",
-   "kaynak": "OpenAI",
-   "dil": "en",
-   "tarih": "2026-12-10T12:00:00Z",
-   "link": "https://openai.com/policies/au-privacy-information",
-   "ozet": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
-   "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/2ZvnganSbDqeRLZ86SMUZU/897adb4c64135c37304a5999b96f77aa/au-privacy-information-social.png?w=1600&h=900&fit=fill"
   },
   {
    "baslik": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
@@ -476,15 +584,6 @@
    "gorsel": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/google-ai-ultra-3p-hero-2784x15.max-600x600.format-webp_EbHudC1.webp"
   },
   {
-   "baslik": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
-   "kaynak": "Hugging Face",
-   "dil": "en",
-   "tarih": "2026-12-09T19:14:53Z",
-   "link": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
-   "ozet": "",
-   "gorsel": "https://cdn-uploads.huggingface.co/production/uploads/6a725daa5ca641a21ab61956/xwsPBv6EmWbRSZIAiZMyB.png"
-  },
-  {
    "baslik": "We’re co-designing an AI research assistant for policymakers.",
    "kaynak": "Google AI / Gemini",
    "dil": "en",
@@ -492,24 +591,6 @@
    "link": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
    "ozet": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa.",
    "gorsel": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/01_Body_Photo_-_Policy_Compass_.max-600x600.format-webp.webp"
-  },
-  {
-   "baslik": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
-   "kaynak": "Hugging Face",
-   "dil": "en",
-   "tarih": "2026-12-09T00:00:00Z",
-   "link": "https://huggingface.co/blog/recall-eval",
-   "ozet": "",
-   "gorsel": "https://huggingface.co/blog/assets/recall-eval/thumbnail.jpg"
-  },
-  {
-   "baslik": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
-   "kaynak": "Google AI / Gemini",
-   "dil": "en",
-   "tarih": "2026-12-08T17:00:00Z",
-   "link": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
-   "ozet": "Create and edit images in Google Search with Nano Banana 3.",
-   "gorsel": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/1920x1080_Holiday_Sweaters.max-600x600.format-webp.webp"
   },
   {
    "baslik": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
@@ -521,6 +602,15 @@
    "gorsel": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Trends_and_Holiday_Google_Analy.max-600x600.format-webp.webp"
   },
   {
+   "baslik": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+   "kaynak": "Google AI / Gemini",
+   "dil": "en",
+   "tarih": "2026-12-08T17:00:00Z",
+   "link": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+   "ozet": "Create and edit images in Google Search with Nano Banana 3.",
+   "gorsel": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/1920x1080_Holiday_Sweaters.max-600x600.format-webp.webp"
+  },
+  {
    "baslik": "Nano Banana 3 brings precise creative control to your images",
    "kaynak": "Google DeepMind",
    "dil": "en",
@@ -530,24 +620,6 @@
    "gorsel": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana__blog-header__light__16-9.width-1300.png"
   },
   {
-   "baslik": "Post-quantum SSH on the Hub",
-   "kaynak": "Hugging Face",
-   "dil": "en",
-   "tarih": "2026-12-08T00:00:00Z",
-   "link": "https://huggingface.co/blog/ssh-post-quantum",
-   "ozet": "",
-   "gorsel": "https://huggingface.co/blog/assets/ssh-post-quantum/thumbnail.png"
-  },
-  {
-   "baslik": "Join Google and Kaggle’s new AI Evaluation Intensive",
-   "kaynak": "Google AI / Gemini",
-   "dil": "en",
-   "tarih": "2026-12-07T18:00:00Z",
-   "link": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
-   "ozet": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
-   "gorsel": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Kaggle_Technical-Overlay_Benchm.max-600x600.format-webp.webp"
-  },
-  {
    "baslik": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
    "kaynak": "Anthropic",
    "dil": "en",
@@ -555,33 +627,6 @@
    "link": "https://www.anthropic.com/news/joint-statement-cryptography",
    "ozet": "We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why…",
    "gorsel": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg"
-  },
-  {
-   "baslik": "Introducing mid-conversation instructions in the Gemini API",
-   "kaynak": "Google AI / Gemini",
-   "dil": "en",
-   "tarih": "2026-12-03T18:00:00Z",
-   "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-   "ozet": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
-   "gorsel": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_light_1a_horizon_2784x1566.max-600x600.format-webp.webp"
-  },
-  {
-   "baslik": "The latest AI news we announced in November 2026",
-   "kaynak": "Google AI / Gemini",
-   "dil": "en",
-   "tarih": "2026-12-03T17:00:00Z",
-   "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
-   "ozet": "Here are Google’s latest AI updates from November 2026",
-   "gorsel": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AI_Recap_November_hero.max-600x600.format-webp.webp"
-  },
-  {
-   "baslik": "3 Gemini holiday trends — and prompts to try",
-   "kaynak": "Google AI / Gemini",
-   "dil": "en",
-   "tarih": "2026-12-03T14:00:00Z",
-   "link": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
-   "ozet": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.",
-   "gorsel": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_Holiday_Trends.max-600x600.format-webp.webp"
   },
   {
    "baslik": "Joint statement on transition to post-quantum cryptography",
@@ -755,24 +800,6 @@
    "gorsel": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-4-neon__blog-header__sm.width-1300.png"
   },
   {
-   "baslik": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
-   "kaynak": "Google DeepMind",
-   "dil": "en",
-   "tarih": "2026-11-18T21:35:43Z",
-   "link": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
-   "ozet": "",
-   "gorsel": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/A2A__S2ST_Bundle__blog_header__light__static_.width-1300.png"
-  },
-  {
-   "baslik": "Genie 4 is now available",
-   "kaynak": "Google DeepMind",
-   "dil": "en",
-   "tarih": "2026-11-18T18:13:42Z",
-   "link": "https://deepmind.google/blog/genie-4-is-now-available/",
-   "ozet": "",
-   "gorsel": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/resized_ProjectGenie_Thumbnail_v02.width-1300.png"
-  },
-  {
    "baslik": "Anthropic prices initial public offering",
    "kaynak": "Anthropic",
    "dil": "en",
@@ -780,15 +807,6 @@
    "link": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
    "ozet": "",
    "gorsel": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg"
-  },
-  {
-   "baslik": "Introducing Gemini 4 Hydrogen",
-   "kaynak": "Google DeepMind",
-   "dil": "en",
-   "tarih": "2026-11-12T18:00:50Z",
-   "link": "https://deepmind.google/blog/introducing-gemini-4-hydrogen/",
-   "ozet": "",
-   "gorsel": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-4-hydrogen__key-art__lockup__16-9.width-1300.jpg"
   },
   {
    "baslik": "Anthropic launches roadshow for proposed initial public offering",
@@ -834,24 +852,6 @@
    "link": "https://www.anthropic.com/news/expanding-partnership-gsa",
    "ozet": "We are expanding our partnership with the General Services Administration (GSA) through a new agreement that gives government partners a 40% discount on Claude Enterprise, Claude…",
    "gorsel": "https://assets.claude.com/197a2df5664af9cd602fae73bb2ada3935444cbe.jpg"
-  },
-  {
-   "baslik": "Anthropic files S-1 with the SEC for proposed initial public offering",
-   "kaynak": "Anthropic",
-   "dil": "en",
-   "tarih": "2026-10-26T00:00:00Z",
-   "link": "https://www.anthropic.com/news/s1-sec",
-   "ozet": "Today, Anthropic, PBC filed a registration statement on Form S-1 with the U.S.",
-   "gorsel": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg"
-  },
-  {
-   "baslik": "Open call for guest investigators in the life sciences",
-   "kaynak": "Anthropic",
-   "dil": "en",
-   "tarih": "2026-10-22T00:00:00Z",
-   "link": "https://www.anthropic.com/news/open-call-guest-investigators-life-sciences",
-   "ozet": "Today, we’re inviting members of the life sciences community to apply to work with us on special projects.",
-   "gorsel": "https://assets.claude.com/34e1c1e6b1c7c99870d9e2ad0dc4aa563e5b2365.jpg"
   }
  ]
 }
