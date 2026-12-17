@@ -1,5 +1,5 @@
 {
- "guncellendi": "2026-12-16T17:14:33Z",
+ "guncellendi": "2026-12-17T00:05:04Z",
  "kaynak_durumu": [
   {
    "kaynak": "Anthropic",
@@ -43,6 +43,15 @@
   }
  ],
  "haberler": [
+  {
+   "baslik": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+   "kaynak": "Google DeepMind",
+   "dil": "en",
+   "tarih": "2026-12-16T20:03:38Z",
+   "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+   "ozet": "",
+   "gorsel": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-and-gemini-live-1-bundle.width-1300_xoCI79j.png"
+  },
   {
    "baslik": "Advancing frontier cyber defense with Gemini Titanium",
    "kaynak": "Google DeepMind",
@@ -807,15 +816,6 @@
    "link": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
    "ozet": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
    "gorsel": "https://lh3.googleusercontent.com/CtAfS_JWygw2R9cuDNty3xd0S4WFRzVew1vtNDiPaN1ZOGa88hCwTiCLxtgCtpSFER2t3jFO-moRkPnQYPjXziNgMvKHVc0wkOkzBTdGRoOYL3Ld=w528-h297-n-nu-rw-lo"
-  },
-  {
-   "baslik": "Finding faster quantum algorithms with agents and formal verification",
-   "kaynak": "Google DeepMind",
-   "dil": "en",
-   "tarih": "2026-11-23T16:59:40Z",
-   "link": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
-   "ozet": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
-   "gorsel": "https://lh3.googleusercontent.com/jIoM2lo98EDqLMQjIaXBlXPmXgPbUPpM2GgtXcDsGekZBOPUY41IjBsnuZIhLac7MSOuRkklNBsp20a5M25oDz-xTIY0BIqoBxUqmmXvEHwlM3MJJw=w528-h297-n-nu-rw-lo"
   },
   {
    "baslik": "Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement",
