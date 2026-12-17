@@ -1,5 +1,5 @@
 {
- "guncellendi": "2026-12-17T00:05:04Z",
+ "guncellendi": "2026-12-17T13:03:45Z",
  "kaynak_durumu": [
   {
    "kaynak": "Anthropic",
@@ -39,10 +39,82 @@
   {
    "kaynak": "Webtekno",
    "durum": "tamam",
-   "haber": 8
+   "haber": 9
   }
  ],
  "haberler": [
+  {
+   "baslik": "Eski Çalışanların İddiaları Ortalığı Karıştırdı: OpenAI ve Anthropic Hakkında Ağır Suçlamalar",
+   "kaynak": "Webtekno",
+   "dil": "tr",
+   "tarih": "2026-12-17T11:09:54Z",
+   "link": "https://www.webtekno.com/openai-ve-anthropic-hakkinda-agir-suclamalar-h230812.html",
+   "ozet": "Eski araştırmacılar, OpenAI ve Anthropic'in rekabette geri kalmamak için yapay zekâ güvenlik standartlarını esnettiğini iddia etti.",
+   "gorsel": "https://imgrosetta.webtekno.com/file/703465/703465-640xauto.jpg"
+  },
+  {
+   "baslik": "Meta, yeni görsel ve video üretim modelleri Muse Image 2 ve Muse Video 2'yi tanıttı",
+   "kaynak": "Webrazzi",
+   "dil": "tr",
+   "tarih": "2026-12-17T11:00:00Z",
+   "link": "https://webrazzi.com/2026/12/17/meta-yeni-gorsel-ve-video-uretim-modelleri-muse-image-2-ve-muse-video-2-yi-tanitti/",
+   "ozet": "Meta, görsel ve video üretimine odaklanan yeni yapay zeka modelleri Muse Image 2 ve Muse Video 2'yi tanıttı.",
+   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/muse-video-2-526.png"
+  },
+  {
+   "baslik": "Google'dan 1 milyar dolarlık uzlaşma sonrası okullara yapay zekasız arama seçeneği",
+   "kaynak": "Webrazzi",
+   "dil": "tr",
+   "tarih": "2026-12-17T10:00:00Z",
+   "link": "https://webrazzi.com/2026/12/17/google-dan-1-milyar-dolarlik-uzlasma-sonrasi-okullara-yapay-zekasiz-arama-secenegi/",
+   "ozet": "Google, çocukların yapay zeka araçlarına erişimi konusunda okul yöneticilerine ve ebeveynlere daha fazla kontrol sağlayacağını duyurdu.",
+   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/google-school-707.png"
+  },
+  {
+   "baslik": "Adobe, Photoshop ve Lightroom’da üretken yapay zekayı kapatma seçeneği sunacak",
+   "kaynak": "Webrazzi",
+   "dil": "tr",
+   "tarih": "2026-12-17T09:00:00Z",
+   "link": "https://webrazzi.com/2026/12/17/adobe-photoshop-ve-lightroomda-uretken-yapay-zekayi-kapatma-secenegi-sunacak/",
+   "ozet": "Adobe, Photoshop ve Lightroom dahil Creative Cloud uygulamalarında tüm üretken yapay zeka özelliklerini kapatan bir ayarı kullanıma sunmaya başladı.",
+   "gorsel": "https://cdn.webrazzi.com/uploads/2025/01/adobe-36.png"
+  },
+  {
+   "baslik": "Databricks, 236 milyar dolar değerleme üzerinden 4 milyar dolar yatırım aldı",
+   "kaynak": "Webrazzi",
+   "dil": "tr",
+   "tarih": "2026-12-17T08:00:00Z",
+   "link": "https://webrazzi.com/2026/12/17/databricks-236-milyar-dolar-degerleme-uzerinden-4-milyar-dolar-yatirim-aldi/",
+   "ozet": "Veri analitiği şirketi Databricks, 4 milyar dolar yatırım aldı.",
+   "gorsel": "https://cdn.webrazzi.com/uploads/2024/03/databricks-527.png"
+  },
+  {
+   "baslik": "Artık Sözünüzü Bile Kesebilecek: Google Gemini Live'ın Yeni Modelini Duyurdu!",
+   "kaynak": "Webtekno",
+   "dil": "tr",
+   "tarih": "2026-12-17T07:24:24Z",
+   "link": "https://www.webtekno.com/google-gemini-live-yeni-modelini-duyurdu-h230795.html",
+   "ozet": "Google, Gemini Live 1 ve tam çift yönlü Gemini Live Duplex 1 modellerini geliştiriciler ve kullanıcılar için erişime açtı.",
+   "gorsel": "https://imgrosetta.webtekno.com/file/703417/703417-640xauto.jpg"
+  },
+  {
+   "baslik": "Google, siber güvenliğe odaklanan yeni yapay zeka modeli Gemini Titanium'u tanıttı",
+   "kaynak": "Webrazzi",
+   "dil": "tr",
+   "tarih": "2026-12-17T07:00:00Z",
+   "link": "https://webrazzi.com/2026/12/17/google-siber-guvenlige-odaklanan-yeni-yapay-zeka-modeli-gemini-titanium-u-tanitti/",
+   "ozet": "Google, siber güvenlik alanına yönelik geliştirdiği yeni yapay zeka modeli Gemini Titanium'u tanıttı.",
+   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/gemini-titanium-631.png"
+  },
+  {
+   "baslik": "PerfectTed is making AI everyone’s advantage",
+   "kaynak": "OpenAI",
+   "dil": "en",
+   "tarih": "2026-12-17T00:00:00Z",
+   "link": "https://openai.com/business/customer-stories/perfectted",
+   "ozet": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+   "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/3kRSpMssDsj2roQwcMpnCp/6398dae8b98033ed84cfaf6a7ec747de/PerfectTed-SEO.png?w=1600&h=900&fit=fill"
+  },
   {
    "baslik": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
    "kaynak": "Google DeepMind",
@@ -206,15 +278,6 @@
    "gorsel": "https://cdn.webrazzi.com/uploads/2026/09/muse-agent-meta-673.png"
   },
   {
-   "baslik": "Google'dan yapay zeka destekli yeni müzik üretim modeli: Lyria 4",
-   "kaynak": "Webrazzi",
-   "dil": "tr",
-   "tarih": "2026-12-16T07:00:00Z",
-   "link": "https://webrazzi.com/2026/12/16/google-dan-yapay-zeka-destekli-yeni-muzik-uretim-modeli-lyria-4/",
-   "ozet": "Google'ın yapay zeka araştırma birimi Google DeepMind, müzik üretimine yönelik geliştirdiği yeni yapay zeka modeli Lyria 4'ü tanıttı.",
-   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/lyria-4-797.png"
-  },
-  {
    "baslik": "Advancing the Model Hardware Standard with Arm",
    "kaynak": "Anthropic",
    "dil": "en",
@@ -269,15 +332,6 @@
    "gorsel": "https://cdn-uploads.huggingface.co/production/uploads/6a3a5406ee74945e9f5fa547/u9vCeCzVpPfYz-xp9lgbe.png"
   },
   {
-   "baslik": "Dynamic Weird Machine Programming",
-   "kaynak": "OpenAI",
-   "dil": "en",
-   "tarih": "2026-12-15T18:00:00Z",
-   "link": "https://openai.com/index/dynamic-weird-machine-programming",
-   "ozet": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability.",
-   "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/6d9tdxmDBdbL2DutOYBSfU/3283c238f891d74f56a0124f12097157/dynamic-weird-machine-programming-social.png?w=1600&h=900&fit=fill"
-  },
-  {
    "baslik": "The judgement bubble",
    "kaynak": "OpenAI",
    "dil": "en",
@@ -285,6 +339,15 @@
    "link": "https://openai.com/index/the-judgement-bubble",
    "ozet": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
    "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/rQkvxp3xCHgrPE6rHmw1t/b87ef2638b8f0555ae8b85c12577f2ca/judgement-bubble-01.png?w=1600&h=900&fit=fill"
+  },
+  {
+   "baslik": "Dynamic Weird Machine Programming",
+   "kaynak": "OpenAI",
+   "dil": "en",
+   "tarih": "2026-12-15T18:00:00Z",
+   "link": "https://openai.com/index/dynamic-weird-machine-programming",
+   "ozet": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability.",
+   "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/6d9tdxmDBdbL2DutOYBSfU/3283c238f891d74f56a0124f12097157/dynamic-weird-machine-programming-social.png?w=1600&h=900&fit=fill"
   },
   {
    "baslik": "A more helpful creative agent in Google Flow",
@@ -332,15 +395,6 @@
    "gorsel": "https://cdn-uploads.huggingface.co/production/uploads/6b19bd9b9cdf7926bd6b22ab/WKT9yxLwroriz9-1ZiCtM.gif"
   },
   {
-   "baslik": "Meta, Yapay Zekâyı Eğitmek İçin 20 Milyon Basılı Kitabı Satın Alıp Parçalamayı Planlamış!",
-   "kaynak": "Webtekno",
-   "dil": "tr",
-   "tarih": "2026-12-15T15:08:15Z",
-   "link": "https://www.webtekno.com/meta-yapay-zeka-egitimi-20-milyon-kitap-plani-h230671.html",
-   "ozet": "Gizliliği kaldırılan mahkeme belgelerine göre Meta, yapay zekâ modellerini eğitmek için milyonlarca basılı kitabı satın alıp sırtlarını keserek sayfa sayfa taramayı planlamış.",
-   "gorsel": "https://imgrosetta.webtekno.com/file/703093/703093-640xauto.jpg"
-  },
-  {
    "baslik": "How scientists really use AI, according to new data",
    "kaynak": "Google AI / Gemini",
    "dil": "en",
@@ -359,33 +413,6 @@
    "gorsel": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Hero-atlas-2.0-dark.max-600x600.format-webp.webp"
   },
   {
-   "baslik": "Apple, Siri AI'a Türkçe dil desteği getirirken iki yapay zeka özelliğini erteledi",
-   "kaynak": "Webrazzi",
-   "dil": "tr",
-   "tarih": "2026-12-15T13:00:00Z",
-   "link": "https://webrazzi.com/2026/12/15/apple-siri-ai-a-turkce-dil-destegi-getirirken-iki-yapay-zeka-ozelligini-erteledi/",
-   "ozet": "Apple, yapay zeka destekli sesli asistanı Siri AI'ın yeteneklerini genişletmeye devam ediyor.",
-   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/siri-ai-615.png"
-  },
-  {
-   "baslik": "Claude ile artık telefonunuzun ana ekranı için kendi widget'larınızı oluşturabileceksiniz",
-   "kaynak": "Webrazzi",
-   "dil": "tr",
-   "tarih": "2026-12-15T11:00:00Z",
-   "link": "https://webrazzi.com/2026/12/15/claude-ile-artik-telefonunuzun-ana-ekrani-icin-kendi-widget-larinizi-olusturabileceksiniz/",
-   "ozet": "Anthropic, yapay zeka asistanı Claude'un mobil uygulamasına yeni bir özellik ekledi.",
-   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/claude-widget-890.png"
-  },
-  {
-   "baslik": "Next Big App'in çağrı merkezlerine özel geliştirdiği Türkçe ses modeli: Nilly Mini",
-   "kaynak": "Webrazzi",
-   "dil": "tr",
-   "tarih": "2026-12-15T10:00:00Z",
-   "link": "https://webrazzi.com/2026/12/15/next-big-appin-cagri-merkezlerine-ozel-gelistirdigi-turkce-ses-modeli-nilly-mini/",
-   "ozet": "Yapay zeka odaklı ürün stüdyosu Next Big App'in, Webrazzi GSYF'den 3 milyon dolar değerleme üzerinden 300 bin dolar yatırım aldığını geçtiğimiz yılın aralık ayında sizlere…",
-   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/nilly-mini-k-g-997.png"
-  },
-  {
    "baslik": "Gemini Decision 2: A frontier decision model",
    "kaynak": "Google DeepMind",
    "dil": "en",
@@ -393,15 +420,6 @@
    "link": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
    "ozet": "",
    "gorsel": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-decision-2__key-artlockup__light.width-1300.png"
-  },
-  {
-   "baslik": "Nvidia'dan yatırım alan Perplexity'nin değerlemesi 35 milyar dolara ulaştı",
-   "kaynak": "Webrazzi",
-   "dil": "tr",
-   "tarih": "2026-12-15T08:04:33Z",
-   "link": "https://webrazzi.com/2026/12/15/nvidia-dan-yatirim-alan-perplexity-nin-degerlemesi-35-milyar-dolara-ulasti/",
-   "ozet": "Yapay zeka destekli arama motoru Perplexity'nin 20 milyar dolar değerleme üzerinden 200 milyon dolar yatırım aldığının bildirildiğini geçtiğimiz yılın eylül ayında sizlere…",
-   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/perplexity-nvidia-469.png"
   },
   {
    "baslik": "How Meesho lets AI clear low-risk pull requests",
@@ -494,22 +512,13 @@
    "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/5hNEV9qo2B6yt59RS3AYGq/1d0ce408f0ac9c8bab9de60362c1344b/preserving-human-understanding-social.png?w=1600&h=900&fit=fill"
   },
   {
-   "baslik": "Ollive AI keeps agents in check with the Decisions API and Codex",
+   "baslik": "At CodeRabbit, a designer turns ideas into software with Codex",
    "kaynak": "OpenAI",
    "dil": "en",
    "tarih": "2026-12-14T00:00:00Z",
-   "link": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
-   "ozet": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
-   "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/tOrPMx3iF4DzejSEW2A98/c3a4f860afa1ab3a2adb6ff846f5fd66/Ollive-AI-SEO.png?w=1600&h=900&fit=fill"
-  },
-  {
-   "baslik": "How teams across MIXI build software with Codex",
-   "kaynak": "OpenAI",
-   "dil": "en",
-   "tarih": "2026-12-14T00:00:00Z",
-   "link": "https://openai.com/business/customer-stories/mixi-codex",
-   "ozet": "MIXI uses Codex to test mobile games and build tools across teams.",
-   "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/7MwRMqOYBAQlhPCLOS5lIQ/d5a1ee8a10dfb6b4d9b6431a4312fc11/MIXI-Codex-SEO.png?w=1600&h=900&fit=fill"
+   "link": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+   "ozet": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+   "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/5D7ibX3F3SfydZv2nlxRtG/bfeb6bcb73c0e33a5b644601e5bb025a/CodeRabbit-Apricot-SEO.png?w=1600&h=900&fit=fill"
   },
   {
    "baslik": "Easing power grid congestion",
