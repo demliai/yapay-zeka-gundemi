@@ -1,5 +1,5 @@
 {
- "guncellendi": "2026-12-18T17:43:19Z",
+ "guncellendi": "2026-12-18T21:59:03Z",
  "kaynak_durumu": [
   {
    "kaynak": "Anthropic",
@@ -44,6 +44,15 @@
  ],
  "haberler": [
   {
+   "baslik": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+   "kaynak": "Google AI / Gemini",
+   "dil": "en",
+   "tarih": "2026-12-18T16:00:00Z",
+   "link": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+   "ozet": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
+   "gorsel": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/EOY_Wrap_up_hero.max-600x600.format-webp.webp"
+  },
+  {
    "baslik": "Google, Finance uygulamasını iPhone için dünya genelinde kullanıma sundu",
    "kaynak": "Webrazzi",
    "dil": "tr",
@@ -69,6 +78,15 @@
    "link": "https://webrazzi.com/2026/12/18/mistral-iki-yeni-yapay-zeka-modeli-tanitti/",
    "ozet": "Fransa merkezli yapay zeka girişimi Mistral AI, Mistral 5 Nano ve Mistral 5 Flash isimli iki yeni açık ağırlıklı yapay zeka modelini tanıttı.",
    "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/mistral-5-nano-flash-8.png"
+  },
+  {
+   "baslik": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+   "kaynak": "OpenAI",
+   "dil": "en",
+   "tarih": "2026-12-18T11:30:00Z",
+   "link": "https://openai.com/index/human-oversight-of-ai-research",
+   "ozet": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+   "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/d6my0HGaLHZcSrLzN5sml/55b3a7267a1f00e9ed20f8e756e2474b/measuring-human-oversight-of-agent-mediated-ai-research-social.png?w=1600&h=900&fit=fill"
   },
   {
    "baslik": "Meta, Muse Realtime Voice modelini geliştiricilerin kullanımına açtı",
@@ -395,15 +413,6 @@
    "gorsel": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/lyria_blog_social-share_16-9.width-1300.png"
   },
   {
-   "baslik": "The judgement bubble",
-   "kaynak": "OpenAI",
-   "dil": "en",
-   "tarih": "2026-12-15T18:00:00Z",
-   "link": "https://openai.com/index/the-judgement-bubble",
-   "ozet": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
-   "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/rQkvxp3xCHgrPE6rHmw1t/b87ef2638b8f0555ae8b85c12577f2ca/judgement-bubble-01.png?w=1600&h=900&fit=fill"
-  },
-  {
    "baslik": "Dynamic Weird Machine Programming",
    "kaynak": "OpenAI",
    "dil": "en",
@@ -411,6 +420,15 @@
    "link": "https://openai.com/index/dynamic-weird-machine-programming",
    "ozet": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability.",
    "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/6d9tdxmDBdbL2DutOYBSfU/3283c238f891d74f56a0124f12097157/dynamic-weird-machine-programming-social.png?w=1600&h=900&fit=fill"
+  },
+  {
+   "baslik": "The judgement bubble",
+   "kaynak": "OpenAI",
+   "dil": "en",
+   "tarih": "2026-12-15T18:00:00Z",
+   "link": "https://openai.com/index/the-judgement-bubble",
+   "ozet": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+   "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/rQkvxp3xCHgrPE6rHmw1t/b87ef2638b8f0555ae8b85c12577f2ca/judgement-bubble-01.png?w=1600&h=900&fit=fill"
   },
   {
    "baslik": "A more helpful creative agent in Google Flow",
@@ -539,15 +557,6 @@
    "gorsel": "https://huggingface.co/blog/assets/phonon-small/thumbnail.png"
   },
   {
-   "baslik": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-   "kaynak": "OpenAI",
-   "dil": "en",
-   "tarih": "2026-12-14T20:00:00Z",
-   "link": "https://openai.com/index/norad-tracks-santa-2026",
-   "ozet": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop.",
-   "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/3qAK7ydYzWLqLz2V7SA735/25c75cfd76c2c2ea4ace4556296e4e97/norad-tracks-santa-2026-social.jpg?w=1600&h=900&fit=fill"
-  },
-  {
    "baslik": "Easing power grid congestion",
    "kaynak": "Google DeepMind",
    "dil": "en",
@@ -591,15 +600,6 @@
    "link": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
    "ozet": "Google Search Live now delivers visual responses to support voice conversations.",
    "gorsel": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SearchLive_socialshare.max-600x600.format-webp.webp"
-  },
-  {
-   "baslik": "Our work with the Farm Bureau to support U.S. farmers",
-   "kaynak": "Google AI / Gemini",
-   "dil": "en",
-   "tarih": "2026-12-10T16:00:00Z",
-   "link": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
-   "ozet": "We’re working with the American Farm Bureau Federation to back rural startups, offer no-cost training, and hear directly from farmers.",
-   "gorsel": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Indiana_Geo.max-600x600.format-webp.webp"
   },
   {
    "baslik": "AlphaFold Kinome: Mapping the internal wiring of the cell",
