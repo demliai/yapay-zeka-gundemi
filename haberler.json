@@ -1,5 +1,5 @@
 {
- "guncellendi": "2026-12-17T19:44:55Z",
+ "guncellendi": "2026-12-18T00:35:12Z",
  "kaynak_durumu": [
   {
    "kaynak": "Anthropic",
@@ -43,6 +43,15 @@
   }
  ],
  "haberler": [
+  {
+   "baslik": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+   "kaynak": "Hugging Face",
+   "dil": "en",
+   "tarih": "2026-12-17T22:51:03Z",
+   "link": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+   "ozet": "",
+   "gorsel": "https://cdn-uploads.huggingface.co/production/uploads/6675fe702b487c2e01abd27d/noq1nh9ezP-i4qwnpkt2u.png"
+  },
   {
    "baslik": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
    "kaynak": "Hugging Face",
@@ -404,13 +413,13 @@
    "gorsel": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/lyria_blog_social-share_16-9.width-1300.png"
   },
   {
-   "baslik": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
-   "kaynak": "Hugging Face",
+   "baslik": "Dynamic Weird Machine Programming",
+   "kaynak": "OpenAI",
    "dil": "en",
-   "tarih": "2026-12-15T18:00:53Z",
-   "link": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
-   "ozet": "",
-   "gorsel": "https://cdn-uploads.huggingface.co/production/uploads/6a3a5406ee74945e9f5fa547/u9vCeCzVpPfYz-xp9lgbe.png"
+   "tarih": "2026-12-15T18:00:00Z",
+   "link": "https://openai.com/index/dynamic-weird-machine-programming",
+   "ozet": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability.",
+   "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/6d9tdxmDBdbL2DutOYBSfU/3283c238f891d74f56a0124f12097157/dynamic-weird-machine-programming-social.png?w=1600&h=900&fit=fill"
   },
   {
    "baslik": "The judgement bubble",
@@ -420,15 +429,6 @@
    "link": "https://openai.com/index/the-judgement-bubble",
    "ozet": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
    "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/rQkvxp3xCHgrPE6rHmw1t/b87ef2638b8f0555ae8b85c12577f2ca/judgement-bubble-01.png?w=1600&h=900&fit=fill"
-  },
-  {
-   "baslik": "Dynamic Weird Machine Programming",
-   "kaynak": "OpenAI",
-   "dil": "en",
-   "tarih": "2026-12-15T18:00:00Z",
-   "link": "https://openai.com/index/dynamic-weird-machine-programming",
-   "ozet": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability.",
-   "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/6d9tdxmDBdbL2DutOYBSfU/3283c238f891d74f56a0124f12097157/dynamic-weird-machine-programming-social.png?w=1600&h=900&fit=fill"
   },
   {
    "baslik": "A more helpful creative agent in Google Flow",
