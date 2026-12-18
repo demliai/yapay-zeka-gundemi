@@ -1,5 +1,5 @@
 {
- "guncellendi": "2026-12-18T00:35:12Z",
+ "guncellendi": "2026-12-18T09:36:01Z",
  "kaynak_durumu": [
   {
    "kaynak": "Anthropic",
@@ -39,18 +39,54 @@
   {
    "kaynak": "Webtekno",
    "durum": "tamam",
-   "haber": 9
+   "haber": 8
   }
  ],
  "haberler": [
   {
-   "baslik": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+   "baslik": "Anthropic'ten Claude'un bilimsel hipotezlerini araştıracak bilim insanlarına 100 milyon dolarlık destek",
+   "kaynak": "Webrazzi",
+   "dil": "tr",
+   "tarih": "2026-12-18T09:00:00Z",
+   "link": "https://webrazzi.com/2026/12/18/anthropic-ten-claude-un-bilimsel-hipotezlerini-arastiracak-bilim-insanlarina-100-milyon-dolarlik-destek/",
+   "ozet": "Yapay zeka şirketi Anthropic, bilimsel araştırmalarda yapay zeka kullanımını yaygınlaştırmaya yönelik yeni bir adım attı.",
+   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/claude-conjectures-732.png"
+  },
+  {
+   "baslik": "Perplexity, Claude Code ve Cursor'a rakip kodlama agent'ını tanıttı",
+   "kaynak": "Webrazzi",
+   "dil": "tr",
+   "tarih": "2026-12-18T08:00:00Z",
+   "link": "https://webrazzi.com/2026/12/18/perplexity-claude-code-ve-cursora-rakip-kodlama-agentini-tanitti/",
+   "ozet": "Yapay zeka destekli arama motoruyla tanıdığımız Perplexity, yazılım geliştirme alanına adım atıyor.",
+   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/perplexity-845.png"
+  },
+  {
+   "baslik": "Anthropic, Claude'a uygulamalar arası sesli yazma ve canlı çeviri özellikleri ekledi",
+   "kaynak": "Webrazzi",
+   "dil": "tr",
+   "tarih": "2026-12-18T07:00:00Z",
+   "link": "https://webrazzi.com/2026/12/18/anthropic-claudea-uygulamalar-arasi-sesli-yazma-ve-canli-ceviri-ozellikleri-ekledi/",
+   "ozet": "Anthropic, yapay zeka destekli asistanı Claude'un sesli etkileşim yeteneklerini genişleten bir dizi yeni özellik duyurdu.",
+   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/anthropic-313.png"
+  },
+  {
+   "baslik": "Turkcell 2 Binden Fazla Çalışanına Yapay Zeka Eğitimi Verdi",
+   "kaynak": "Webtekno",
+   "dil": "tr",
+   "tarih": "2026-12-18T06:54:13Z",
+   "link": "https://www.webtekno.com/turkcell-calisanini-yapay-zeka-alaninda-egitti-h230860.html",
+   "ozet": "Turkcell'in Google ve MEXT iş birliğiyle düzenlediği AI Native Turkcell Masters programından 2 binden fazla çalışan mezun oldu.",
+   "gorsel": "https://imgrosetta.webtekno.com/file/703594/703594-640xauto.jpg"
+  },
+  {
+   "baslik": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
    "kaynak": "Hugging Face",
    "dil": "en",
-   "tarih": "2026-12-17T22:51:03Z",
-   "link": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+   "tarih": "2026-12-18T05:00:13Z",
+   "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
    "ozet": "",
-   "gorsel": "https://cdn-uploads.huggingface.co/production/uploads/6675fe702b487c2e01abd27d/noq1nh9ezP-i4qwnpkt2u.png"
+   "gorsel": "https://cdn-uploads.huggingface.co/production/uploads/69d3b8f1ff3dcb003329920a/b7s-be0ljn8ThuMAeMc-f.jpeg"
   },
   {
    "baslik": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
@@ -323,51 +359,6 @@
    "gorsel": "https://cdn-uploads.huggingface.co/production/uploads/69e4f82040d9346df5107200/n5Q0fFQLJjq-wA6Sfpd6g.png"
   },
   {
-   "baslik": "Çalışanların yapay zeka yetkinliklerini ölçen yerli girişim: Talinco",
-   "kaynak": "Webrazzi",
-   "dil": "tr",
-   "tarih": "2026-12-16T11:00:00Z",
-   "link": "https://webrazzi.com/2026/12/16/calisanlarin-yapay-zeka-yetkinliklerini-olcen-yerli-girisim-talinco/",
-   "ozet": "Şirketlerin yapay zeka araçlarına yönelik yatırımları artarken çalışanların bu araçları ne kadar etkin kullandığı da önem kazanıyor.",
-   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/talinco-265.png"
-  },
-  {
-   "baslik": "Vikipedi Yapay Zekâ Yüzünden Zor Günler Geçiriyor (Ama Tahmin Ettiğinizden Farklı Bir Sebeple)",
-   "kaynak": "Webtekno",
-   "dil": "tr",
-   "tarih": "2026-12-16T10:37:38Z",
-   "link": "https://www.webtekno.com/vikipedi-yapay-zeka-donanim-maliyetleri-h230741.html",
-   "ozet": "Dünyanın en büyük özgür ansiklopedisi Vikipedi de yapay zekâya yapılan milyarlarca dolarlık yatırımlardan nasibini aldı.",
-   "gorsel": "https://imgrosetta.webtekno.com/file/703294/703294-640xauto.jpg"
-  },
-  {
-   "baslik": "Samsung, Galaxy AI Premium’u Daha Tanıtmadan Rafa mı Kaldırdı?",
-   "kaynak": "Webtekno",
-   "dil": "tr",
-   "tarih": "2026-12-16T10:11:44Z",
-   "link": "https://www.webtekno.com/samsung-galaxy-ai-premium-planini-askiya-almis-olabilir-h230737.html",
-   "ozet": "Samsung’un bazı yapay zekâ özelliklerini ücretli hâle getirme planlarını şimdilik ertelediği konuşuluyor.",
-   "gorsel": "https://imgrosetta.webtekno.com/file/703282/703282-640xauto.jpg"
-  },
-  {
-   "baslik": "Google, olasılık temelli kararlar alabilen yeni yapay zeka modeli Gemini Decision 2'yi tanıttı",
-   "kaynak": "Webrazzi",
-   "dil": "tr",
-   "tarih": "2026-12-16T10:00:00Z",
-   "link": "https://webrazzi.com/2026/12/16/google-olasilik-temelli-kararlar-alabilen-yeni-yapay-zeka-modeli-gemini-decision-2yi-tanitti/",
-   "ozet": "Google, yapay zeka destekli karar alma süreçlerine odaklanan yeni modeli Gemini Decision 2'yi duyurdu.",
-   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/gemini-decision-2-google-106.png"
-  },
-  {
-   "baslik": "Meta, yapay zeka agent'ı Muse'un Windows uygulamasını kullanıma sundu",
-   "kaynak": "Webrazzi",
-   "dil": "tr",
-   "tarih": "2026-12-16T08:00:00Z",
-   "link": "https://webrazzi.com/2026/12/16/meta-yapay-zeka-agenti-museun-windows-uygulamasini-kullanima-sundu/",
-   "ozet": "Meta, kişisel yapay zeka agent’ı Muse’un Windows uygulamasını duyurdu.",
-   "gorsel": "https://cdn.webrazzi.com/uploads/2026/09/muse-agent-meta-673.png"
-  },
-  {
    "baslik": "Advancing the Model Hardware Standard with Arm",
    "kaynak": "Anthropic",
    "dil": "en",
@@ -413,15 +404,6 @@
    "gorsel": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/lyria_blog_social-share_16-9.width-1300.png"
   },
   {
-   "baslik": "Dynamic Weird Machine Programming",
-   "kaynak": "OpenAI",
-   "dil": "en",
-   "tarih": "2026-12-15T18:00:00Z",
-   "link": "https://openai.com/index/dynamic-weird-machine-programming",
-   "ozet": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability.",
-   "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/6d9tdxmDBdbL2DutOYBSfU/3283c238f891d74f56a0124f12097157/dynamic-weird-machine-programming-social.png?w=1600&h=900&fit=fill"
-  },
-  {
    "baslik": "The judgement bubble",
    "kaynak": "OpenAI",
    "dil": "en",
@@ -429,6 +411,15 @@
    "link": "https://openai.com/index/the-judgement-bubble",
    "ozet": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
    "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/rQkvxp3xCHgrPE6rHmw1t/b87ef2638b8f0555ae8b85c12577f2ca/judgement-bubble-01.png?w=1600&h=900&fit=fill"
+  },
+  {
+   "baslik": "Dynamic Weird Machine Programming",
+   "kaynak": "OpenAI",
+   "dil": "en",
+   "tarih": "2026-12-15T18:00:00Z",
+   "link": "https://openai.com/index/dynamic-weird-machine-programming",
+   "ozet": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability.",
+   "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/6d9tdxmDBdbL2DutOYBSfU/3283c238f891d74f56a0124f12097157/dynamic-weird-machine-programming-social.png?w=1600&h=900&fit=fill"
   },
   {
    "baslik": "A more helpful creative agent in Google Flow",
