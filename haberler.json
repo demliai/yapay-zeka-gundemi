@@ -1,5 +1,5 @@
 {
- "guncellendi": "2026-12-18T21:59:03Z",
+ "guncellendi": "2026-12-19T05:11:51Z",
  "kaynak_durumu": [
   {
    "kaynak": "Anthropic",
@@ -170,6 +170,33 @@
    "gorsel": "https://cdn-uploads.huggingface.co/production/uploads/69d3b8f1ff3dcb003329920a/b7s-be0ljn8ThuMAeMc-f.jpeg"
   },
   {
+   "baslik": "Expanding our safeguards on AI research",
+   "kaynak": "Anthropic",
+   "dil": "en",
+   "tarih": "2026-12-18T00:00:00Z",
+   "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+   "ozet": "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research…",
+   "gorsel": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop"
+  },
+  {
+   "baslik": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+   "kaynak": "OpenAI",
+   "dil": "en",
+   "tarih": "2026-12-18T00:00:00Z",
+   "link": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+   "ozet": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+   "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/1U7bMVn916hsPSjDZG1Ia7/60d0ebcd583362b6212ce63671e5729d/abundance-wealth-counselors-social.png?w=1600&h=900&fit=fill"
+  },
+  {
+   "baslik": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+   "kaynak": "OpenAI",
+   "dil": "en",
+   "tarih": "2026-12-18T00:00:00Z",
+   "link": "https://openai.com/business/customer-stories/qodo",
+   "ozet": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+   "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/2Hz4amuk028jg4cnFhNZuP/efe6eeeac598935cbcb1abbf765078bd/Qodo-Halftone-Social.png?w=1600&h=900&fit=fill"
+  },
+  {
    "baslik": "Market beyond your means",
    "kaynak": "OpenAI",
    "dil": "en",
@@ -177,6 +204,15 @@
    "link": "https://openai.com/index/market-beyond-your-means",
    "ozet": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
    "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/3WH0xhxTLHe9R5qTr13FMG/66c303f19f922b7b237923a75b5a2fe0/market-beyond-your-means-social.png?w=1600&h=900&fit=fill"
+  },
+  {
+   "baslik": "From better models to faster inference with Etched",
+   "kaynak": "OpenAI",
+   "dil": "en",
+   "tarih": "2026-12-18T00:00:00Z",
+   "link": "https://openai.com/index/faster-inference-with-etched",
+   "ozet": "OpenAI models sped up inference on Etched chips.",
+   "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/1ENI32BV0qrNfiSrp86w5o/74562cc0a8457d110162782679d30b6d/from-better-models-to-faster-inference-with-etched-social.png?w=1600&h=900&fit=fill"
   },
   {
    "baslik": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
@@ -422,15 +458,6 @@
    "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/6d9tdxmDBdbL2DutOYBSfU/3283c238f891d74f56a0124f12097157/dynamic-weird-machine-programming-social.png?w=1600&h=900&fit=fill"
   },
   {
-   "baslik": "The judgement bubble",
-   "kaynak": "OpenAI",
-   "dil": "en",
-   "tarih": "2026-12-15T18:00:00Z",
-   "link": "https://openai.com/index/the-judgement-bubble",
-   "ozet": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
-   "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/rQkvxp3xCHgrPE6rHmw1t/b87ef2638b8f0555ae8b85c12577f2ca/judgement-bubble-01.png?w=1600&h=900&fit=fill"
-  },
-  {
    "baslik": "A more helpful creative agent in Google Flow",
    "kaynak": "Google AI / Gemini",
    "dil": "en",
@@ -501,24 +528,6 @@
    "link": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
    "ozet": "",
    "gorsel": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-decision-2__key-artlockup__light.width-1300.png"
-  },
-  {
-   "baslik": "How Meesho lets AI clear low-risk pull requests",
-   "kaynak": "OpenAI",
-   "dil": "en",
-   "tarih": "2026-12-15T08:00:00Z",
-   "link": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-   "ozet": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
-   "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/1ZxLeBjivfDXeYCjecRiM5/97480570d4b4c9a6afa77ecb7b76e762/meesho-vellum-seo-layout-proof.png?w=1600&h=900&fit=fill"
-  },
-  {
-   "baslik": "AI use is accelerating. So is the gap between companies.",
-   "kaynak": "OpenAI",
-   "dil": "en",
-   "tarih": "2026-12-15T06:00:00Z",
-   "link": "https://openai.com/index/enterprise-ai-in-2027",
-   "ozet": "Enterprise AI use more than doubled in 2026, and agents spread across industries.",
-   "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/6fxNSk4ecVDGBNzgE87Q96/c93ce5d7c13c3070617e7dd4626da8c6/ai-use-is-accelerating-social-violet.png?w=1600&h=900&fit=fill"
   },
   {
    "baslik": "Policy principles for embedding independent evaluators in frontier AI companies",
@@ -816,15 +825,6 @@
    "link": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
    "ozet": "Our most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences.",
    "gorsel": "https://assets.claude.com/21b3240f9264f8e4c8ab1390e2702cf1401b2367.jpg"
-  },
-  {
-   "baslik": "AI for Science expands to foundations and research institutions",
-   "kaynak": "Anthropic",
-   "dil": "en",
-   "tarih": "2026-10-28T00:00:00Z",
-   "link": "https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions",
-   "ozet": "We’re highlighting 20 scientific foundations, institutions, and research groups around the world that we’ve partnered with in an expansion of our AI for Science program.",
-   "gorsel": "https://assets.claude.com/470508b8c3c653e1e53e59e9818e8e63761dc4b6.jpg"
   }
  ]
 }
