@@ -1,5 +1,5 @@
 {
- "guncellendi": "2026-12-20T12:15:51Z",
+ "guncellendi": "2026-12-20T17:22:59Z",
  "kaynak_durumu": [
   {
    "kaynak": "Anthropic",
@@ -39,7 +39,7 @@
   {
    "kaynak": "Webtekno",
    "durum": "tamam",
-   "haber": 2
+   "haber": 1
   }
  ],
  "haberler": [
@@ -267,15 +267,6 @@
    "link": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
    "ozet": "The new Google Finance app is now on iOS.",
    "gorsel": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Finance_iOSApp_SocialShare_2784.max-600x600.format-webp_7tnTmM5.webp"
-  },
-  {
-   "baslik": "Gökbilimciler ‘Tesadüfen’ Tarihi Bir Keşif Yaptı: Büyük Patlama’dan Kalan Galaksi Bulundu!",
-   "kaynak": "Webtekno",
-   "dil": "tr",
-   "tarih": "2026-12-17T15:12:57Z",
-   "link": "https://www.webtekno.com/gokbilimciler-tesadufen-tarihi-bir-kesif-yapti-h230851.html",
-   "ozet": "Gökbilimciler, Büyük Patlama sonrası oluşan en saf ve ilkel galaksi UMP-DLA-1'i Gemini Güney teleskobuyla tesadüfen keşfetti.",
-   "gorsel": "https://imgrosetta.webtekno.com/file/703546/703546-640xauto.jpg"
   },
   {
    "baslik": "What artists taught us about creative tools in 2026",
