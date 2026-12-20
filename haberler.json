@@ -1,5 +1,5 @@
 {
- "guncellendi": "2026-12-19T05:11:51Z",
+ "guncellendi": "2026-12-20T12:15:51Z",
  "kaynak_durumu": [
   {
    "kaynak": "Anthropic",
@@ -39,7 +39,7 @@
   {
    "kaynak": "Webtekno",
    "durum": "tamam",
-   "haber": 3
+   "haber": 2
   }
  ],
  "haberler": [
@@ -285,15 +285,6 @@
    "link": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
    "ozet": "Filmmakers, musicians, designers, and curators showed us what they need from creative tools.",
    "gorsel": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_thumbnail.max-600x600.format-webp.webp"
-  },
-  {
-   "baslik": "Eski Çalışanların İddiaları Ortalığı Karıştırdı: OpenAI ve Anthropic Hakkında Ağır Suçlamalar",
-   "kaynak": "Webtekno",
-   "dil": "tr",
-   "tarih": "2026-12-17T11:09:54Z",
-   "link": "https://www.webtekno.com/openai-ve-anthropic-hakkinda-agir-suclamalar-h230812.html",
-   "ozet": "Eski araştırmacılar, OpenAI ve Anthropic'in rekabette geri kalmamak için yapay zekâ güvenlik standartlarını esnettiğini iddia etti.",
-   "gorsel": "https://imgrosetta.webtekno.com/file/703465/703465-640xauto.jpg"
   },
   {
    "baslik": "Meta, yeni görsel ve video üretim modelleri Muse Image 2 ve Muse Video 2'yi tanıttı",
