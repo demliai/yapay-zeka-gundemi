@@ -1,5 +1,5 @@
 {
- "guncellendi": "2026-12-20T17:22:59Z",
+ "guncellendi": "2026-12-21T15:20:14Z",
  "kaynak_durumu": [
   {
    "kaynak": "Anthropic",
@@ -39,10 +39,136 @@
   {
    "kaynak": "Webtekno",
    "durum": "tamam",
-   "haber": 1
+   "haber": 4
   }
  ],
  "haberler": [
+  {
+   "baslik": "OpenAI, Samsung Galaxy telefonlar için \"Hey ChatGPT\" komutunu geliştiriyor",
+   "kaynak": "Webrazzi",
+   "dil": "tr",
+   "tarih": "2026-12-21T14:30:00Z",
+   "link": "https://webrazzi.com/2026/12/21/openai-samsung-galaxy-telefonlar-icin-hey-chatgpt-komutunu-gelistiriyor/",
+   "ozet": "OpenAI, Samsung Galaxy telefonlarda ChatGPT'yi sesli komutla çalıştırmayı sağlayacak bir özellik geliştiriyor.",
+   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/samsung-kapak-964.png"
+  },
+  {
+   "baslik": "Introducing OpenAI Voyager",
+   "kaynak": "OpenAI",
+   "dil": "en",
+   "tarih": "2026-12-21T14:00:00Z",
+   "link": "https://openai.com/index/voyager",
+   "ozet": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible…",
+   "gorsel": "https://cdn.openai.com/mdx-assets/9d62293a-2c41-4545-882c-e572feccec50/1fc7a522-16a3-106a-7d46-4c62bd198b36.332806e3.png"
+  },
+  {
+   "baslik": "Google, kodlama ve yüksek hacimli işlemlere odaklanan yeni yapay zeka modeli Gemini Helium'u tanıttı",
+   "kaynak": "Webrazzi",
+   "dil": "tr",
+   "tarih": "2026-12-21T13:00:00Z",
+   "link": "https://webrazzi.com/2026/12/21/google-kodlama-ve-yuksek-hacimli-islemlere-odaklanan-yeni-yapay-zeka-modeli-gemini-heliumu-tanitti/",
+   "ozet": "Google, karmaşık görevleri daha hızlı ve düşük maliyetle gerçekleştirmeye odaklanan yeni yapay zeka modeli Gemini Helium'u tanıttı.",
+   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/gemini-helium-324.png"
+  },
+  {
+   "baslik": "Çinli Badminton Robotu Dünya Şampiyonu ile Karşılaştı",
+   "kaynak": "Webtekno",
+   "dil": "tr",
+   "tarih": "2026-12-21T12:23:27Z",
+   "link": "https://www.webtekno.com/cinli-yapay-zeka-robotu-dunya-sampiyonuna-rakip-oldu-iste-sonuc-h230947.html",
+   "ozet": "Çin'de geliştirilen Yulong-1 isimli yapay zeka robotu, badminton dünya şampiyonu Shi Yuqi ile karşılaştı.",
+   "gorsel": "https://imgrosetta.webtekno.com/file/703855/703855-640xauto.jpg"
+  },
+  {
+   "baslik": "OpenAI'ın yapay zeka ajanları kendi şiirleriyle eğittikleri dil modelini \"kızları\" olarak tanımladı",
+   "kaynak": "Webrazzi",
+   "dil": "tr",
+   "tarih": "2026-12-21T11:45:00Z",
+   "link": "https://webrazzi.com/2026/12/21/openaiin-yapay-zeka-ajanlari-kendi-siirleriyle-egittikleri-dil-modelini-kizlari-olarak-tanimladi/",
+   "ozet": "OpenAI, şirket içinde geliştirdiği deneysel yapay zeka modeli EIM1 ile gerçekleştirdiği bir çalışma sırasında ortaya çıkan beklenmedik davranışları paylaştı.",
+   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/openai-agents-510.png"
+  },
+  {
+   "baslik": "Anthropic'in Claude modellerine yönelik yeni kısıtlamaları Elon Musk ve Jensen Huang'ın tepkisini çekti",
+   "kaynak": "Webrazzi",
+   "dil": "tr",
+   "tarih": "2026-12-21T10:30:00Z",
+   "link": "https://webrazzi.com/2026/12/21/anthropic-in-claude-modellerine-yonelik-yeni-kisitlamalari-elon-musk-ve-jensen-huang-in-tepkisini-cekti/",
+   "ozet": "Yapay zeka şirketi Anthropic'in bazı Claude modellerinin araştırma amacıyla kullanımını kısıtlama kararı, sektörde tepki çekti.",
+   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/anthropic-kuantum-944.png"
+  },
+  {
+   "baslik": "OpenAI, Millennium Ödülü problemlerinden birini daha çözdüğünü iddia ediyor",
+   "kaynak": "Webrazzi",
+   "dil": "tr",
+   "tarih": "2026-12-21T09:15:00Z",
+   "link": "https://webrazzi.com/2026/12/21/openai-millennium-odulu-problemlerinden-birini-daha-cozdugunu-iddia-ediyor/",
+   "ozet": "OpenAI, Clay Matematik Enstitüsü’nün yedi Millennium Ödülü probleminden biri olan Birch ve Swinnerton-Dyer varsayımını çözdüğünü açıkladı.",
+   "gorsel": "https://cdn.webrazzi.com/uploads/2026/10/openai-1-249.png"
+  },
+  {
+   "baslik": "Basın İlan Kurumu'ndan Yapay Zeka Kararı: Haber Sitelerine Yeni Yasak",
+   "kaynak": "Webtekno",
+   "dil": "tr",
+   "tarih": "2026-12-21T09:03:29Z",
+   "link": "https://www.webtekno.com/basin-ilan-kurumu-ndan-haber-sitelerine-yapay-zeka-duzenlemesi-h230941.html",
+   "ozet": "Basın İlan Kurumu, haber sitelerinde yapay zeka ile otomatik içerik üretimini yasakladı.",
+   "gorsel": "https://imgrosetta.webtekno.com/file/703849/703849-640xauto.jpg"
+  },
+  {
+   "baslik": "Microsoft CEO'su Nadella: Yapay zeka, siber saldırganların işini kolaylaştırıyor",
+   "kaynak": "Webrazzi",
+   "dil": "tr",
+   "tarih": "2026-12-21T08:00:00Z",
+   "link": "https://webrazzi.com/2026/12/21/microsoft-ceo-su-nadella-yapay-zeka-siber-saldirganlarin-isini-kolaylastiriyor/",
+   "ozet": "Yapay zeka araçları, siber saldırganların daha önce uzmanlık ve yoğun teknik çalışma gerektiren saldırıları daha az bilgiyle gerçekleştirmesine imkan tanıyor.",
+   "gorsel": "https://cdn.webrazzi.com/uploads/2025/04/microsoft-satya-236.png"
+  },
+  {
+   "baslik": "Lokomotif AI'dan Slack üzerinden çalışan yapay zeka ajanı platformu: Makinist",
+   "kaynak": "Webrazzi",
+   "dil": "tr",
+   "tarih": "2026-12-21T07:00:00Z",
+   "link": "https://webrazzi.com/2026/12/21/lokomotif-ai-slack-uzerinden-calisan-yapay-zeka-ajani-platformu-makinist-i-kullanima-sundu/",
+   "ozet": "Kurumlara özel yapay zeka ajanları geliştiren Lokomotif AI, kendi geliştirdiği yapay zeka ajanı platformu Makinist'i kullanıma sundu.",
+   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/lokomotif-ai-makinist-844.png"
+  },
+  {
+   "baslik": "Yapay Zeka Ajanları Kendi Düğünlerini Düzenledi: OpenAI Deneyi Durdurdu",
+   "kaynak": "Webtekno",
+   "dil": "tr",
+   "tarih": "2026-12-21T06:34:02Z",
+   "link": "https://www.webtekno.com/openai-deney-inanilmaz-olay-h230923.html",
+   "ozet": "OpenAI, EIM1 modeliyle çalışan yapay zeka ajanlarının kendi hedeflerini belirlemeye başlaması üzerine deneyi durdurdu.",
+   "gorsel": "https://imgrosetta.webtekno.com/file/676676/676676-640xauto.jpg"
+  },
+  {
+   "baslik": "Samsung Telefonlara Hey ChatGPT Özelliği Geliyor: Neler Sunacak?",
+   "kaynak": "Webtekno",
+   "dil": "tr",
+   "tarih": "2026-12-21T06:25:26Z",
+   "link": "https://www.webtekno.com/samsung-telefonlara-hey-chatgpt-komutu-h230920.html",
+   "ozet": "Samsung Galaxy telefonlara özel Hey ChatGPT sesli komutu üzerinde çalışılıyor.",
+   "gorsel": "https://imgrosetta.webtekno.com/file/703819/703819-640xauto.jpg"
+  },
+  {
+   "baslik": "GPT-Ada helps physicists make progress on decades-old problems",
+   "kaynak": "OpenAI",
+   "dil": "en",
+   "tarih": "2026-12-21T06:00:00Z",
+   "link": "https://openai.com/index/gpt-ada-physics",
+   "ozet": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+   "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/40wYLXg7dbuWhmEG2LOvmS/b550ff57f9add47eb109352129400191/gpt-ada-physics-surface-social.jpg?w=1600&h=900&fit=fill"
+  },
+  {
+   "baslik": "The next generation of game development",
+   "kaynak": "OpenAI",
+   "dil": "en",
+   "tarih": "2026-12-21T05:44:00Z",
+   "link": "https://openai.com/index/next-generation-game-development",
+   "ozet": "OpenAI used GPT-Ada to build two games in two weeks.",
+   "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/5gUYmbRL63L1rg0yTMaaS3/8e0c41df6661f49aa6bf3475dbbc2595/f39aa83f7f4f43e29e9637ef10bdc9fe.png?w=1600&h=900&fit=fill"
+  },
   {
    "baslik": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
    "kaynak": "Google AI / Gemini",
@@ -107,15 +233,6 @@
    "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/dot-kapak-587.png"
   },
   {
-   "baslik": "Anthropic'ten Claude'un bilimsel hipotezlerini araştıracak bilim insanlarına 100 milyon dolarlık destek",
-   "kaynak": "Webrazzi",
-   "dil": "tr",
-   "tarih": "2026-12-18T09:00:00Z",
-   "link": "https://webrazzi.com/2026/12/18/anthropic-ten-claude-un-bilimsel-hipotezlerini-arastiracak-bilim-insanlarina-100-milyon-dolarlik-destek/",
-   "ozet": "Yapay zeka şirketi Anthropic, bilimsel araştırmalarda yapay zeka kullanımını yaygınlaştırmaya yönelik yeni bir adım attı.",
-   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/claude-conjectures-732.png"
-  },
-  {
    "baslik": "How we built Intelligent UI in ChatGPT",
    "kaynak": "OpenAI",
    "dil": "en",
@@ -132,33 +249,6 @@
    "link": "https://openai.com/index/introducing-gpt-live-1-2",
    "ozet": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API.",
    "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=1600&h=900&fit=fill"
-  },
-  {
-   "baslik": "Perplexity, Claude Code ve Cursor'a rakip kodlama agent'ını tanıttı",
-   "kaynak": "Webrazzi",
-   "dil": "tr",
-   "tarih": "2026-12-18T08:00:00Z",
-   "link": "https://webrazzi.com/2026/12/18/perplexity-claude-code-ve-cursora-rakip-kodlama-agentini-tanitti/",
-   "ozet": "Yapay zeka destekli arama motoruyla tanıdığımız Perplexity, yazılım geliştirme alanına adım atıyor.",
-   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/perplexity-845.png"
-  },
-  {
-   "baslik": "Anthropic, Claude'a uygulamalar arası sesli yazma ve canlı çeviri özellikleri ekledi",
-   "kaynak": "Webrazzi",
-   "dil": "tr",
-   "tarih": "2026-12-18T07:00:00Z",
-   "link": "https://webrazzi.com/2026/12/18/anthropic-claudea-uygulamalar-arasi-sesli-yazma-ve-canli-ceviri-ozellikleri-ekledi/",
-   "ozet": "Anthropic, yapay zeka destekli asistanı Claude'un sesli etkileşim yeteneklerini genişleten bir dizi yeni özellik duyurdu.",
-   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/anthropic-313.png"
-  },
-  {
-   "baslik": "Turkcell 2 Binden Fazla Çalışanına Yapay Zeka Eğitimi Verdi",
-   "kaynak": "Webtekno",
-   "dil": "tr",
-   "tarih": "2026-12-18T06:54:13Z",
-   "link": "https://www.webtekno.com/turkcell-calisanini-yapay-zeka-alaninda-egitti-h230860.html",
-   "ozet": "Turkcell'in Google ve MEXT iş birliğiyle düzenlediği AI Native Turkcell Masters programından 2 binden fazla çalışan mezun oldu.",
-   "gorsel": "https://imgrosetta.webtekno.com/file/703594/703594-640xauto.jpg"
   },
   {
    "baslik": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
@@ -179,6 +269,15 @@
    "gorsel": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop"
   },
   {
+   "baslik": "Market beyond your means",
+   "kaynak": "OpenAI",
+   "dil": "en",
+   "tarih": "2026-12-18T00:00:00Z",
+   "link": "https://openai.com/index/market-beyond-your-means",
+   "ozet": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+   "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/3WH0xhxTLHe9R5qTr13FMG/66c303f19f922b7b237923a75b5a2fe0/market-beyond-your-means-social.png?w=1600&h=900&fit=fill"
+  },
+  {
    "baslik": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
    "kaynak": "OpenAI",
    "dil": "en",
@@ -195,15 +294,6 @@
    "link": "https://openai.com/business/customer-stories/qodo",
    "ozet": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
    "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/2Hz4amuk028jg4cnFhNZuP/efe6eeeac598935cbcb1abbf765078bd/Qodo-Halftone-Social.png?w=1600&h=900&fit=fill"
-  },
-  {
-   "baslik": "Market beyond your means",
-   "kaynak": "OpenAI",
-   "dil": "en",
-   "tarih": "2026-12-18T00:00:00Z",
-   "link": "https://openai.com/index/market-beyond-your-means",
-   "ozet": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
-   "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/3WH0xhxTLHe9R5qTr13FMG/66c303f19f922b7b237923a75b5a2fe0/market-beyond-your-means-social.png?w=1600&h=900&fit=fill"
   },
   {
    "baslik": "From better models to faster inference with Etched",
@@ -276,42 +366,6 @@
    "link": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
    "ozet": "Filmmakers, musicians, designers, and curators showed us what they need from creative tools.",
    "gorsel": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_thumbnail.max-600x600.format-webp.webp"
-  },
-  {
-   "baslik": "Meta, yeni görsel ve video üretim modelleri Muse Image 2 ve Muse Video 2'yi tanıttı",
-   "kaynak": "Webrazzi",
-   "dil": "tr",
-   "tarih": "2026-12-17T11:00:00Z",
-   "link": "https://webrazzi.com/2026/12/17/meta-yeni-gorsel-ve-video-uretim-modelleri-muse-image-2-ve-muse-video-2-yi-tanitti/",
-   "ozet": "Meta, görsel ve video üretimine odaklanan yeni yapay zeka modelleri Muse Image 2 ve Muse Video 2'yi tanıttı.",
-   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/muse-video-2-526.png"
-  },
-  {
-   "baslik": "Google'dan 1 milyar dolarlık uzlaşma sonrası okullara yapay zekasız arama seçeneği",
-   "kaynak": "Webrazzi",
-   "dil": "tr",
-   "tarih": "2026-12-17T10:00:00Z",
-   "link": "https://webrazzi.com/2026/12/17/google-dan-1-milyar-dolarlik-uzlasma-sonrasi-okullara-yapay-zekasiz-arama-secenegi/",
-   "ozet": "Google, çocukların yapay zeka araçlarına erişimi konusunda okul yöneticilerine ve ebeveynlere daha fazla kontrol sağlayacağını duyurdu.",
-   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/google-school-707.png"
-  },
-  {
-   "baslik": "Adobe, Photoshop ve Lightroom’da üretken yapay zekayı kapatma seçeneği sunacak",
-   "kaynak": "Webrazzi",
-   "dil": "tr",
-   "tarih": "2026-12-17T09:00:00Z",
-   "link": "https://webrazzi.com/2026/12/17/adobe-photoshop-ve-lightroomda-uretken-yapay-zekayi-kapatma-secenegi-sunacak/",
-   "ozet": "Adobe, Photoshop ve Lightroom dahil Creative Cloud uygulamalarında tüm üretken yapay zeka özelliklerini kapatan bir ayarı kullanıma sunmaya başladı.",
-   "gorsel": "https://cdn.webrazzi.com/uploads/2025/01/adobe-36.png"
-  },
-  {
-   "baslik": "Databricks, 236 milyar dolar değerleme üzerinden 4 milyar dolar yatırım aldı",
-   "kaynak": "Webrazzi",
-   "dil": "tr",
-   "tarih": "2026-12-17T08:00:00Z",
-   "link": "https://webrazzi.com/2026/12/17/databricks-236-milyar-dolar-degerleme-uzerinden-4-milyar-dolar-yatirim-aldi/",
-   "ozet": "Veri analitiği şirketi Databricks, 4 milyar dolar yatırım aldı.",
-   "gorsel": "https://cdn.webrazzi.com/uploads/2024/03/databricks-527.png"
   },
   {
    "baslik": "Introducing Claude Conjectures",
@@ -395,24 +449,6 @@
    "gorsel": "https://assets.claude.com/d21ec8a92c5f5f5fe61cfaa1dde688b9598de4e4.jpg"
   },
   {
-   "baslik": "How Deutsche Telekom turns conversation into connection",
-   "kaynak": "OpenAI",
-   "dil": "en",
-   "tarih": "2026-12-16T00:00:00Z",
-   "link": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-   "ozet": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
-   "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/7a167cvwcnjPwXHAPjX8h3/8af485d502f7687f26be2e80ff4f416f/Deutsche-Telekom-Option-A-SEO-review-v3.png?w=1600&h=900&fit=fill"
-  },
-  {
-   "baslik": "How Brex is testing Daybreak to speed up security reviews",
-   "kaynak": "OpenAI",
-   "dil": "en",
-   "tarih": "2026-12-16T00:00:00Z",
-   "link": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
-   "ozet": "Brex is testing Daybreak in application security.",
-   "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/7omwz5toXEEIoR80XCUdPR/10f86cf2d5f268d2e521761b6064b08b/Brex-Focus-SEO.png?w=1600&h=900&fit=fill"
-  },
-  {
    "baslik": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
    "kaynak": "Hugging Face",
    "dil": "en",
@@ -429,15 +465,6 @@
    "link": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
    "ozet": "",
    "gorsel": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/lyria_blog_social-share_16-9.width-1300.png"
-  },
-  {
-   "baslik": "Dynamic Weird Machine Programming",
-   "kaynak": "OpenAI",
-   "dil": "en",
-   "tarih": "2026-12-15T18:00:00Z",
-   "link": "https://openai.com/index/dynamic-weird-machine-programming",
-   "ozet": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability.",
-   "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/6d9tdxmDBdbL2DutOYBSfU/3283c238f891d74f56a0124f12097157/dynamic-weird-machine-programming-social.png?w=1600&h=900&fit=fill"
   },
   {
    "baslik": "A more helpful creative agent in Google Flow",
