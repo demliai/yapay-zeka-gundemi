@@ -1,5 +1,5 @@
 {
- "guncellendi": "2026-12-22T10:13:24Z",
+ "guncellendi": "2026-12-22T19:19:46Z",
  "kaynak_durumu": [
   {
    "kaynak": "Anthropic",
@@ -39,10 +39,64 @@
   {
    "kaynak": "Webtekno",
    "durum": "tamam",
-   "haber": 8
+   "haber": 12
   }
  ],
  "haberler": [
+  {
+   "baslik": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+   "kaynak": "OpenAI",
+   "dil": "en",
+   "tarih": "2026-12-22T19:00:00Z",
+   "link": "https://openai.com/index/chatgpt-financial-services-updates",
+   "ozet": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+   "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/7grEDs8TbEn0oohKk5BL6v/557f45a869cbd24edbaeea72e960d4c0/chatgpt-financial-services-updates-social.png?w=1600&h=900&fit=fill"
+  },
+  {
+   "baslik": "Kendi Uygulamalarınızı Kendiniz Kodladığınız Sudan Ucuz Bir Telefon Tanıtıldı: İşte Yeni Violet Phone!",
+   "kaynak": "Webtekno",
+   "dil": "tr",
+   "tarih": "2026-12-22T15:10:07Z",
+   "link": "https://www.webtekno.com/kendi-uygulamalarinizi-kendiniz-kodladiginiz-violet-phone-h231043.html",
+   "ozet": "99 dolarlık Violet Phone, Android yerine açık kaynaklı VioletOS kullanıyor ve uygulamalarınızı yapay zekâyla kodlamanızı sağlıyor.",
+   "gorsel": "https://imgrosetta.webtekno.com/file/704155/704155-640xauto.jpg"
+  },
+  {
+   "baslik": "Pilotların Yorulduğunu Seslerinden Anlamak İçin Yapay Zekâ Geliştiriliyor",
+   "kaynak": "Webtekno",
+   "dil": "tr",
+   "tarih": "2026-12-22T14:30:27Z",
+   "link": "https://www.webtekno.com/pilot-yorgunlugunu-sesten-tespit-eden-yapay-zeka-h231037.html",
+   "ozet": "Brno Teknoloji Üniversitesi araştırmacıları, bir pilotun yorgunluğunu ve zihinsel olarak ne kadar zorlandığını konuşmasından anlamaya çalışan bir yapay zekâ geliştiriyor.",
+   "gorsel": "https://imgrosetta.webtekno.com/file/704161/704161-640xauto.jpg"
+  },
+  {
+   "baslik": "Bringing real-time security oversight to AI agents",
+   "kaynak": "Google DeepMind",
+   "dil": "en",
+   "tarih": "2026-12-22T14:02:46Z",
+   "link": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+   "ozet": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+   "gorsel": "https://lh3.googleusercontent.com/ZhM8IQLqznSEvNgPz5cIS2Y8XdnM8v8VvXVpNyuyVQPm0uEnw4t1nJL6CN2Z2lkL4lRbnvCu7PaHQ789CKLIU87IINwXApI9c25vTQCgracm9nPIrw=w528-h297-n-nu-rw-lo"
+  },
+  {
+   "baslik": "Google Önce İtiraf Etti, Sonra Yayından Kaldırdı: ‘’Arama Sonuçları ve Yapay Zekâ…‘’",
+   "kaynak": "Webtekno",
+   "dil": "tr",
+   "tarih": "2026-12-22T12:33:43Z",
+   "link": "https://www.webtekno.com/google-once-itiraf-etti-sonra-yayindan-kaldirdi-h231026.html",
+   "ozet": "Google, Cloud blogundaki bir yazıda yapay zekâ aramalarının site tıklamalarını azalttığını kabul etti ancak yazıyı kısa sürede kaldırdı.",
+   "gorsel": "https://imgrosetta.webtekno.com/file/704101/704101-640xauto.jpg"
+  },
+  {
+   "baslik": "Apple ve OpenAI Arasındaki Dava Büyüyor: Apple, Belge Taleplerine İtiraz Etti",
+   "kaynak": "Webtekno",
+   "dil": "tr",
+   "tarih": "2026-12-22T11:44:37Z",
+   "link": "https://www.webtekno.com/apple-openai-belge-taleplerine-itiraz-etti-h231019.html",
+   "ozet": "Apple, OpenAI'ın 10 yıllık ve geniş kapsamlı ticari sır karşı dava delil taleplerinin durdurulmasını istedi.",
+   "gorsel": "https://imgrosetta.webtekno.com/file/703960/703960-640xauto.jpg"
+  },
   {
    "baslik": "Microsoft CEO’sundan Yapay Zekâ Şirketlerine Ağır Eleştiri: \"Önce Tehdit Oluşturup Sonra Para Kazanıyorlar\"",
    "kaynak": "Webtekno",
@@ -78,6 +132,15 @@
    "link": "https://www.webtekno.com/claude-yilbasi-hediyesi-kullanim-limitleri-2-katina-cikiyor-h230971.html",
    "ozet": "Anthropic, yılbaşı kampanyası kapsamında ücretli Claude abonelerinin kullanım limitlerini 3 Ocak 2027’ye kadar iki katına çıkarıyor.",
    "gorsel": "https://imgrosetta.webtekno.com/file/703915/703915-640xauto.jpg"
+  },
+  {
+   "baslik": "Opening an OpenAI Office in Canada",
+   "kaynak": "OpenAI",
+   "dil": "en",
+   "tarih": "2026-12-22T00:00:00Z",
+   "link": "https://openai.com/index/opening-an-openai-office-in-canada",
+   "ozet": "OpenAI is opening an office in Toronto and hiring locally.",
+   "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/5ji75NZ735JMfLrwVB0NE6/bad88d6bd802f6ddcbd2ab011268cef3/canada-office-social.png?w=1600&h=900&fit=fill"
   },
   {
    "baslik": "Anthropic, Claude Opus 5.6 ve Sonnet 5.6 modellerini tanıttı",
@@ -278,15 +341,6 @@
    "gorsel": "https://assets.claude.com/a39e96880e09f416deea71dc0fb832b6be3aab3a.jpg"
   },
   {
-   "baslik": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-   "kaynak": "OpenAI",
-   "dil": "en",
-   "tarih": "2026-12-21T00:00:00Z",
-   "link": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
-   "ozet": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
-   "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/4KWglTj4tY6ZTMDypIM73z/3f16bfb24dd5db7fddddbe44763201b4/hebbia-headroom-seo.png?w=1600&h=900&fit=fill"
-  },
-  {
    "baslik": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
    "kaynak": "OpenAI",
    "dil": "en",
@@ -294,6 +348,15 @@
    "link": "https://openai.com/index/introducing-gpt-6-2-cyber",
    "ozet": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
    "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/5C62B5WttiYAEpHKVDuw3C/f6a54e387803ef737a81d1465a9a0cbd/gpt-6-2-cyber-open-graph.png?w=1600&h=900&fit=fill"
+  },
+  {
+   "baslik": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+   "kaynak": "OpenAI",
+   "dil": "en",
+   "tarih": "2026-12-21T00:00:00Z",
+   "link": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+   "ozet": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+   "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/4KWglTj4tY6ZTMDypIM73z/3f16bfb24dd5db7fddddbe44763201b4/hebbia-headroom-seo.png?w=1600&h=900&fit=fill"
   },
   {
    "baslik": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
@@ -368,22 +431,13 @@
    "gorsel": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop"
   },
   {
-   "baslik": "From better models to faster inference with Etched",
+   "baslik": "Market beyond your means",
    "kaynak": "OpenAI",
    "dil": "en",
    "tarih": "2026-12-18T00:00:00Z",
-   "link": "https://openai.com/index/faster-inference-with-etched",
-   "ozet": "OpenAI models sped up inference on Etched chips.",
-   "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/1ENI32BV0qrNfiSrp86w5o/74562cc0a8457d110162782679d30b6d/from-better-models-to-faster-inference-with-etched-social.png?w=1600&h=900&fit=fill"
-  },
-  {
-   "baslik": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-   "kaynak": "OpenAI",
-   "dil": "en",
-   "tarih": "2026-12-18T00:00:00Z",
-   "link": "https://openai.com/business/customer-stories/qodo",
-   "ozet": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
-   "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/2Hz4amuk028jg4cnFhNZuP/efe6eeeac598935cbcb1abbf765078bd/Qodo-Halftone-Social.png?w=1600&h=900&fit=fill"
+   "link": "https://openai.com/index/market-beyond-your-means",
+   "ozet": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+   "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/3WH0xhxTLHe9R5qTr13FMG/66c303f19f922b7b237923a75b5a2fe0/market-beyond-your-means-social.png?w=1600&h=900&fit=fill"
   },
   {
    "baslik": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
@@ -393,15 +447,6 @@
    "link": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
    "ozet": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
    "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/1U7bMVn916hsPSjDZG1Ia7/60d0ebcd583362b6212ce63671e5729d/abundance-wealth-counselors-social.png?w=1600&h=900&fit=fill"
-  },
-  {
-   "baslik": "Market beyond your means",
-   "kaynak": "OpenAI",
-   "dil": "en",
-   "tarih": "2026-12-18T00:00:00Z",
-   "link": "https://openai.com/index/market-beyond-your-means",
-   "ozet": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
-   "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/3WH0xhxTLHe9R5qTr13FMG/66c303f19f922b7b237923a75b5a2fe0/market-beyond-your-means-social.png?w=1600&h=900&fit=fill"
   },
   {
    "baslik": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
@@ -744,15 +789,6 @@
    "link": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
    "ozet": "",
    "gorsel": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/CellGemma-V2.width-1300.png"
-  },
-  {
-   "baslik": "Accurate scientific data curation and citation verification with Google Antigravity",
-   "kaynak": "Google DeepMind",
-   "dil": "en",
-   "tarih": "2026-12-01T16:58:29Z",
-   "link": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
-   "ozet": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
-   "gorsel": "https://lh3.googleusercontent.com/ekkQ6Btl85pQ3igeIjWSa4QxXw_zZDmP_UCzT1wPNQvevAb7eyrgl2BEeUK31HvN0ElX1H8kiDADcz26CslS_kvoa3t30JLB9fGhxL3eOk5wQ7pV3g=w528-h297-n-nu-rw-lo"
   },
   {
    "baslik": "Samsung, Galaxy AI için gizli bulut hazırlıyor",
