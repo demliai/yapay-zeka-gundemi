@@ -1,5 +1,5 @@
 {
- "guncellendi": "2026-12-21T15:20:14Z",
+ "guncellendi": "2026-12-22T00:35:25Z",
  "kaynak_durumu": [
   {
    "kaynak": "Anthropic",
@@ -43,6 +43,51 @@
   }
  ],
  "haberler": [
+  {
+   "baslik": "Anthropic, Claude Opus 5.6 ve Sonnet 5.6 modellerini tanıttı",
+   "kaynak": "Webrazzi",
+   "dil": "tr",
+   "tarih": "2026-12-21T20:45:00Z",
+   "link": "https://webrazzi.com/2026/12/21/anthropic-claude-opus-56-ve-sonnet-56-modellerini-tanitti/",
+   "ozet": "Anthropic, yeni yapay zeka modelleri Claude Opus 5.6 ve Claude Sonnet 5.6'yı tanıttı.",
+   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/claude-opus-sonnet-5-6-337.png"
+  },
+  {
+   "baslik": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+   "kaynak": "Hugging Face",
+   "dil": "en",
+   "tarih": "2026-12-21T18:12:39Z",
+   "link": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+   "ozet": "",
+   "gorsel": "https://cdn-uploads.huggingface.co/production/uploads/644249b08443bce4c9890a0f/zL80fmYMJe1WkOzclSjco.gif"
+  },
+  {
+   "baslik": "OpenAI, yeni yapay zeka modeli GPT-Ada'yı ve Voyager programını tanıttı",
+   "kaynak": "Webrazzi",
+   "dil": "tr",
+   "tarih": "2026-12-21T17:45:00Z",
+   "link": "https://webrazzi.com/2026/12/21/openai-yeni-yapay-zeka-modeli-gpt-adayi-ve-voyager-programini-tanitti/",
+   "ozet": "OpenAI, şirketlerin ve araştırma kuruluşlarının uzun yıllardır çözüm aradığı problemlere yapay zeka ile çözüm üretmesini amaçlayan OpenAI Voyager isimli yeni programını duyurdu.",
+   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/openai-voyager-247.png"
+  },
+  {
+   "baslik": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+   "kaynak": "Hugging Face",
+   "dil": "en",
+   "tarih": "2026-12-21T17:08:49Z",
+   "link": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+   "ozet": "",
+   "gorsel": "https://cdn-uploads.huggingface.co/production/uploads/6847ab8c06094fa4afb6ee38/7fdlWO5mq3dQ8OxnoVmNu.png"
+  },
+  {
+   "baslik": "70 of our most helpful tips and prompts of 2026",
+   "kaynak": "Google AI / Gemini",
+   "dil": "en",
+   "tarih": "2026-12-21T16:00:00Z",
+   "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+   "ozet": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
+   "gorsel": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/tips-2026-social-share-helpful-.max-600x600.format-webp.webp"
+  },
   {
    "baslik": "OpenAI, Samsung Galaxy telefonlar için \"Hey ChatGPT\" komutunu geliştiriyor",
    "kaynak": "Webrazzi",
@@ -170,6 +215,33 @@
    "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/5gUYmbRL63L1rg0yTMaaS3/8e0c41df6661f49aa6bf3475dbbc2595/f39aa83f7f4f43e29e9637ef10bdc9fe.png?w=1600&h=900&fit=fill"
   },
   {
+   "baslik": "Updating Claude’s constitution",
+   "kaynak": "Anthropic",
+   "dil": "en",
+   "tarih": "2026-12-21T00:00:00Z",
+   "link": "https://www.anthropic.com/news/updating-claudes-constitution",
+   "ozet": "We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.",
+   "gorsel": "https://assets.claude.com/8d2ed45ca265617f847e53f1cd421209bec8a8fc.jpg"
+  },
+  {
+   "baslik": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+   "kaynak": "Anthropic",
+   "dil": "en",
+   "tarih": "2026-12-21T00:00:00Z",
+   "link": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "ozet": "More intelligent models for coding, analysis, and visual work.",
+   "gorsel": "https://assets.claude.com/a39e96880e09f416deea71dc0fb832b6be3aab3a.jpg"
+  },
+  {
+   "baslik": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+   "kaynak": "OpenAI",
+   "dil": "en",
+   "tarih": "2026-12-21T00:00:00Z",
+   "link": "https://openai.com/index/introducing-gpt-6-2-cyber",
+   "ozet": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+   "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/5C62B5WttiYAEpHKVDuw3C/f6a54e387803ef737a81d1465a9a0cbd/gpt-6-2-cyber-open-graph.png?w=1600&h=900&fit=fill"
+  },
+  {
    "baslik": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
    "kaynak": "Google AI / Gemini",
    "dil": "en",
@@ -215,24 +287,6 @@
    "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/d6my0HGaLHZcSrLzN5sml/55b3a7267a1f00e9ed20f8e756e2474b/measuring-human-oversight-of-agent-mediated-ai-research-social.png?w=1600&h=900&fit=fill"
   },
   {
-   "baslik": "Meta, Muse Realtime Voice modelini geliştiricilerin kullanımına açtı",
-   "kaynak": "Webrazzi",
-   "dil": "tr",
-   "tarih": "2026-12-18T11:15:00Z",
-   "link": "https://webrazzi.com/2026/12/18/meta-muse-realtime-voice-modelini-gelistiricilerin-kullanimina-acti/",
-   "ozet": "Meta, Muse Realtime Voice modelini API üzerinden geliştiricilerin kullanımına sundu.",
-   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/meta-764.png"
-  },
-  {
-   "baslik": "OpenAI, ChatGPT'nin Dots asistanını Apple Watch'a getirdi",
-   "kaynak": "Webrazzi",
-   "dil": "tr",
-   "tarih": "2026-12-18T10:00:00Z",
-   "link": "https://webrazzi.com/2026/12/18/openai-chatgpt-nin-dots-asistanini-apple-watch-a-getirdi/",
-   "ozet": "OpenAI, ChatGPT'nin kişisel yapay zeka ajanı Dots'u Apple Watch'a getirdi.",
-   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/dot-kapak-587.png"
-  },
-  {
    "baslik": "How we built Intelligent UI in ChatGPT",
    "kaynak": "OpenAI",
    "dil": "en",
@@ -249,15 +303,6 @@
    "link": "https://openai.com/index/introducing-gpt-live-1-2",
    "ozet": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API.",
    "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=1600&h=900&fit=fill"
-  },
-  {
-   "baslik": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-   "kaynak": "Hugging Face",
-   "dil": "en",
-   "tarih": "2026-12-18T05:00:13Z",
-   "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-   "ozet": "",
-   "gorsel": "https://cdn-uploads.huggingface.co/production/uploads/69d3b8f1ff3dcb003329920a/b7s-be0ljn8ThuMAeMc-f.jpeg"
   },
   {
    "baslik": "Expanding our safeguards on AI research",
@@ -278,15 +323,6 @@
    "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/3WH0xhxTLHe9R5qTr13FMG/66c303f19f922b7b237923a75b5a2fe0/market-beyond-your-means-social.png?w=1600&h=900&fit=fill"
   },
   {
-   "baslik": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-   "kaynak": "OpenAI",
-   "dil": "en",
-   "tarih": "2026-12-18T00:00:00Z",
-   "link": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-   "ozet": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
-   "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/1U7bMVn916hsPSjDZG1Ia7/60d0ebcd583362b6212ce63671e5729d/abundance-wealth-counselors-social.png?w=1600&h=900&fit=fill"
-  },
-  {
    "baslik": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
    "kaynak": "OpenAI",
    "dil": "en",
@@ -303,6 +339,15 @@
    "link": "https://openai.com/index/faster-inference-with-etched",
    "ozet": "OpenAI models sped up inference on Etched chips.",
    "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/1ENI32BV0qrNfiSrp86w5o/74562cc0a8457d110162782679d30b6d/from-better-models-to-faster-inference-with-etched-social.png?w=1600&h=900&fit=fill"
+  },
+  {
+   "baslik": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+   "kaynak": "OpenAI",
+   "dil": "en",
+   "tarih": "2026-12-18T00:00:00Z",
+   "link": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+   "ozet": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+   "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/1U7bMVn916hsPSjDZG1Ia7/60d0ebcd583362b6212ce63671e5729d/abundance-wealth-counselors-social.png?w=1600&h=900&fit=fill"
   },
   {
    "baslik": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
@@ -375,15 +420,6 @@
    "link": "https://www.anthropic.com/conjectures",
    "ozet": "Our scientists have been working with Claude to search public scientific data for noteworthy patterns.",
    "gorsel": "https://assets.claude.com/cf14c0d1a64956bd9e98ebce5e1789946ed4b72b.jpg"
-  },
-  {
-   "baslik": "PerfectTed is making AI everyone’s advantage",
-   "kaynak": "OpenAI",
-   "dil": "en",
-   "tarih": "2026-12-17T00:00:00Z",
-   "link": "https://openai.com/business/customer-stories/perfectted",
-   "ozet": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
-   "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/3kRSpMssDsj2roQwcMpnCp/6398dae8b98033ed84cfaf6a7ec747de/PerfectTed-SEO.png?w=1600&h=900&fit=fill"
   },
   {
    "baslik": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
@@ -566,15 +602,6 @@
    "gorsel": "https://huggingface.co/blog/assets/diffusersjs/thumbnail.png"
   },
   {
-   "baslik": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
-   "kaynak": "Hugging Face",
-   "dil": "en",
-   "tarih": "2026-12-15T00:00:00Z",
-   "link": "https://huggingface.co/blog/phonon-small",
-   "ozet": "",
-   "gorsel": "https://huggingface.co/blog/assets/phonon-small/thumbnail.png"
-  },
-  {
    "baslik": "Easing power grid congestion",
    "kaynak": "Google DeepMind",
    "dil": "en",
@@ -609,15 +636,6 @@
    "link": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
    "ozet": "Google Playground expands to 30+ new countries and 40+ languages.",
    "gorsel": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/playgroundbanner.max-600x600.format-webp.webp"
-  },
-  {
-   "baslik": "Search Live adds new visual responses for your voice conversations.",
-   "kaynak": "Google AI / Gemini",
-   "dil": "en",
-   "tarih": "2026-12-10T17:00:00Z",
-   "link": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
-   "ozet": "Google Search Live now delivers visual responses to support voice conversations.",
-   "gorsel": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SearchLive_socialshare.max-600x600.format-webp.webp"
   },
   {
    "baslik": "AlphaFold Kinome: Mapping the internal wiring of the cell",
@@ -816,24 +834,6 @@
    "link": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
    "ozet": "",
    "gorsel": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg"
-  },
-  {
-   "baslik": "Anthropic launches roadshow for proposed initial public offering",
-   "kaynak": "Anthropic",
-   "dil": "en",
-   "tarih": "2026-11-10T00:00:00Z",
-   "link": "https://www.anthropic.com/news/roadshow-launch",
-   "ozet": "Today Anthropic, PBC launched the roadshow for its proposed initial public offering of its Class A common stock.",
-   "gorsel": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg"
-  },
-  {
-   "baslik": "Introducing Claude Fable 5.2 and Claude Mythos 5.2",
-   "kaynak": "Anthropic",
-   "dil": "en",
-   "tarih": "2026-11-09T00:00:00Z",
-   "link": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
-   "ozet": "Our most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences.",
-   "gorsel": "https://assets.claude.com/21b3240f9264f8e4c8ab1390e2702cf1401b2367.jpg"
   }
  ]
 }
