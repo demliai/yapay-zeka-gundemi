@@ -1,5 +1,5 @@
 {
- "guncellendi": "2026-12-23T01:24:22Z",
+ "guncellendi": "2026-12-23T09:58:51Z",
  "kaynak_durumu": [
   {
    "kaynak": "Anthropic",
@@ -43,6 +43,60 @@
   }
  ],
  "haberler": [
+  {
+   "baslik": "Grammarly, yazarların isimlerini izinsiz kullandığı için 3,5 milyon dolara kadar ödeme yapacak",
+   "kaynak": "Webrazzi",
+   "dil": "tr",
+   "tarih": "2026-12-23T09:15:00Z",
+   "link": "https://webrazzi.com/2026/12/23/grammarly-yazarlarin-isimlerini-izinsiz-kullandigi-icin-35-milyon-dolara-kadar-odeme-yapacak/",
+   "ozet": "Yapay zeka destekli yazım asistanı Grammarly'nin çatı şirketi Superhuman, gazetecilerin, yazarların ve akademisyenlerin isimlerini izinleri olmadan kullandığı Expert Review…",
+   "gorsel": "https://cdn.webrazzi.com/uploads/2025/05/grammarly-55.png"
+  },
+  {
+   "baslik": "Fiberport, Yapay Zekayı İşletmelerin Günlük İşlerine Taşıyor",
+   "kaynak": "Webtekno",
+   "dil": "tr",
+   "tarih": "2026-12-23T08:10:56Z",
+   "link": "https://www.webtekno.com/fiberport-yapay-zekayi-isletmelerin-gunluk-islerine-tasiyor-h230998.html",
+   "ozet": "1999’a uzanan teknoloji deneyimini yazılım ürünleri ve kuruma özel projelerle sürdüren Fiberport; teknik servis, işletme yönetimi, e-ticaret, mali müşavirlik ve müşteri…",
+   "gorsel": "https://imgrosetta.webtekno.com/file/703975/703975-640xauto.jpg"
+  },
+  {
+   "baslik": "Eski Rockstar Çalışanından RDR 3 Açıklaması: \"Yeni Oyun İçin Çok Beklemeyeceksiniz\"",
+   "kaynak": "Webtekno",
+   "dil": "tr",
+   "tarih": "2026-12-23T07:03:44Z",
+   "link": "https://www.webtekno.com/eski-rockstar-calisanindan-rdr-3-aciklamasi-h231055.html",
+   "ozet": "Eski bir Rockstar geliştiricisi, RDR 3'ün yapım aşamasında olduğunu ve yapay zekâ sayesinde çıkışının hızlanacağını öne sürdü.",
+   "gorsel": "https://imgrosetta.webtekno.com/file/704188/704188-640xauto.jpg"
+  },
+  {
+   "baslik": "Meta, Muse agent'larını birbirine bağlayan Muse Network'ü duyurdu",
+   "kaynak": "Webrazzi",
+   "dil": "tr",
+   "tarih": "2026-12-23T07:00:00Z",
+   "link": "https://webrazzi.com/2026/12/23/meta-muse-agentlarini-birbirine-baglayan-muse-networku-duyurdu/",
+   "ozet": "Meta, kişisel yapay zeka agent’ı Muse’u kullananların agent’larını birbirine bağlamasını sağlayan Muse Network’ü duyurdu.",
+   "gorsel": "https://cdn.webrazzi.com/uploads/2026/09/muse-agent-meta-673.png"
+  },
+  {
+   "baslik": "iPhone’u Kontrol Edebilen Yapay Zekâ Kılıfı Tanıtıldı: Siri’nin Yapamadıklarını Bile Yapabiliyor",
+   "kaynak": "Webtekno",
+   "dil": "tr",
+   "tarih": "2026-12-23T06:46:38Z",
+   "link": "https://www.webtekno.com/iphone-kontrol-eden-yapay-zeka-kilifi-jarvis-h231049.html",
+   "ozet": "Jarvis’in arkasındaki tuşa basınca iPhone’u sizin yerinize kılıf kullanmaya başlıyor.",
+   "gorsel": "https://imgrosetta.webtekno.com/file/704179/704179-640xauto.jpg"
+  },
+  {
+   "baslik": "ChatGPT'nin Yapay Zekâ Ajanı Dots'a Toplantı Takip Özelliği Geldi",
+   "kaynak": "Webtekno",
+   "dil": "tr",
+   "tarih": "2026-12-23T06:40:33Z",
+   "link": "https://www.webtekno.com/chatgpt-dots-toplanti-takip-ozelligi-geldi-h231046.html",
+   "ozet": "OpenAI'ın Dots ajanları artık toplantıları dinliyor, not çıkarıyor ve alınan kararlar için proaktif taslaklar hazırlıyor.",
+   "gorsel": "https://imgrosetta.webtekno.com/file/704173/704173-640xauto.jpg"
+  },
   {
    "baslik": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
    "kaynak": "OpenAI",
@@ -224,15 +278,6 @@
    "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/gemini-helium-324.png"
   },
   {
-   "baslik": "Çinli Badminton Robotu Dünya Şampiyonu ile Karşılaştı",
-   "kaynak": "Webtekno",
-   "dil": "tr",
-   "tarih": "2026-12-21T12:23:27Z",
-   "link": "https://www.webtekno.com/cinli-yapay-zeka-robotu-dunya-sampiyonuna-rakip-oldu-iste-sonuc-h230947.html",
-   "ozet": "Çin'de geliştirilen Yulong-1 isimli yapay zeka robotu, badminton dünya şampiyonu Shi Yuqi ile karşılaştı.",
-   "gorsel": "https://imgrosetta.webtekno.com/file/703855/703855-640xauto.jpg"
-  },
-  {
    "baslik": "OpenAI'ın yapay zeka ajanları kendi şiirleriyle eğittikleri dil modelini \"kızları\" olarak tanımladı",
    "kaynak": "Webrazzi",
    "dil": "tr",
@@ -260,15 +305,6 @@
    "gorsel": "https://cdn.webrazzi.com/uploads/2026/10/openai-1-249.png"
   },
   {
-   "baslik": "Basın İlan Kurumu'ndan Yapay Zeka Kararı: Haber Sitelerine Yeni Yasak",
-   "kaynak": "Webtekno",
-   "dil": "tr",
-   "tarih": "2026-12-21T09:03:29Z",
-   "link": "https://www.webtekno.com/basin-ilan-kurumu-ndan-haber-sitelerine-yapay-zeka-duzenlemesi-h230941.html",
-   "ozet": "Basın İlan Kurumu, haber sitelerinde yapay zeka ile otomatik içerik üretimini yasakladı.",
-   "gorsel": "https://imgrosetta.webtekno.com/file/703849/703849-640xauto.jpg"
-  },
-  {
    "baslik": "Microsoft CEO'su Nadella: Yapay zeka, siber saldırganların işini kolaylaştırıyor",
    "kaynak": "Webrazzi",
    "dil": "tr",
@@ -285,24 +321,6 @@
    "link": "https://webrazzi.com/2026/12/21/lokomotif-ai-slack-uzerinden-calisan-yapay-zeka-ajani-platformu-makinist-i-kullanima-sundu/",
    "ozet": "Kurumlara özel yapay zeka ajanları geliştiren Lokomotif AI, kendi geliştirdiği yapay zeka ajanı platformu Makinist'i kullanıma sundu.",
    "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/lokomotif-ai-makinist-844.png"
-  },
-  {
-   "baslik": "Yapay Zeka Ajanları Kendi Düğünlerini Düzenledi: OpenAI Deneyi Durdurdu",
-   "kaynak": "Webtekno",
-   "dil": "tr",
-   "tarih": "2026-12-21T06:34:02Z",
-   "link": "https://www.webtekno.com/openai-deney-inanilmaz-olay-h230923.html",
-   "ozet": "OpenAI, EIM1 modeliyle çalışan yapay zeka ajanlarının kendi hedeflerini belirlemeye başlaması üzerine deneyi durdurdu.",
-   "gorsel": "https://imgrosetta.webtekno.com/file/676676/676676-640xauto.jpg"
-  },
-  {
-   "baslik": "Samsung Telefonlara Hey ChatGPT Özelliği Geliyor: Neler Sunacak?",
-   "kaynak": "Webtekno",
-   "dil": "tr",
-   "tarih": "2026-12-21T06:25:26Z",
-   "link": "https://www.webtekno.com/samsung-telefonlara-hey-chatgpt-komutu-h230920.html",
-   "ozet": "Samsung Galaxy telefonlara özel Hey ChatGPT sesli komutu üzerinde çalışılıyor.",
-   "gorsel": "https://imgrosetta.webtekno.com/file/703819/703819-640xauto.jpg"
   },
   {
    "baslik": "GPT-Ada helps physicists make progress on decades-old problems",
@@ -384,24 +402,6 @@
    "link": "https://webrazzi.com/2026/12/18/google-finance-uygulamasini-iphone-icin-dunya-genelinde-kullanima-sundu/",
    "ozet": "Google, finans platformu Google Finance’in iOS uygulamasını dünya genelinde kullanıma sundu.",
    "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/google-finance-488.png"
-  },
-  {
-   "baslik": "Lovable ile artık iOS ve Android uygulamaları geliştirilebiliyor",
-   "kaynak": "Webrazzi",
-   "dil": "tr",
-   "tarih": "2026-12-18T13:00:00Z",
-   "link": "https://webrazzi.com/2026/12/18/lovable-ile-artik-ios-ve-android-uygulamalari-gelistirilebiliyor/",
-   "ozet": "Yapay zeka destekli yazılım geliştirme platformu Lovable, kullanıcıların iOS ve Android için native mobil uygulamalar geliştirmesine imkan tanıyan yeni özelliğini duyurdu.",
-   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/lovable-896.png"
-  },
-  {
-   "baslik": "Mistral, iki yeni yapay zeka modeli tanıttı",
-   "kaynak": "Webrazzi",
-   "dil": "tr",
-   "tarih": "2026-12-18T12:00:00Z",
-   "link": "https://webrazzi.com/2026/12/18/mistral-iki-yeni-yapay-zeka-modeli-tanitti/",
-   "ozet": "Fransa merkezli yapay zeka girişimi Mistral AI, Mistral 5 Nano ve Mistral 5 Flash isimli iki yeni açık ağırlıklı yapay zeka modelini tanıttı.",
-   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/mistral-5-nano-flash-8.png"
   },
   {
    "baslik": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
