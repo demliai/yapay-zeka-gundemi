@@ -1,5 +1,5 @@
 {
- "guncellendi": "2026-12-22T19:19:46Z",
+ "guncellendi": "2026-12-23T01:24:22Z",
  "kaynak_durumu": [
   {
    "kaynak": "Anthropic",
@@ -87,6 +87,15 @@
    "link": "https://www.webtekno.com/google-once-itiraf-etti-sonra-yayindan-kaldirdi-h231026.html",
    "ozet": "Google, Cloud blogundaki bir yazıda yapay zekâ aramalarının site tıklamalarını azalttığını kabul etti ancak yazıyı kısa sürede kaldırdı.",
    "gorsel": "https://imgrosetta.webtekno.com/file/704101/704101-640xauto.jpg"
+  },
+  {
+   "baslik": "An update on OpenAI’s approach to safety cases",
+   "kaynak": "OpenAI",
+   "dil": "en",
+   "tarih": "2026-12-22T12:00:00Z",
+   "link": "https://openai.com/index/openai-safety-cases-update",
+   "ozet": "OpenAI uses safety cases to decide when to start or pause a training run.",
+   "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/7v0moGx7kByo8Yp7Huwmbm/37b1e951d2900a2f4ee865d0e97c2325/openai-safety-cases-update-social.png?w=1600&h=900&fit=fill"
   },
   {
    "baslik": "Apple ve OpenAI Arasındaki Dava Büyüyor: Apple, Belge Taleplerine İtiraz Etti",
@@ -341,15 +350,6 @@
    "gorsel": "https://assets.claude.com/a39e96880e09f416deea71dc0fb832b6be3aab3a.jpg"
   },
   {
-   "baslik": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-   "kaynak": "OpenAI",
-   "dil": "en",
-   "tarih": "2026-12-21T00:00:00Z",
-   "link": "https://openai.com/index/introducing-gpt-6-2-cyber",
-   "ozet": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
-   "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/5C62B5WttiYAEpHKVDuw3C/f6a54e387803ef737a81d1465a9a0cbd/gpt-6-2-cyber-open-graph.png?w=1600&h=900&fit=fill"
-  },
-  {
    "baslik": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
    "kaynak": "OpenAI",
    "dil": "en",
@@ -357,6 +357,15 @@
    "link": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
    "ozet": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
    "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/4KWglTj4tY6ZTMDypIM73z/3f16bfb24dd5db7fddddbe44763201b4/hebbia-headroom-seo.png?w=1600&h=900&fit=fill"
+  },
+  {
+   "baslik": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+   "kaynak": "OpenAI",
+   "dil": "en",
+   "tarih": "2026-12-21T00:00:00Z",
+   "link": "https://openai.com/index/introducing-gpt-6-2-cyber",
+   "ozet": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+   "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/5C62B5WttiYAEpHKVDuw3C/f6a54e387803ef737a81d1465a9a0cbd/gpt-6-2-cyber-open-graph.png?w=1600&h=900&fit=fill"
   },
   {
    "baslik": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
@@ -431,22 +440,13 @@
    "gorsel": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop"
   },
   {
-   "baslik": "Market beyond your means",
+   "baslik": "From better models to faster inference with Etched",
    "kaynak": "OpenAI",
    "dil": "en",
    "tarih": "2026-12-18T00:00:00Z",
-   "link": "https://openai.com/index/market-beyond-your-means",
-   "ozet": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
-   "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/3WH0xhxTLHe9R5qTr13FMG/66c303f19f922b7b237923a75b5a2fe0/market-beyond-your-means-social.png?w=1600&h=900&fit=fill"
-  },
-  {
-   "baslik": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-   "kaynak": "OpenAI",
-   "dil": "en",
-   "tarih": "2026-12-18T00:00:00Z",
-   "link": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-   "ozet": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
-   "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/1U7bMVn916hsPSjDZG1Ia7/60d0ebcd583362b6212ce63671e5729d/abundance-wealth-counselors-social.png?w=1600&h=900&fit=fill"
+   "link": "https://openai.com/index/faster-inference-with-etched",
+   "ozet": "OpenAI models sped up inference on Etched chips.",
+   "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/1ENI32BV0qrNfiSrp86w5o/74562cc0a8457d110162782679d30b6d/from-better-models-to-faster-inference-with-etched-social.png?w=1600&h=900&fit=fill"
   },
   {
    "baslik": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
