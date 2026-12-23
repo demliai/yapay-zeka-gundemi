@@ -1,5 +1,5 @@
 {
- "guncellendi": "2026-12-23T09:58:51Z",
+ "guncellendi": "2026-12-23T18:59:27Z",
  "kaynak_durumu": [
   {
    "kaynak": "Anthropic",
@@ -43,6 +43,96 @@
   }
  ],
  "haberler": [
+  {
+   "baslik": "OpenAI’ın Yeni Modeli GPT-6.3-Astra Endişe Yarattı: Ekrana Bakmadan Telefon Şifresi Tahmin Edebiliyor",
+   "kaynak": "Webtekno",
+   "dil": "tr",
+   "tarih": "2026-12-23T14:59:38Z",
+   "link": "https://www.webtekno.com/openai-gpt-6-3-astra-telefon-sifresi-tahmini-h231121.html",
+   "ozet": "OpenAI’ın GPT-6.3 Astra modelinin, ekranı görünmeyen bir telefonun PIN’ini tahmin ettiği öne sürüldü.",
+   "gorsel": "https://imgrosetta.webtekno.com/file/704353/704353-640xauto.jpg"
+  },
+  {
+   "baslik": "Eski Rockstar Çalışanından İddialı Sözler: \"GTA 6, Türünün Son Örneklerinden Biri…\"",
+   "kaynak": "Webtekno",
+   "dil": "tr",
+   "tarih": "2026-12-23T14:59:01Z",
+   "link": "https://www.webtekno.com/eski-rockstar-calisanindan-iddiali-sozler-gta-6-h231124.html",
+   "ozet": "Eski Rockstar geliştiricisi Rubino, GTA 6'nın %90 insan yapımı son oyun olacağını ve yapay zekânın sektörü dönüştüreceğini söyledi.",
+   "gorsel": "https://imgrosetta.webtekno.com/file/704350/704350-640xauto.jpg"
+  },
+  {
+   "baslik": "Motorola, Boyna Kolye Gibi Takılabilen Yapay Zekâ Cihazı Geliştiriyor",
+   "kaynak": "Webtekno",
+   "dil": "tr",
+   "tarih": "2026-12-23T13:49:10Z",
+   "link": "https://www.webtekno.com/motorola-boyna-takilan-yapay-zeka-cihazi-moto-ai-pin-h231097.html",
+   "ozet": "Motorola’nın üzerinde çalıştığı, kolye gibi takılabilen yapay zekâ cihazı Moto AI Pin’in ilk görselleri ortaya çıktı.",
+   "gorsel": "https://imgrosetta.webtekno.com/file/704278/704278-640xauto.jpg"
+  },
+  {
+   "baslik": "Samsung, CES 2027'de Yapay Zekâ Destekli Yeni Ev Aletlerini Tanıtacak",
+   "kaynak": "Webtekno",
+   "dil": "tr",
+   "tarih": "2026-12-23T13:48:40Z",
+   "link": "https://www.webtekno.com/samsung-ces-2027-yapay-zeka-destekli-ev-aletleri-h231103.html",
+   "ozet": "Samsung, yapay zekâ destekli yeni Bespoke AI ev aletlerini CES 2027’de sergileyecek.",
+   "gorsel": "https://imgrosetta.webtekno.com/file/704299/704299-640xauto.jpg"
+  },
+  {
+   "baslik": "Google, yapay zeka arama sonuçlarında yeni reklam modellerini test ediyor",
+   "kaynak": "Webrazzi",
+   "dil": "tr",
+   "tarih": "2026-12-23T13:30:00Z",
+   "link": "https://webrazzi.com/2026/12/23/google-yapay-zeka-arama-sonuclarinda-yeni-reklam-modellerini-test-ediyor/",
+   "ozet": "Google, yapay zeka destekli arama özellikleri AI Overviews ve AI Mode'da yeni reklam modellerini test ediyor.",
+   "gorsel": "https://cdn.webrazzi.com/uploads/2025/10/google-1-325.png"
+  },
+  {
+   "baslik": "OpenAI, yapay zeka araştırmalarında güvenlik onayını zorunlu hale getirdi",
+   "kaynak": "Webrazzi",
+   "dil": "tr",
+   "tarih": "2026-12-23T12:30:00Z",
+   "link": "https://webrazzi.com/2026/12/23/openai-yapay-zeka-arastirmalarinda-guvenlik-onayini-zorunlu-hale-getirdi/",
+   "ozet": "OpenAI, yapay zeka modellerinin geliştirilmesi ve kullanıma sunulması sürecinde uyguladığı güvenlik önlemlerine dair yeni detaylar paylaştı.",
+   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/openai-876.png"
+  },
+  {
+   "baslik": "Matematikçiler OpenAI ve Anthropic'e Meydan Okudu: \"Çözdüğünüz Problemleri Açıklayın\"",
+   "kaynak": "Webtekno",
+   "dil": "tr",
+   "tarih": "2026-12-23T12:04:25Z",
+   "link": "https://www.webtekno.com/matematikciler-openai-ve-anthropic-meydan-okudu-h231100.html",
+   "ozet": "Matematikçiler, Milenyum Problemlerini çözdüğünü iddia eden OpenAI ve Anthropic'ten somut kanıt ve akademik şeffaflık talep ediyor.",
+   "gorsel": "https://imgrosetta.webtekno.com/file/704282/704282-640xauto.jpg"
+  },
+  {
+   "baslik": "SAP, Pigment'i satın almak için görüşmelere başladı",
+   "kaynak": "Webrazzi",
+   "dil": "tr",
+   "tarih": "2026-12-23T11:30:00Z",
+   "link": "https://webrazzi.com/2026/12/23/sap-pigment-i-satin-almak-icin-gorusmelere-basladi/",
+   "ozet": "Teknoloji şirketi SAP, yapay zeka destekli kurumsal planlama platformu Pigment'i satın almak için şirketin hissedarlarıyla görüşmelere başladığını duyurdu.",
+   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/sap-pigment-kapak-734.png"
+  },
+  {
+   "baslik": "OpenAI’den Kontrolden Çıkabilecek Yapay Zekâ Ajanlarına Acil Fren: 30 Dakikada Fişi Çekiliyor!",
+   "kaynak": "Webtekno",
+   "dil": "tr",
+   "tarih": "2026-12-23T10:57:20Z",
+   "link": "https://www.webtekno.com/openai-yapay-zeka-ajanlari-guvenlik-onlemi-h231074.html",
+   "ozet": "OpenAI, yapay zekâ ajanlarıyla yürüttüğü deneyleri nasıl denetlediğini ve hangi durumlarda durdurduğunu anlattı.",
+   "gorsel": "https://imgrosetta.webtekno.com/file/704231/704231-640xauto.jpg"
+  },
+  {
+   "baslik": "Mistral AI, bilimsel araştırmalara odaklanan yeni ekibi Mistral Discovery'yi duyurdu",
+   "kaynak": "Webrazzi",
+   "dil": "tr",
+   "tarih": "2026-12-23T10:30:00Z",
+   "link": "https://webrazzi.com/2026/12/23/mistral-ai-bilimsel-arastirmalara-odaklanan-yeni-ekibi-mistral-discoveryyi-duyurdu/",
+   "ozet": "Fransa merkezli yapay zeka girişimi Mistral AI, bilimsel araştırmalara odaklanan yeni ekibi Mistral Discovery'yi duyurdu.",
+   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/mistral-discovery-799.png"
+  },
   {
    "baslik": "Grammarly, yazarların isimlerini izinsiz kullandığı için 3,5 milyon dolara kadar ödeme yapacak",
    "kaynak": "Webrazzi",
@@ -98,6 +188,15 @@
    "gorsel": "https://imgrosetta.webtekno.com/file/704173/704173-640xauto.jpg"
   },
   {
+   "baslik": "Animating worlds",
+   "kaynak": "OpenAI",
+   "dil": "en",
+   "tarih": "2026-12-23T00:00:00Z",
+   "link": "https://openai.com/index/animating-worlds",
+   "ozet": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+   "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/4fkgI8MlzFFryqVQCCAc1A/af99f0ac925586101e0e5c5b899cbf85/animating-worlds-social.jpg?w=1600&h=900&fit=fill"
+  },
+  {
    "baslik": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
    "kaynak": "OpenAI",
    "dil": "en",
@@ -134,15 +233,6 @@
    "gorsel": "https://lh3.googleusercontent.com/ZhM8IQLqznSEvNgPz5cIS2Y8XdnM8v8VvXVpNyuyVQPm0uEnw4t1nJL6CN2Z2lkL4lRbnvCu7PaHQ789CKLIU87IINwXApI9c25vTQCgracm9nPIrw=w528-h297-n-nu-rw-lo"
   },
   {
-   "baslik": "Google Önce İtiraf Etti, Sonra Yayından Kaldırdı: ‘’Arama Sonuçları ve Yapay Zekâ…‘’",
-   "kaynak": "Webtekno",
-   "dil": "tr",
-   "tarih": "2026-12-22T12:33:43Z",
-   "link": "https://www.webtekno.com/google-once-itiraf-etti-sonra-yayindan-kaldirdi-h231026.html",
-   "ozet": "Google, Cloud blogundaki bir yazıda yapay zekâ aramalarının site tıklamalarını azalttığını kabul etti ancak yazıyı kısa sürede kaldırdı.",
-   "gorsel": "https://imgrosetta.webtekno.com/file/704101/704101-640xauto.jpg"
-  },
-  {
    "baslik": "An update on OpenAI’s approach to safety cases",
    "kaynak": "OpenAI",
    "dil": "en",
@@ -150,51 +240,6 @@
    "link": "https://openai.com/index/openai-safety-cases-update",
    "ozet": "OpenAI uses safety cases to decide when to start or pause a training run.",
    "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/7v0moGx7kByo8Yp7Huwmbm/37b1e951d2900a2f4ee865d0e97c2325/openai-safety-cases-update-social.png?w=1600&h=900&fit=fill"
-  },
-  {
-   "baslik": "Apple ve OpenAI Arasındaki Dava Büyüyor: Apple, Belge Taleplerine İtiraz Etti",
-   "kaynak": "Webtekno",
-   "dil": "tr",
-   "tarih": "2026-12-22T11:44:37Z",
-   "link": "https://www.webtekno.com/apple-openai-belge-taleplerine-itiraz-etti-h231019.html",
-   "ozet": "Apple, OpenAI'ın 10 yıllık ve geniş kapsamlı ticari sır karşı dava delil taleplerinin durdurulmasını istedi.",
-   "gorsel": "https://imgrosetta.webtekno.com/file/703960/703960-640xauto.jpg"
-  },
-  {
-   "baslik": "Microsoft CEO’sundan Yapay Zekâ Şirketlerine Ağır Eleştiri: \"Önce Tehdit Oluşturup Sonra Para Kazanıyorlar\"",
-   "kaynak": "Webtekno",
-   "dil": "tr",
-   "tarih": "2026-12-22T10:01:32Z",
-   "link": "https://www.webtekno.com/microsoft-ceosundan-yapay-zeka-sirketlerine-agir-elestiri-h230986.html",
-   "ozet": "Microsoft CEO'su Satya Nadella, yapay zekâ laboratuvarlarını siber güvenlik krizini körükleyip bundan kazanç sağlamakla sert biçimde eleştirdi.",
-   "gorsel": "https://imgrosetta.webtekno.com/file/703942/703942-640xauto.jpg"
-  },
-  {
-   "baslik": "Neler Dönmüş Neler: Meta’nın Yapay Zekâ Eğitimi İçin Kullandığı Korsan Kitapların Detayları Ortaya Çıktı",
-   "kaynak": "Webtekno",
-   "dil": "tr",
-   "tarih": "2026-12-22T08:42:45Z",
-   "link": "https://www.webtekno.com/meta-yapay-zeka-korsan-kitap-detaylari-h230983.html",
-   "ozet": "Meta’nın korsan kitap davasına giren yeni belgelere göre şirket, 21 ay boyunca torrent üzerinden yüzlerce terabayt veri indirirken bir yandan da başkalarına kitap dağıttı.",
-   "gorsel": "https://imgrosetta.webtekno.com/file/703934/703934-640xauto.jpg"
-  },
-  {
-   "baslik": "Claude Opus 5.6 ve Sonnet 5.6 Modelleri Tanıtıldı",
-   "kaynak": "Webtekno",
-   "dil": "tr",
-   "tarih": "2026-12-22T06:50:19Z",
-   "link": "https://www.webtekno.com/claude-opus-5-6-ve-sonnet-5-6-tanitildi-h230974.html",
-   "ozet": "Anthropic, gelişmiş görsel algılama ve kodlama yeteneklerine sahip Claude Opus 5.6 ve Sonnet 5.6 modellerini yeni güvenlik önlemleriyle tanıttı.",
-   "gorsel": "https://imgrosetta.webtekno.com/file/703918/703918-640xauto.jpg"
-  },
-  {
-   "baslik": "Claude Kullanıcılarına Yılbaşı Hediyesi: Kullanım Limitleri 2 Katına Çıkıyor",
-   "kaynak": "Webtekno",
-   "dil": "tr",
-   "tarih": "2026-12-22T06:46:55Z",
-   "link": "https://www.webtekno.com/claude-yilbasi-hediyesi-kullanim-limitleri-2-katina-cikiyor-h230971.html",
-   "ozet": "Anthropic, yılbaşı kampanyası kapsamında ücretli Claude abonelerinin kullanım limitlerini 3 Ocak 2027’ye kadar iki katına çıkarıyor.",
-   "gorsel": "https://imgrosetta.webtekno.com/file/703915/703915-640xauto.jpg"
   },
   {
    "baslik": "Opening an OpenAI Office in Canada",
@@ -296,33 +341,6 @@
    "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/anthropic-kuantum-944.png"
   },
   {
-   "baslik": "OpenAI, Millennium Ödülü problemlerinden birini daha çözdüğünü iddia ediyor",
-   "kaynak": "Webrazzi",
-   "dil": "tr",
-   "tarih": "2026-12-21T09:15:00Z",
-   "link": "https://webrazzi.com/2026/12/21/openai-millennium-odulu-problemlerinden-birini-daha-cozdugunu-iddia-ediyor/",
-   "ozet": "OpenAI, Clay Matematik Enstitüsü’nün yedi Millennium Ödülü probleminden biri olan Birch ve Swinnerton-Dyer varsayımını çözdüğünü açıkladı.",
-   "gorsel": "https://cdn.webrazzi.com/uploads/2026/10/openai-1-249.png"
-  },
-  {
-   "baslik": "Microsoft CEO'su Nadella: Yapay zeka, siber saldırganların işini kolaylaştırıyor",
-   "kaynak": "Webrazzi",
-   "dil": "tr",
-   "tarih": "2026-12-21T08:00:00Z",
-   "link": "https://webrazzi.com/2026/12/21/microsoft-ceo-su-nadella-yapay-zeka-siber-saldirganlarin-isini-kolaylastiriyor/",
-   "ozet": "Yapay zeka araçları, siber saldırganların daha önce uzmanlık ve yoğun teknik çalışma gerektiren saldırıları daha az bilgiyle gerçekleştirmesine imkan tanıyor.",
-   "gorsel": "https://cdn.webrazzi.com/uploads/2025/04/microsoft-satya-236.png"
-  },
-  {
-   "baslik": "Lokomotif AI'dan Slack üzerinden çalışan yapay zeka ajanı platformu: Makinist",
-   "kaynak": "Webrazzi",
-   "dil": "tr",
-   "tarih": "2026-12-21T07:00:00Z",
-   "link": "https://webrazzi.com/2026/12/21/lokomotif-ai-slack-uzerinden-calisan-yapay-zeka-ajani-platformu-makinist-i-kullanima-sundu/",
-   "ozet": "Kurumlara özel yapay zeka ajanları geliştiren Lokomotif AI, kendi geliştirdiği yapay zeka ajanı platformu Makinist'i kullanıma sundu.",
-   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/lokomotif-ai-makinist-844.png"
-  },
-  {
    "baslik": "GPT-Ada helps physicists make progress on decades-old problems",
    "kaynak": "OpenAI",
    "dil": "en",
@@ -368,15 +386,6 @@
    "gorsel": "https://assets.claude.com/a39e96880e09f416deea71dc0fb832b6be3aab3a.jpg"
   },
   {
-   "baslik": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-   "kaynak": "OpenAI",
-   "dil": "en",
-   "tarih": "2026-12-21T00:00:00Z",
-   "link": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
-   "ozet": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
-   "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/4KWglTj4tY6ZTMDypIM73z/3f16bfb24dd5db7fddddbe44763201b4/hebbia-headroom-seo.png?w=1600&h=900&fit=fill"
-  },
-  {
    "baslik": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
    "kaynak": "OpenAI",
    "dil": "en",
@@ -386,6 +395,15 @@
    "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/5C62B5WttiYAEpHKVDuw3C/f6a54e387803ef737a81d1465a9a0cbd/gpt-6-2-cyber-open-graph.png?w=1600&h=900&fit=fill"
   },
   {
+   "baslik": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+   "kaynak": "OpenAI",
+   "dil": "en",
+   "tarih": "2026-12-21T00:00:00Z",
+   "link": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+   "ozet": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+   "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/4KWglTj4tY6ZTMDypIM73z/3f16bfb24dd5db7fddddbe44763201b4/hebbia-headroom-seo.png?w=1600&h=900&fit=fill"
+  },
+  {
    "baslik": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
    "kaynak": "Google AI / Gemini",
    "dil": "en",
@@ -393,15 +411,6 @@
    "link": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
    "ozet": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
    "gorsel": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/EOY_Wrap_up_hero.max-600x600.format-webp.webp"
-  },
-  {
-   "baslik": "Google, Finance uygulamasını iPhone için dünya genelinde kullanıma sundu",
-   "kaynak": "Webrazzi",
-   "dil": "tr",
-   "tarih": "2026-12-18T14:00:00Z",
-   "link": "https://webrazzi.com/2026/12/18/google-finance-uygulamasini-iphone-icin-dunya-genelinde-kullanima-sundu/",
-   "ozet": "Google, finans platformu Google Finance’in iOS uygulamasını dünya genelinde kullanıma sundu.",
-   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/google-finance-488.png"
   },
   {
    "baslik": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
@@ -438,15 +447,6 @@
    "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
    "ozet": "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research…",
    "gorsel": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop"
-  },
-  {
-   "baslik": "From better models to faster inference with Etched",
-   "kaynak": "OpenAI",
-   "dil": "en",
-   "tarih": "2026-12-18T00:00:00Z",
-   "link": "https://openai.com/index/faster-inference-with-etched",
-   "ozet": "OpenAI models sped up inference on Etched chips.",
-   "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/1ENI32BV0qrNfiSrp86w5o/74562cc0a8457d110162782679d30b6d/from-better-models-to-faster-inference-with-etched-social.png?w=1600&h=900&fit=fill"
   },
   {
    "baslik": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
