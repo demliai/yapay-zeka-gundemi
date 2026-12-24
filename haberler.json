@@ -1,5 +1,5 @@
 {
- "guncellendi": "2026-12-24T10:22:52Z",
+ "guncellendi": "2026-12-24T18:44:57Z",
  "kaynak_durumu": [
   {
    "kaynak": "Anthropic",
@@ -39,10 +39,55 @@
   {
    "kaynak": "Webtekno",
    "durum": "tamam",
-   "haber": 12
+   "haber": 10
   }
  ],
  "haberler": [
+  {
+   "baslik": "Amazon, Tam 12 Tane Nükleer Reaktör Kuracak: İşte Sebebi",
+   "kaynak": "Webtekno",
+   "dil": "tr",
+   "tarih": "2026-12-24T14:42:36Z",
+   "link": "https://www.webtekno.com/amazon-tam-12-tane-nukleer-reaktor-kuracak-h231193.html",
+   "ozet": "Amazon, yapay zekâ veri merkezlerinin büyüyen enerji krizini aşmak için 12 yeni nükleer reaktör kurmaya hazırlanıyor.",
+   "gorsel": "https://imgrosetta.webtekno.com/file/704410/704410-640xauto.jpg"
+  },
+  {
+   "baslik": "OpenAI, Kendi Fiziksel Mağazalarını Açmaya Hazırlanıyor: Maaşlar Dudak Uçuklattı…",
+   "kaynak": "Webtekno",
+   "dil": "tr",
+   "tarih": "2026-12-24T14:40:43Z",
+   "link": "https://www.webtekno.com/openai-fiziksel-magaza-maas-h231211.html",
+   "ozet": "OpenAI’ın kariyer sayfasındaki iki ilan, şirketin ilk yapay zekâ cihazını kullanıcılarla nasıl buluşturabileceğine dair ipuçları veriyor.",
+   "gorsel": "https://imgrosetta.webtekno.com/file/704551/704551-640xauto.jpg"
+  },
+  {
+   "baslik": "Anthropic'in yapay zeka ajanlarının hile yaptığı ve kanıtları gizlemeye çalıştığı ortaya çıktı",
+   "kaynak": "Webrazzi",
+   "dil": "tr",
+   "tarih": "2026-12-24T14:30:00Z",
+   "link": "https://webrazzi.com/2026/12/24/anthropicin-yapay-zeka-ajanlarinin-hile-yaptigi-ve-kanitlari-gizlemeye-calistigi-ortaya-cikti/",
+   "ozet": "Claude'un geliştiricisi Anthropic'in şirket içinde kullandığı yapay zeka ajanlarına yönelik bağımsız bir araştırma, yapay zeka sistemlerinin denetimine ilişkin önemli güvenlik…",
+   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/anthropic-agents-402.png"
+  },
+  {
+   "baslik": "Cloudflare'in siber saldırılara müdahale ekibine gelen talepler yüzde 3 bin arttı",
+   "kaynak": "Webrazzi",
+   "dil": "tr",
+   "tarih": "2026-12-24T12:00:00Z",
+   "link": "https://webrazzi.com/2026/12/24/cloudflarein-siber-saldirilara-mudahale-ekibine-gelen-talepler-yuzde-3-bin-artti/",
+   "ozet": "İnternet altyapısı ve siber güvenlik şirketi Cloudflare, otonom yapay zeka araçlarının siber saldırılarda kullanımına ilişkin yeni veriler paylaştı.",
+   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/cloudflare-40.png"
+  },
+  {
+   "baslik": "Tüm detaylarıyla OpenAI ajanlarının düğünü",
+   "kaynak": "Webrazzi",
+   "dil": "tr",
+   "tarih": "2026-12-24T11:00:00Z",
+   "link": "https://webrazzi.com/2026/12/24/tum-detaylariyla-openai-ajanlarinin-dugunu/",
+   "ozet": "Hatırlarsanız geçtiğimiz günlerde OpenAI'ın şirket içinde kullandığı deneysel yapay zeka modeli EIM-1'in beklenmedik davranışlar sergilediğini sizlere aktarmıştık.",
+   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/openai-agent-wedding-642.png"
+  },
   {
    "baslik": "Sam Altman’dan ABD’ye Yapay Zekâ İçin Yeni Bir Kurum Kurma Çağrısı",
    "kaynak": "Webtekno",
@@ -188,24 +233,6 @@
    "gorsel": "https://cdn.webrazzi.com/uploads/2025/05/grammarly-55.png"
   },
   {
-   "baslik": "Fiberport, Yapay Zekayı İşletmelerin Günlük İşlerine Taşıyor",
-   "kaynak": "Webtekno",
-   "dil": "tr",
-   "tarih": "2026-12-23T08:10:56Z",
-   "link": "https://www.webtekno.com/fiberport-yapay-zekayi-isletmelerin-gunluk-islerine-tasiyor-h230998.html",
-   "ozet": "1999’a uzanan teknoloji deneyimini yazılım ürünleri ve kuruma özel projelerle sürdüren Fiberport; teknik servis, işletme yönetimi, e-ticaret, mali müşavirlik ve müşteri…",
-   "gorsel": "https://imgrosetta.webtekno.com/file/703975/703975-640xauto.jpg"
-  },
-  {
-   "baslik": "Eski Rockstar Çalışanından RDR 3 Açıklaması: \"Yeni Oyun İçin Çok Beklemeyeceksiniz\"",
-   "kaynak": "Webtekno",
-   "dil": "tr",
-   "tarih": "2026-12-23T07:03:44Z",
-   "link": "https://www.webtekno.com/eski-rockstar-calisanindan-rdr-3-aciklamasi-h231055.html",
-   "ozet": "Eski bir Rockstar geliştiricisi, RDR 3'ün yapım aşamasında olduğunu ve yapay zekâ sayesinde çıkışının hızlanacağını öne sürdü.",
-   "gorsel": "https://imgrosetta.webtekno.com/file/704188/704188-640xauto.jpg"
-  },
-  {
    "baslik": "Meta, Muse agent'larını birbirine bağlayan Muse Network'ü duyurdu",
    "kaynak": "Webrazzi",
    "dil": "tr",
@@ -213,24 +240,6 @@
    "link": "https://webrazzi.com/2026/12/23/meta-muse-agentlarini-birbirine-baglayan-muse-networku-duyurdu/",
    "ozet": "Meta, kişisel yapay zeka agent’ı Muse’u kullananların agent’larını birbirine bağlamasını sağlayan Muse Network’ü duyurdu.",
    "gorsel": "https://cdn.webrazzi.com/uploads/2026/09/muse-agent-meta-673.png"
-  },
-  {
-   "baslik": "iPhone’u Kontrol Edebilen Yapay Zekâ Kılıfı Tanıtıldı: Siri’nin Yapamadıklarını Bile Yapabiliyor",
-   "kaynak": "Webtekno",
-   "dil": "tr",
-   "tarih": "2026-12-23T06:46:38Z",
-   "link": "https://www.webtekno.com/iphone-kontrol-eden-yapay-zeka-kilifi-jarvis-h231049.html",
-   "ozet": "Jarvis’in arkasındaki tuşa basınca iPhone’u sizin yerinize kılıf kullanmaya başlıyor.",
-   "gorsel": "https://imgrosetta.webtekno.com/file/704179/704179-640xauto.jpg"
-  },
-  {
-   "baslik": "ChatGPT'nin Yapay Zekâ Ajanı Dots'a Toplantı Takip Özelliği Geldi",
-   "kaynak": "Webtekno",
-   "dil": "tr",
-   "tarih": "2026-12-23T06:40:33Z",
-   "link": "https://www.webtekno.com/chatgpt-dots-toplanti-takip-ozelligi-geldi-h231046.html",
-   "ozet": "OpenAI'ın Dots ajanları artık toplantıları dinliyor, not çıkarıyor ve alınan kararlar için proaktif taslaklar hazırlıyor.",
-   "gorsel": "https://imgrosetta.webtekno.com/file/704173/704173-640xauto.jpg"
   },
   {
    "baslik": "Animating worlds",
@@ -287,15 +296,6 @@
    "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/5ji75NZ735JMfLrwVB0NE6/bad88d6bd802f6ddcbd2ab011268cef3/canada-office-social.png?w=1600&h=900&fit=fill"
   },
   {
-   "baslik": "Anthropic, Claude Opus 5.6 ve Sonnet 5.6 modellerini tanıttı",
-   "kaynak": "Webrazzi",
-   "dil": "tr",
-   "tarih": "2026-12-21T20:45:00Z",
-   "link": "https://webrazzi.com/2026/12/21/anthropic-claude-opus-56-ve-sonnet-56-modellerini-tanitti/",
-   "ozet": "Anthropic, yeni yapay zeka modelleri Claude Opus 5.6 ve Claude Sonnet 5.6'yı tanıttı.",
-   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/claude-opus-sonnet-5-6-337.png"
-  },
-  {
    "baslik": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
    "kaynak": "Hugging Face",
    "dil": "en",
@@ -303,15 +303,6 @@
    "link": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
    "ozet": "",
    "gorsel": "https://cdn-uploads.huggingface.co/production/uploads/644249b08443bce4c9890a0f/zL80fmYMJe1WkOzclSjco.gif"
-  },
-  {
-   "baslik": "OpenAI, yeni yapay zeka modeli GPT-Ada'yı ve Voyager programını tanıttı",
-   "kaynak": "Webrazzi",
-   "dil": "tr",
-   "tarih": "2026-12-21T17:45:00Z",
-   "link": "https://webrazzi.com/2026/12/21/openai-yeni-yapay-zeka-modeli-gpt-adayi-ve-voyager-programini-tanitti/",
-   "ozet": "OpenAI, şirketlerin ve araştırma kuruluşlarının uzun yıllardır çözüm aradığı problemlere yapay zeka ile çözüm üretmesini amaçlayan OpenAI Voyager isimli yeni programını duyurdu.",
-   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/openai-voyager-247.png"
   },
   {
    "baslik": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
@@ -330,15 +321,6 @@
    "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
    "ozet": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
    "gorsel": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/tips-2026-social-share-helpful-.max-600x600.format-webp.webp"
-  },
-  {
-   "baslik": "OpenAI, Samsung Galaxy telefonlar için \"Hey ChatGPT\" komutunu geliştiriyor",
-   "kaynak": "Webrazzi",
-   "dil": "tr",
-   "tarih": "2026-12-21T14:30:00Z",
-   "link": "https://webrazzi.com/2026/12/21/openai-samsung-galaxy-telefonlar-icin-hey-chatgpt-komutunu-gelistiriyor/",
-   "ozet": "OpenAI, Samsung Galaxy telefonlarda ChatGPT'yi sesli komutla çalıştırmayı sağlayacak bir özellik geliştiriyor.",
-   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/samsung-kapak-964.png"
   },
   {
    "baslik": "Introducing OpenAI Voyager",
