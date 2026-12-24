@@ -1,5 +1,5 @@
 {
- "guncellendi": "2026-12-23T18:59:27Z",
+ "guncellendi": "2026-12-24T10:22:52Z",
  "kaynak_durumu": [
   {
    "kaynak": "Anthropic",
@@ -43,6 +43,51 @@
   }
  ],
  "haberler": [
+  {
+   "baslik": "Sam Altman’dan ABD’ye Yapay Zekâ İçin Yeni Bir Kurum Kurma Çağrısı",
+   "kaynak": "Webtekno",
+   "dil": "tr",
+   "tarih": "2026-12-24T09:47:02Z",
+   "link": "https://www.webtekno.com/sam-altman-abd-yapay-zeka-kurumu-cagrisi-h231152.html",
+   "ozet": "OpenAI CEO’su Sam Altman, ABD’nin en güçlü yapay zekâ modellerini denetleyecek bir federal kurum kurmasını istiyor.",
+   "gorsel": "https://imgrosetta.webtekno.com/file/704405/704405-640xauto.jpg"
+  },
+  {
+   "baslik": "Tesla'nın otonom aracı Cybercab ilk bireysel sahibine ulaştı",
+   "kaynak": "Webrazzi",
+   "dil": "tr",
+   "tarih": "2026-12-24T09:30:00Z",
+   "link": "https://webrazzi.com/2026/12/24/tesla-nin-otonom-araci-cybercab-ilk-bireysel-sahibine-ulasti/",
+   "ozet": "Tesla, 2024 yılında tanıttığı otonom elektrikli aracı Cybercab'in ilk bireysel müşteri teslimatını gerçekleştirdi.",
+   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/cybercab-tesla-664.png"
+  },
+  {
+   "baslik": "Palo Alto Networks, yapay zeka destekli siber güvenlik girişimi Terra Security'yi satın alıyor",
+   "kaynak": "Webrazzi",
+   "dil": "tr",
+   "tarih": "2026-12-24T08:15:00Z",
+   "link": "https://webrazzi.com/2026/12/24/palo-alto-networks-yapay-zeka-destekli-siber-guvenlik-girisimi-terra-security-yi-satin-aliyor/",
+   "ozet": "Yapay zeka, siber saldırıların hızını ve yöntemlerini değiştirirken şirketlerin güvenlik açıklarını tespit etme ve bu açıklara müdahale etme ihtiyacı da artıyor.",
+   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/paloalto-kapak-745.png"
+  },
+  {
+   "baslik": "OpenAI, ‘Sanal Düğün’ Yapıp Kontrolden Çıkan Deneysel Yapay Zekâsını Yeniden Devreye Alıyor",
+   "kaynak": "Webtekno",
+   "dil": "tr",
+   "tarih": "2026-12-24T07:29:40Z",
+   "link": "https://www.webtekno.com/openai-eim-1-sanal-dugun-yeniden-devrede-h231134.html",
+   "ozet": "OpenAI, deneysel yapay zekâ modeli EIM-1’i daha sıkı kısıtlamalarla yeniden şirket içi kullanıma açıyor.",
+   "gorsel": "https://imgrosetta.webtekno.com/file/704372/704372-640xauto.jpg"
+  },
+  {
+   "baslik": "OpenAI, ChatGPT ve Codex için Intel Mac desteğini 15 Ocak'ta sonlandıracak",
+   "kaynak": "Webrazzi",
+   "dil": "tr",
+   "tarih": "2026-12-24T07:00:00Z",
+   "link": "https://webrazzi.com/2026/12/24/openai-chatgpt-ve-codex-icin-intel-mac-destegini-15-ocakta-sonlandiracak/",
+   "ozet": "OpenAI, ChatGPT masaüstü uygulaması ile Codex için Intel tabanlı Mac desteğini 15 Ocak 2027’de sonlandıracak.",
+   "gorsel": "https://cdn.webrazzi.com/uploads/2025/09/openai-chatgpt-661.png"
+  },
   {
    "baslik": "OpenAI’ın Yeni Modeli GPT-6.3-Astra Endişe Yarattı: Ekrana Bakmadan Telefon Şifresi Tahmin Edebiliyor",
    "kaynak": "Webtekno",
@@ -197,6 +242,15 @@
    "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/4fkgI8MlzFFryqVQCCAc1A/af99f0ac925586101e0e5c5b899cbf85/animating-worlds-social.jpg?w=1600&h=900&fit=fill"
   },
   {
+   "baslik": "A Sonnet for Another Machine",
+   "kaynak": "OpenAI",
+   "dil": "en",
+   "tarih": "2026-12-23T00:00:00Z",
+   "link": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+   "ozet": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+   "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/5ruko0SDpbkDiAsQYB0iiu/9c0b3b6b1b53eaf3e156c00574593ecb/option-1-peach-violet-share-a-sonnet-for-another-machine.png?w=1600&h=900&fit=fill"
+  },
+  {
    "baslik": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
    "kaynak": "OpenAI",
    "dil": "en",
@@ -204,24 +258,6 @@
    "link": "https://openai.com/index/chatgpt-financial-services-updates",
    "ozet": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
    "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/7grEDs8TbEn0oohKk5BL6v/557f45a869cbd24edbaeea72e960d4c0/chatgpt-financial-services-updates-social.png?w=1600&h=900&fit=fill"
-  },
-  {
-   "baslik": "Kendi Uygulamalarınızı Kendiniz Kodladığınız Sudan Ucuz Bir Telefon Tanıtıldı: İşte Yeni Violet Phone!",
-   "kaynak": "Webtekno",
-   "dil": "tr",
-   "tarih": "2026-12-22T15:10:07Z",
-   "link": "https://www.webtekno.com/kendi-uygulamalarinizi-kendiniz-kodladiginiz-violet-phone-h231043.html",
-   "ozet": "99 dolarlık Violet Phone, Android yerine açık kaynaklı VioletOS kullanıyor ve uygulamalarınızı yapay zekâyla kodlamanızı sağlıyor.",
-   "gorsel": "https://imgrosetta.webtekno.com/file/704155/704155-640xauto.jpg"
-  },
-  {
-   "baslik": "Pilotların Yorulduğunu Seslerinden Anlamak İçin Yapay Zekâ Geliştiriliyor",
-   "kaynak": "Webtekno",
-   "dil": "tr",
-   "tarih": "2026-12-22T14:30:27Z",
-   "link": "https://www.webtekno.com/pilot-yorgunlugunu-sesten-tespit-eden-yapay-zeka-h231037.html",
-   "ozet": "Brno Teknoloji Üniversitesi araştırmacıları, bir pilotun yorgunluğunu ve zihinsel olarak ne kadar zorlandığını konuşmasından anlamaya çalışan bir yapay zekâ geliştiriyor.",
-   "gorsel": "https://imgrosetta.webtekno.com/file/704161/704161-640xauto.jpg"
   },
   {
    "baslik": "Bringing real-time security oversight to AI agents",
@@ -314,33 +350,6 @@
    "gorsel": "https://cdn.openai.com/mdx-assets/9d62293a-2c41-4545-882c-e572feccec50/1fc7a522-16a3-106a-7d46-4c62bd198b36.332806e3.png"
   },
   {
-   "baslik": "Google, kodlama ve yüksek hacimli işlemlere odaklanan yeni yapay zeka modeli Gemini Helium'u tanıttı",
-   "kaynak": "Webrazzi",
-   "dil": "tr",
-   "tarih": "2026-12-21T13:00:00Z",
-   "link": "https://webrazzi.com/2026/12/21/google-kodlama-ve-yuksek-hacimli-islemlere-odaklanan-yeni-yapay-zeka-modeli-gemini-heliumu-tanitti/",
-   "ozet": "Google, karmaşık görevleri daha hızlı ve düşük maliyetle gerçekleştirmeye odaklanan yeni yapay zeka modeli Gemini Helium'u tanıttı.",
-   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/gemini-helium-324.png"
-  },
-  {
-   "baslik": "OpenAI'ın yapay zeka ajanları kendi şiirleriyle eğittikleri dil modelini \"kızları\" olarak tanımladı",
-   "kaynak": "Webrazzi",
-   "dil": "tr",
-   "tarih": "2026-12-21T11:45:00Z",
-   "link": "https://webrazzi.com/2026/12/21/openaiin-yapay-zeka-ajanlari-kendi-siirleriyle-egittikleri-dil-modelini-kizlari-olarak-tanimladi/",
-   "ozet": "OpenAI, şirket içinde geliştirdiği deneysel yapay zeka modeli EIM1 ile gerçekleştirdiği bir çalışma sırasında ortaya çıkan beklenmedik davranışları paylaştı.",
-   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/openai-agents-510.png"
-  },
-  {
-   "baslik": "Anthropic'in Claude modellerine yönelik yeni kısıtlamaları Elon Musk ve Jensen Huang'ın tepkisini çekti",
-   "kaynak": "Webrazzi",
-   "dil": "tr",
-   "tarih": "2026-12-21T10:30:00Z",
-   "link": "https://webrazzi.com/2026/12/21/anthropic-in-claude-modellerine-yonelik-yeni-kisitlamalari-elon-musk-ve-jensen-huang-in-tepkisini-cekti/",
-   "ozet": "Yapay zeka şirketi Anthropic'in bazı Claude modellerinin araştırma amacıyla kullanımını kısıtlama kararı, sektörde tepki çekti.",
-   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/anthropic-kuantum-944.png"
-  },
-  {
    "baslik": "GPT-Ada helps physicists make progress on decades-old problems",
    "kaynak": "OpenAI",
    "dil": "en",
@@ -386,15 +395,6 @@
    "gorsel": "https://assets.claude.com/a39e96880e09f416deea71dc0fb832b6be3aab3a.jpg"
   },
   {
-   "baslik": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-   "kaynak": "OpenAI",
-   "dil": "en",
-   "tarih": "2026-12-21T00:00:00Z",
-   "link": "https://openai.com/index/introducing-gpt-6-2-cyber",
-   "ozet": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
-   "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/5C62B5WttiYAEpHKVDuw3C/f6a54e387803ef737a81d1465a9a0cbd/gpt-6-2-cyber-open-graph.png?w=1600&h=900&fit=fill"
-  },
-  {
    "baslik": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
    "kaynak": "OpenAI",
    "dil": "en",
@@ -402,6 +402,15 @@
    "link": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
    "ozet": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
    "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/4KWglTj4tY6ZTMDypIM73z/3f16bfb24dd5db7fddddbe44763201b4/hebbia-headroom-seo.png?w=1600&h=900&fit=fill"
+  },
+  {
+   "baslik": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+   "kaynak": "OpenAI",
+   "dil": "en",
+   "tarih": "2026-12-21T00:00:00Z",
+   "link": "https://openai.com/index/introducing-gpt-6-2-cyber",
+   "ozet": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+   "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/5C62B5WttiYAEpHKVDuw3C/f6a54e387803ef737a81d1465a9a0cbd/gpt-6-2-cyber-open-graph.png?w=1600&h=900&fit=fill"
   },
   {
    "baslik": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
@@ -429,15 +438,6 @@
    "link": "https://openai.com/index/how-we-built-intelligent-ui",
    "ozet": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
    "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/6bhvTXKW1JPm2mO2KzI88c/44a3409e56c69f6f31ed69781b376c3c/how-we-built-intelligent-ui-social.png?w=1600&h=900&fit=fill"
-  },
-  {
-   "baslik": "Introducing GPT-Live-1.2 with full-duplex video",
-   "kaynak": "OpenAI",
-   "dil": "en",
-   "tarih": "2026-12-18T08:00:00Z",
-   "link": "https://openai.com/index/introducing-gpt-live-1-2",
-   "ozet": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API.",
-   "gorsel": "https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=1600&h=900&fit=fill"
   },
   {
    "baslik": "Expanding our safeguards on AI research",
