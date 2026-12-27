@@ -1,5 +1,5 @@
 {
- "guncellendi": "2026-12-27T13:16:31Z",
+ "guncellendi": "2026-12-27T19:46:48Z",
  "kaynak_durumu": [
   {
    "kaynak": "Anthropic",
@@ -39,10 +39,19 @@
   {
    "kaynak": "Webtekno",
    "durum": "tamam",
-   "haber": 5
+   "haber": 3
   }
  ],
  "haberler": [
+  {
+   "baslik": "Dedicated cryptanalysis safeguards for Gemini",
+   "kaynak": "Google DeepMind",
+   "dil": "en",
+   "tarih": "2026-12-27T14:50:31Z",
+   "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+   "ozet": "",
+   "gorsel": "https://lh3.googleusercontent.com/_nRi1Tr2FTHrOZxsCUoUH1NBvNd4-6ph8apqgWi0tMMhOOdam5LFB5M3mCwf_mcaZg_iLcKGE79BsKkPjDstGhu0rYjLgY9AWw3sTykZ1sRMLczYPFA=w528-h297-n-nu-rw-lo"
+  },
   {
    "baslik": "Google, Antigravity kullanıcılarının Gemini kullanım limitlerini sıfırladı",
    "kaynak": "Webrazzi",
@@ -96,24 +105,6 @@
    "link": "https://www.webtekno.com/eksi-sozluk-yeni-veri-sizintisi-yasandi-h231218.html",
    "ozet": "Ekşi Sözlük, 28 yıllık tarihinde ilk kez yapay zekâ destekli bir veri ihlali yaşadığını duyurdu.",
    "gorsel": "https://imgrosetta.webtekno.com/file/704566/704566-640xauto.jpg"
-  },
-  {
-   "baslik": "Amazon, Tam 12 Tane Nükleer Reaktör Kuracak: İşte Sebebi",
-   "kaynak": "Webtekno",
-   "dil": "tr",
-   "tarih": "2026-12-24T14:42:36Z",
-   "link": "https://www.webtekno.com/amazon-tam-12-tane-nukleer-reaktor-kuracak-h231193.html",
-   "ozet": "Amazon, yapay zekâ veri merkezlerinin büyüyen enerji krizini aşmak için 12 yeni nükleer reaktör kurmaya hazırlanıyor.",
-   "gorsel": "https://imgrosetta.webtekno.com/file/704410/704410-640xauto.jpg"
-  },
-  {
-   "baslik": "OpenAI, Kendi Fiziksel Mağazalarını Açmaya Hazırlanıyor: Maaşlar Dudak Uçuklattı…",
-   "kaynak": "Webtekno",
-   "dil": "tr",
-   "tarih": "2026-12-24T14:40:43Z",
-   "link": "https://www.webtekno.com/openai-fiziksel-magaza-maas-h231211.html",
-   "ozet": "OpenAI’ın kariyer sayfasındaki iki ilan, şirketin ilk yapay zekâ cihazını kullanıcılarla nasıl buluşturabileceğine dair ipuçları veriyor.",
-   "gorsel": "https://imgrosetta.webtekno.com/file/704551/704551-640xauto.jpg"
   },
   {
    "baslik": "Anthropic'in yapay zeka ajanlarının hile yaptığı ve kanıtları gizlemeye çalıştığı ortaya çıktı",
@@ -683,15 +674,6 @@
    "gorsel": "https://assets.claude.com/b045a1480ff2256200b6f35aa7ed5cf75a3fda97.jpg"
   },
   {
-   "baslik": "Nano Banana 3 brings precise creative control to your images",
-   "kaynak": "Google DeepMind",
-   "dil": "en",
-   "tarih": "2026-12-08T14:20:38Z",
-   "link": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
-   "ozet": "",
-   "gorsel": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana__blog-header__light__16-9.width-1300.png"
-  },
-  {
    "baslik": "Introducing Gemini Helium",
    "kaynak": "Google DeepMind",
    "dil": "en",
@@ -699,6 +681,15 @@
    "link": "https://deepmind.google/blog/introducing-gemini-helium/",
    "ozet": "",
    "gorsel": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-helium__blog-cover.width-1300.png"
+  },
+  {
+   "baslik": "Nano Banana 3 brings precise creative control to your images",
+   "kaynak": "Google DeepMind",
+   "dil": "en",
+   "tarih": "2026-12-08T14:20:38Z",
+   "link": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+   "ozet": "",
+   "gorsel": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana__blog-header__light__16-9.width-1300.png"
   },
   {
    "baslik": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
@@ -717,15 +708,6 @@
    "link": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
    "ozet": "",
    "gorsel": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg"
-  },
-  {
-   "baslik": "CellGemma: Predicting cell responses to help accelerate cancer research",
-   "kaynak": "Google DeepMind",
-   "dil": "en",
-   "tarih": "2026-12-01T17:01:46Z",
-   "link": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
-   "ozet": "",
-   "gorsel": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/CellGemma-V2.width-1300.png"
   },
   {
    "baslik": "Samsung, Galaxy AI için gizli bulut hazırlıyor",
