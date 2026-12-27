@@ -1,5 +1,5 @@
 {
- "guncellendi": "2026-12-25T18:43:14Z",
+ "guncellendi": "2026-12-27T13:16:31Z",
  "kaynak_durumu": [
   {
    "kaynak": "Anthropic",
@@ -39,7 +39,7 @@
   {
    "kaynak": "Webtekno",
    "durum": "tamam",
-   "haber": 7
+   "haber": 5
   }
  ],
  "haberler": [
@@ -143,15 +143,6 @@
    "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/openai-agent-wedding-642.png"
   },
   {
-   "baslik": "Sam Altman’dan ABD’ye Yapay Zekâ İçin Yeni Bir Kurum Kurma Çağrısı",
-   "kaynak": "Webtekno",
-   "dil": "tr",
-   "tarih": "2026-12-24T09:47:02Z",
-   "link": "https://www.webtekno.com/sam-altman-abd-yapay-zeka-kurumu-cagrisi-h231152.html",
-   "ozet": "OpenAI CEO’su Sam Altman, ABD’nin en güçlü yapay zekâ modellerini denetleyecek bir federal kurum kurmasını istiyor.",
-   "gorsel": "https://imgrosetta.webtekno.com/file/704405/704405-640xauto.jpg"
-  },
-  {
    "baslik": "Tesla'nın otonom aracı Cybercab ilk bireysel sahibine ulaştı",
    "kaynak": "Webrazzi",
    "dil": "tr",
@@ -168,15 +159,6 @@
    "link": "https://webrazzi.com/2026/12/24/palo-alto-networks-yapay-zeka-destekli-siber-guvenlik-girisimi-terra-security-yi-satin-aliyor/",
    "ozet": "Yapay zeka, siber saldırıların hızını ve yöntemlerini değiştirirken şirketlerin güvenlik açıklarını tespit etme ve bu açıklara müdahale etme ihtiyacı da artıyor.",
    "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/paloalto-kapak-745.png"
-  },
-  {
-   "baslik": "OpenAI, ‘Sanal Düğün’ Yapıp Kontrolden Çıkan Deneysel Yapay Zekâsını Yeniden Devreye Alıyor",
-   "kaynak": "Webtekno",
-   "dil": "tr",
-   "tarih": "2026-12-24T07:29:40Z",
-   "link": "https://www.webtekno.com/openai-eim-1-sanal-dugun-yeniden-devrede-h231134.html",
-   "ozet": "OpenAI, deneysel yapay zekâ modeli EIM-1’i daha sıkı kısıtlamalarla yeniden şirket içi kullanıma açıyor.",
-   "gorsel": "https://imgrosetta.webtekno.com/file/704372/704372-640xauto.jpg"
   },
   {
    "baslik": "OpenAI, ChatGPT ve Codex için Intel Mac desteğini 15 Ocak'ta sonlandıracak",
