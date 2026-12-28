@@ -1,5 +1,5 @@
 {
- "guncellendi": "2026-12-27T19:46:48Z",
+ "guncellendi": "2026-12-28T11:29:15Z",
  "kaynak_durumu": [
   {
    "kaynak": "Anthropic",
@@ -39,10 +39,82 @@
   {
    "kaynak": "Webtekno",
    "durum": "tamam",
-   "haber": 3
+   "haber": 4
   }
  ],
  "haberler": [
+  {
+   "baslik": "SK hynix, HBM4E belleklerinin seri üretimine başladı",
+   "kaynak": "Webrazzi",
+   "dil": "tr",
+   "tarih": "2026-12-28T10:45:00Z",
+   "link": "https://webrazzi.com/2026/12/28/sk-hynix-hbm4e-belleklerinin-seri-uretimine-basladi/",
+   "ozet": "Güney Kore merkezli çip üreticisi SK hynix, yapay zeka çiplerinde kullanılacak yeni nesil yüksek bant genişlikli bellek teknolojisi HBM4E'nin 8 katmanlı versiyonunun seri…",
+   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/sy-hynix-kapak-386.png"
+  },
+  {
+   "baslik": "Sony, PlayStation verilerini yapay zeka eğitimi için kullanabilecek",
+   "kaynak": "Webtekno",
+   "dil": "tr",
+   "tarih": "2026-12-28T09:45:04Z",
+   "link": "https://www.webtekno.com/sony-playstation-verileri-icin-tartismali-karar-h231268.html",
+   "ozet": "Sony'nin yeni PlayStation gizlilik politikası, oyuncuların kişisel verilerinin yapay zeka eğitimi için kullanılmasına izin veriyor.",
+   "gorsel": "https://imgrosetta.webtekno.com/file/699992/699992-640xauto.jpg"
+  },
+  {
+   "baslik": "Mistral AI siber saldırıya uğradı: Kullanıcı verileri risk altında",
+   "kaynak": "Webrazzi",
+   "dil": "tr",
+   "tarih": "2026-12-28T09:30:00Z",
+   "link": "https://webrazzi.com/2026/12/28/mistral-ai-siber-saldiriya-ugradi-kullanici-verileri-risk-altinda/",
+   "ozet": "Fransa merkezli yapay zeka girişimi Mistral AI, 27 Aralık'ta yaptığı açıklamada bir güvenlik ihlali yaşadığını doğruladı.",
+   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/mistral-465.png"
+  },
+  {
+   "baslik": "Mastercard Lighthouse Türkiye'nin üçüncü dönemine seçilen 6 girişim",
+   "kaynak": "Webrazzi",
+   "dil": "tr",
+   "tarih": "2026-12-28T09:00:00Z",
+   "link": "https://webrazzi.com/2026/12/28/mastercard-lighthouse-turkiye-nin-ucuncu-donemine-secilen-6-girisim/",
+   "ozet": "Mastercard Lighthouse Türkiye Girişim Hızlandırma Programı'nın üçüncü döneminde yer alacak 6 girişim belli oldu.",
+   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/mastercard-364.png"
+  },
+  {
+   "baslik": "Claude Desktop'ta gizli modül ortaya çıktı: Hangi Bilgileri Topluyordu?",
+   "kaynak": "Webtekno",
+   "dil": "tr",
+   "tarih": "2026-12-28T08:28:44Z",
+   "link": "https://www.webtekno.com/anthropic-gizli-modulu-ortaya-cikti-h231263.html",
+   "ozet": "Claude Desktop'ta bulunan Umber Finch modülü, kullanıcıların bilgisayarlarındaki sistem bilgilerini kontrol ediyordu.",
+   "gorsel": "https://imgrosetta.webtekno.com/file/704701/704701-640xauto.jpg"
+  },
+  {
+   "baslik": "Google, Gemini'ın şifreleme sistemlerini kırmasını önlemek için harekete geçti",
+   "kaynak": "Webrazzi",
+   "dil": "tr",
+   "tarih": "2026-12-28T08:15:00Z",
+   "link": "https://webrazzi.com/2026/12/28/google-geminiin-sifreleme-sistemlerini-kirmasini-onlemek-icin-harekete-gecti/",
+   "ozet": "Google DeepMind, yapay zekanın kriptografi alanında oluşturduğu güvenlik risklerine karşı yeni adımlar atıyor.",
+   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/gemini-kriptografi-558.png"
+  },
+  {
+   "baslik": "Satya Nadella'dan yapay zeka itirafı",
+   "kaynak": "Webtekno",
+   "dil": "tr",
+   "tarih": "2026-12-28T07:56:42Z",
+   "link": "https://www.webtekno.com/microsoft-ceo-yapay-zeka-itirafi-h231260.html",
+   "ozet": "Microsoft CEO'su Satya Nadella, yapay zekanın insanlık için oluşturabileceği risklere ve güvenlik sorunlarına dikkat çekti.",
+   "gorsel": "https://imgrosetta.webtekno.com/file/704699/704699-640xauto.jpg"
+  },
+  {
+   "baslik": "Türkçe odaklı 34,3 milyar parametreli yapay zeka modeli geliştiren yerli girişim: Magibu AI",
+   "kaynak": "Webrazzi",
+   "dil": "tr",
+   "tarih": "2026-12-28T07:00:00Z",
+   "link": "https://webrazzi.com/2026/12/28/turkce-odakli-343-milyar-parametreli-yapay-zeka-modeli-gelistiren-yerli-girisim-magibu-ai/",
+   "ozet": "Türkiye'de Türkçe odaklı büyük dil modelleri geliştiren girişimlere bir yenisi daha ekleniyor.",
+   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/magibu-589.png"
+  },
   {
    "baslik": "Dedicated cryptanalysis safeguards for Gemini",
    "kaynak": "Google DeepMind",
@@ -80,15 +152,6 @@
    "gorsel": "https://cdn.webrazzi.com/uploads/2026/06/spacex-446.png"
   },
   {
-   "baslik": "\"Yılbaşında Ne Hediye Alsam?\" Diye Düşünenlere \"Alexa ile Alışveriş\" Asistanı Kişiselleştirilmiş Öneriler Sunuyor",
-   "kaynak": "Webtekno",
-   "dil": "tr",
-   "tarih": "2026-12-25T10:29:42Z",
-   "link": "https://www.webtekno.com/alexa-ile-alisveris-asistani-kisisellestirilmis-oneriler-sunuyor-h231223.html",
-   "ozet": "Amazon Türkiye’nin yapay zekâ asistanı Alexa ile Alışveriş, yılbaşı hediye seçiminizi kişiselleştirilmiş öneriler ve fırsatlarla kolaylaştırıyor.",
-   "gorsel": "https://imgrosetta.webtekno.com/file/704581/704581-640xauto.jpg"
-  },
-  {
    "baslik": "Trump, Çin'in yapay zeka çiplerine erişimini kısıtlayan yasa tasarısını imzalayacak",
    "kaynak": "Webrazzi",
    "dil": "tr",
@@ -96,15 +159,6 @@
    "link": "https://webrazzi.com/2026/12/25/trump-cinin-yapay-zeka-ciplerine-erisimini-kisitlayan-yasa-tasarisini-imzalayacak/",
    "ozet": "ABD ile Çin arasındaki yapay zeka rekabeti, çip ihracatına yönelik yeni kısıtlamalarla farklı bir boyut kazanıyor.",
    "gorsel": "https://cdn.webrazzi.com/uploads/2025/05/donald-trump-694.png"
-  },
-  {
-   "baslik": "Ekşi Sözlük'te Yeni Veri Sızıntısı Yaşandı: Hangi Veriler Etkilendi?",
-   "kaynak": "Webtekno",
-   "dil": "tr",
-   "tarih": "2026-12-25T08:07:45Z",
-   "link": "https://www.webtekno.com/eksi-sozluk-yeni-veri-sizintisi-yasandi-h231218.html",
-   "ozet": "Ekşi Sözlük, 28 yıllık tarihinde ilk kez yapay zekâ destekli bir veri ihlali yaşadığını duyurdu.",
-   "gorsel": "https://imgrosetta.webtekno.com/file/704566/704566-640xauto.jpg"
   },
   {
    "baslik": "Anthropic'in yapay zeka ajanlarının hile yaptığı ve kanıtları gizlemeye çalıştığı ortaya çıktı",
@@ -141,51 +195,6 @@
    "link": "https://webrazzi.com/2026/12/24/tesla-nin-otonom-araci-cybercab-ilk-bireysel-sahibine-ulasti/",
    "ozet": "Tesla, 2024 yılında tanıttığı otonom elektrikli aracı Cybercab'in ilk bireysel müşteri teslimatını gerçekleştirdi.",
    "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/cybercab-tesla-664.png"
-  },
-  {
-   "baslik": "Palo Alto Networks, yapay zeka destekli siber güvenlik girişimi Terra Security'yi satın alıyor",
-   "kaynak": "Webrazzi",
-   "dil": "tr",
-   "tarih": "2026-12-24T08:15:00Z",
-   "link": "https://webrazzi.com/2026/12/24/palo-alto-networks-yapay-zeka-destekli-siber-guvenlik-girisimi-terra-security-yi-satin-aliyor/",
-   "ozet": "Yapay zeka, siber saldırıların hızını ve yöntemlerini değiştirirken şirketlerin güvenlik açıklarını tespit etme ve bu açıklara müdahale etme ihtiyacı da artıyor.",
-   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/paloalto-kapak-745.png"
-  },
-  {
-   "baslik": "OpenAI, ChatGPT ve Codex için Intel Mac desteğini 15 Ocak'ta sonlandıracak",
-   "kaynak": "Webrazzi",
-   "dil": "tr",
-   "tarih": "2026-12-24T07:00:00Z",
-   "link": "https://webrazzi.com/2026/12/24/openai-chatgpt-ve-codex-icin-intel-mac-destegini-15-ocakta-sonlandiracak/",
-   "ozet": "OpenAI, ChatGPT masaüstü uygulaması ile Codex için Intel tabanlı Mac desteğini 15 Ocak 2027’de sonlandıracak.",
-   "gorsel": "https://cdn.webrazzi.com/uploads/2025/09/openai-chatgpt-661.png"
-  },
-  {
-   "baslik": "Google, yapay zeka arama sonuçlarında yeni reklam modellerini test ediyor",
-   "kaynak": "Webrazzi",
-   "dil": "tr",
-   "tarih": "2026-12-23T13:30:00Z",
-   "link": "https://webrazzi.com/2026/12/23/google-yapay-zeka-arama-sonuclarinda-yeni-reklam-modellerini-test-ediyor/",
-   "ozet": "Google, yapay zeka destekli arama özellikleri AI Overviews ve AI Mode'da yeni reklam modellerini test ediyor.",
-   "gorsel": "https://cdn.webrazzi.com/uploads/2025/10/google-1-325.png"
-  },
-  {
-   "baslik": "OpenAI, yapay zeka araştırmalarında güvenlik onayını zorunlu hale getirdi",
-   "kaynak": "Webrazzi",
-   "dil": "tr",
-   "tarih": "2026-12-23T12:30:00Z",
-   "link": "https://webrazzi.com/2026/12/23/openai-yapay-zeka-arastirmalarinda-guvenlik-onayini-zorunlu-hale-getirdi/",
-   "ozet": "OpenAI, yapay zeka modellerinin geliştirilmesi ve kullanıma sunulması sürecinde uyguladığı güvenlik önlemlerine dair yeni detaylar paylaştı.",
-   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/openai-876.png"
-  },
-  {
-   "baslik": "SAP, Pigment'i satın almak için görüşmelere başladı",
-   "kaynak": "Webrazzi",
-   "dil": "tr",
-   "tarih": "2026-12-23T11:30:00Z",
-   "link": "https://webrazzi.com/2026/12/23/sap-pigment-i-satin-almak-icin-gorusmelere-basladi/",
-   "ozet": "Teknoloji şirketi SAP, yapay zeka destekli kurumsal planlama platformu Pigment'i satın almak için şirketin hissedarlarıyla görüşmelere başladığını duyurdu.",
-   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/sap-pigment-kapak-734.png"
   },
   {
    "baslik": "Animating worlds",
