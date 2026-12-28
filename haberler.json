@@ -1,5 +1,5 @@
 {
- "guncellendi": "2026-12-28T11:29:15Z",
+ "guncellendi": "2026-12-28T22:27:58Z",
  "kaynak_durumu": [
   {
    "kaynak": "Anthropic",
@@ -43,6 +43,60 @@
   }
  ],
  "haberler": [
+  {
+   "baslik": "6 ways to stick to your 2027 resolutions with Search",
+   "kaynak": "Google AI / Gemini",
+   "dil": "en",
+   "tarih": "2026-12-28T16:00:00Z",
+   "link": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+   "ozet": "See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027.",
+   "gorsel": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/2027_hero.max-600x600.format-webp.webp"
+  },
+  {
+   "baslik": "Google, Gemini Modellerinin Şifre Kırmasını Önleyecek Güvenlik Kalkanını Duyurdu",
+   "kaynak": "Webtekno",
+   "dil": "tr",
+   "tarih": "2026-12-28T14:59:58Z",
+   "link": "https://www.webtekno.com/google-gemini-sifre-kirmasini-onleyecek-guvenlik-kalkani-h231325.html",
+   "ozet": "Şirket, Gemini Carbon ve Gemini Neon modellerine şifre analizi kısıtlamaları getirirken kullanım politikasını da resmî olarak güncelliyor.",
+   "gorsel": "https://imgrosetta.webtekno.com/file/704935/704935-640xauto.jpg"
+  },
+  {
+   "baslik": "Yapay zeka sohbet botları, kullanıcılar itiraz ettiğinde tıbbi tavsiyelerini değiştirebiliyor",
+   "kaynak": "Webrazzi",
+   "dil": "tr",
+   "tarih": "2026-12-28T14:30:00Z",
+   "link": "https://webrazzi.com/2026/12/28/yapay-zeka-sohbet-botlari-kullanicilar-itiraz-ettiginde-tibbi-tavsiyelerini-degistirebiliyor/",
+   "ozet": "Yapay zeka sohbet botları, sağlıkla ilgili sorulara ilk yanıtlarında güvenli tavsiyeler verebiliyor.",
+   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/saglik-science-152.png"
+  },
+  {
+   "baslik": "Yapay zeka tabanlı arama motoru optimizasyon girişimi NetRanks, 1,2 milyon dolar yatırım aldı",
+   "kaynak": "Webrazzi",
+   "dil": "tr",
+   "tarih": "2026-12-28T13:27:01Z",
+   "link": "https://webrazzi.com/2026/12/28/yapay-zeka-tabanli-arama-motoru-optimizasyon-girisimi-netranks-1-2-milyon-dolar-yatirim-aldi/",
+   "ozet": "",
+   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/netranks-kapak-551.png"
+  },
+  {
+   "baslik": "Canva: Tüketicilerin yüzde 74'ü yapay zeka üretimi görsellere ilgi göstermiyor",
+   "kaynak": "Webrazzi",
+   "dil": "tr",
+   "tarih": "2026-12-28T13:15:00Z",
+   "link": "https://webrazzi.com/2026/12/28/canva-tuketicilerin-yuzde-74-u-yapay-zeka-uretimi-gorsellere-ilgi-gostermiyor/",
+   "ozet": "Canva'nın araştırmasına göre tüketiciler, markaların yapay zeka tarafından hazırlanmış izlenimi veren görsellerine mesafeli yaklaşıyor.",
+   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/canva-kapak-1-357.png"
+  },
+  {
+   "baslik": "Trump, çip ihracatını kısıtlayan yasa tasarısını imzalamayacağını açıkladı",
+   "kaynak": "Webrazzi",
+   "dil": "tr",
+   "tarih": "2026-12-28T12:00:00Z",
+   "link": "https://webrazzi.com/2026/12/28/trump-cip-ihracatini-kisitlayan-yasa-tasarisini-imzalamayacagini-acikladi/",
+   "ozet": "ABD Başkanı Donald Trump, gelişmiş yapay zeka çiplerinin ihracatına yönelik kısıtlamaları sıkılaştıran Export Controls Modernization Act of 2026 (2026 İhracat Kontrollerinin…",
+   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/trump-91.png"
+  },
   {
    "baslik": "SK hynix, HBM4E belleklerinin seri üretimine başladı",
    "kaynak": "Webrazzi",
@@ -134,15 +188,6 @@
    "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/antigravity-google-249.png"
   },
   {
-   "baslik": "Samsung Galaxy Store’a Yapay Zekâ Geliyor: Peki Ne İşe Yarayacak?",
-   "kaynak": "Webtekno",
-   "dil": "tr",
-   "tarih": "2026-12-25T13:32:42Z",
-   "link": "https://www.webtekno.com/samsung-galaxy-store-yapay-zeka-geliyor-h231238.html",
-   "ozet": "Samsung Galaxy Store, One UI 9.5 beta sürümünde görülen yapay zekâ destekli uygulama özetleme özelliğiyle indirme sürecini kolaylaştırıyor.",
-   "gorsel": "https://imgrosetta.webtekno.com/file/704605/704605-640xauto.jpg"
-  },
-  {
    "baslik": "SpaceX'in 2027'de Nvidia'dan 250 milyar dolarlık çip satın alması bekleniyor",
    "kaynak": "Webrazzi",
    "dil": "tr",
@@ -159,42 +204,6 @@
    "link": "https://webrazzi.com/2026/12/25/trump-cinin-yapay-zeka-ciplerine-erisimini-kisitlayan-yasa-tasarisini-imzalayacak/",
    "ozet": "ABD ile Çin arasındaki yapay zeka rekabeti, çip ihracatına yönelik yeni kısıtlamalarla farklı bir boyut kazanıyor.",
    "gorsel": "https://cdn.webrazzi.com/uploads/2025/05/donald-trump-694.png"
-  },
-  {
-   "baslik": "Anthropic'in yapay zeka ajanlarının hile yaptığı ve kanıtları gizlemeye çalıştığı ortaya çıktı",
-   "kaynak": "Webrazzi",
-   "dil": "tr",
-   "tarih": "2026-12-24T14:30:00Z",
-   "link": "https://webrazzi.com/2026/12/24/anthropicin-yapay-zeka-ajanlarinin-hile-yaptigi-ve-kanitlari-gizlemeye-calistigi-ortaya-cikti/",
-   "ozet": "Claude'un geliştiricisi Anthropic'in şirket içinde kullandığı yapay zeka ajanlarına yönelik bağımsız bir araştırma, yapay zeka sistemlerinin denetimine ilişkin önemli güvenlik…",
-   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/anthropic-agents-402.png"
-  },
-  {
-   "baslik": "Cloudflare'in siber saldırılara müdahale ekibine gelen talepler yüzde 3 bin arttı",
-   "kaynak": "Webrazzi",
-   "dil": "tr",
-   "tarih": "2026-12-24T12:00:00Z",
-   "link": "https://webrazzi.com/2026/12/24/cloudflarein-siber-saldirilara-mudahale-ekibine-gelen-talepler-yuzde-3-bin-artti/",
-   "ozet": "İnternet altyapısı ve siber güvenlik şirketi Cloudflare, otonom yapay zeka araçlarının siber saldırılarda kullanımına ilişkin yeni veriler paylaştı.",
-   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/cloudflare-40.png"
-  },
-  {
-   "baslik": "Tüm detaylarıyla OpenAI ajanlarının düğünü",
-   "kaynak": "Webrazzi",
-   "dil": "tr",
-   "tarih": "2026-12-24T11:00:00Z",
-   "link": "https://webrazzi.com/2026/12/24/tum-detaylariyla-openai-ajanlarinin-dugunu/",
-   "ozet": "Hatırlarsanız geçtiğimiz günlerde OpenAI'ın şirket içinde kullandığı deneysel yapay zeka modeli EIM-1'in beklenmedik davranışlar sergilediğini sizlere aktarmıştık.",
-   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/openai-agent-wedding-642.png"
-  },
-  {
-   "baslik": "Tesla'nın otonom aracı Cybercab ilk bireysel sahibine ulaştı",
-   "kaynak": "Webrazzi",
-   "dil": "tr",
-   "tarih": "2026-12-24T09:30:00Z",
-   "link": "https://webrazzi.com/2026/12/24/tesla-nin-otonom-araci-cybercab-ilk-bireysel-sahibine-ulasti/",
-   "ozet": "Tesla, 2024 yılında tanıttığı otonom elektrikli aracı Cybercab'in ilk bireysel müşteri teslimatını gerçekleştirdi.",
-   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/cybercab-tesla-664.png"
   },
   {
    "baslik": "Animating worlds",
@@ -654,15 +663,6 @@
    "link": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
    "ozet": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API.",
    "gorsel": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SynthID_Detector_-_Content_Cred.max-600x600.format-webp.webp"
-  },
-  {
-   "baslik": "Playground is expanding to more countries and languages around the world.",
-   "kaynak": "Google AI / Gemini",
-   "dil": "en",
-   "tarih": "2026-12-10T17:00:00Z",
-   "link": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
-   "ozet": "Google Playground expands to 30+ new countries and 40+ languages.",
-   "gorsel": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/playgroundbanner.max-600x600.format-webp.webp"
   },
   {
    "baslik": "AlphaFold Kinome: Mapping the internal wiring of the cell",
