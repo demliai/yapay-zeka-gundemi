@@ -1,5 +1,5 @@
 {
- "guncellendi": "2026-12-29T17:16:05Z",
+ "guncellendi": "2026-12-29T23:38:48Z",
  "kaynak_durumu": [
   {
    "kaynak": "Anthropic",
@@ -43,6 +43,24 @@
   }
  ],
  "haberler": [
+  {
+   "baslik": "60 of our biggest announcements in 2026",
+   "kaynak": "Google AI / Gemini",
+   "dil": "en",
+   "tarih": "2026-12-29T15:00:00Z",
+   "link": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+   "ozet": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
+   "gorsel": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/00-hero-2026-static-no-months.max-600x600.format-webp.webp"
+  },
+  {
+   "baslik": "The latest AI news we announced in December 2026",
+   "kaynak": "Google AI / Gemini",
+   "dil": "en",
+   "tarih": "2026-12-29T15:00:00Z",
+   "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+   "ozet": "Here are Google’s latest AI updates from December 2026",
+   "gorsel": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/dec-2026-ai-recap-hero-alt-mode.max-600x600.format-webp.webp"
+  },
   {
    "baslik": "Tipsy, 1 milyar dolar değerleme üzerinden 30 milyon dolar yatırım aldı",
    "kaynak": "Webrazzi",
@@ -602,15 +620,6 @@
    "gorsel": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Hero-ais-dark.max-600x600.format-webp.webp"
   },
   {
-   "baslik": "3 things we learned from 60 million AI interactions",
-   "kaynak": "Google AI / Gemini",
-   "dil": "en",
-   "tarih": "2026-12-15T14:00:00Z",
-   "link": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
-   "ozet": "AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work.",
-   "gorsel": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Hero-atlas-2.0-dark.max-600x600.format-webp.webp"
-  },
-  {
    "baslik": "Gemini Decision 2: A frontier decision model",
    "kaynak": "Google DeepMind",
    "dil": "en",
@@ -663,15 +672,6 @@
    "link": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
    "ozet": "",
    "gorsel": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_transcribe_bundle__blog-header.width-1300.jpg"
-  },
-  {
-   "baslik": "New updates to SynthID Detector",
-   "kaynak": "Google AI / Gemini",
-   "dil": "en",
-   "tarih": "2026-12-10T17:00:00Z",
-   "link": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
-   "ozet": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API.",
-   "gorsel": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SynthID_Detector_-_Content_Cred.max-600x600.format-webp.webp"
   },
   {
    "baslik": "AlphaFold Kinome: Mapping the internal wiring of the cell",
