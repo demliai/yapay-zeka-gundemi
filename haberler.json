@@ -1,5 +1,5 @@
 {
- "guncellendi": "2026-12-28T22:27:58Z",
+ "guncellendi": "2026-12-29T17:16:05Z",
  "kaynak_durumu": [
   {
    "kaynak": "Anthropic",
@@ -39,10 +39,73 @@
   {
    "kaynak": "Webtekno",
    "durum": "tamam",
-   "haber": 4
+   "haber": 5
   }
  ],
  "haberler": [
+  {
+   "baslik": "Tipsy, 1 milyar dolar değerleme üzerinden 30 milyon dolar yatırım aldı",
+   "kaynak": "Webrazzi",
+   "dil": "tr",
+   "tarih": "2026-12-29T14:30:00Z",
+   "link": "https://webrazzi.com/2026/12/29/tipsy-1-milyar-dolar-degerleme-uzerinden-30-milyon-dolar-yatirim-aldi/",
+   "ozet": "Yapay zeka destekli arkadaşlık uygulaması Tipsy, 30 milyon dolar yatırım aldı.",
+   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/tipsy-657.png"
+  },
+  {
+   "baslik": "Sony, PlayStation Verilerini Yapay Zekâ Eğitimine Dahil Etti, Haberi Aylar Sonra Verdi",
+   "kaynak": "Webtekno",
+   "dil": "tr",
+   "tarih": "2026-12-29T13:05:27Z",
+   "link": "https://www.webtekno.com/playstation-verileri-yapay-zeka-egitimi-gizlilik-politikasi-h231367.html",
+   "ozet": "PlayStation kullanıcılarına aralık sonunda ulaşan gizlilik bildirimi, e-postadan yaklaşık üç ay önce yürürlüğe giren bir değişikliği gündeme taşıdı.",
+   "gorsel": "https://imgrosetta.webtekno.com/file/705055/705055-640xauto.jpg"
+  },
+  {
+   "baslik": "Anthropic, Claude'un kullanıcı cihazlarını tarayan gizli özelliğini kaldırdı",
+   "kaynak": "Webrazzi",
+   "dil": "tr",
+   "tarih": "2026-12-29T13:00:00Z",
+   "link": "https://webrazzi.com/2026/12/29/anthropic-claudeun-kullanici-cihazlarini-tarayan-gizli-ozelligini-kaldirdi/",
+   "ozet": "Anthropic, yapay zeka asistanı Claude'un masaüstü uygulamasına kullanıcılarına önceden duyurmadan eklediği bir cihaz denetleme mekanizmasını, geliştiricilerin tepkilerinin…",
+   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/claude-517.png"
+  },
+  {
+   "baslik": "OpenAI'ın 1 trilyon dolarlık halka arz planı tehlikede",
+   "kaynak": "Webrazzi",
+   "dil": "tr",
+   "tarih": "2026-12-29T11:45:00Z",
+   "link": "https://webrazzi.com/2026/12/29/openai-in-1-trilyon-dolarlik-halka-arz-plani-tehlikede/",
+   "ozet": "OpenAI'ın 2027 yılının ilk yarısında gerçekleştirmeyi hedeflediği halka arz, şirketin finansal performansı nedeniyle belirsizliğini koruyor.",
+   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/openai-ipo-216.png"
+  },
+  {
+   "baslik": "Anthropic’ten Tartışmalı Claude Modülü Umber Finch Hakkında Yeni Açıklama",
+   "kaynak": "Webtekno",
+   "dil": "tr",
+   "tarih": "2026-12-29T11:31:41Z",
+   "link": "https://www.webtekno.com/anthropic-claude-umber-finch-yeni-aciklama-h231352.html",
+   "ozet": "Claude’un Windows uygulamasında fark edilen bir bileşen, uygulamanın cihazlardan hangi bilgileri topladığını gündeme taşımıştı.",
+   "gorsel": "https://imgrosetta.webtekno.com/file/705004/705004-640xauto.jpg"
+  },
+  {
+   "baslik": "Ant Group'un yapay zeka şirketi Robbyant, 840 milyon dolar yatırım aldı",
+   "kaynak": "Webrazzi",
+   "dil": "tr",
+   "tarih": "2026-12-29T10:30:00Z",
+   "link": "https://webrazzi.com/2026/12/29/yapay-zeka-sirketi-robbyant-840-milyon-dolar-yatirim-aldi/",
+   "ozet": "Yapay zeka şirketi Robbyant, 840 milyon dolar (6 milyar yuan) yatırım aldı.",
+   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/robbyant-kapak-362.png"
+  },
+  {
+   "baslik": "OpenAI, iPhone üzerinden uygulama geliştirmeyi sağlayan özelliği Codex'e ekledi",
+   "kaynak": "Webrazzi",
+   "dil": "tr",
+   "tarih": "2026-12-29T08:00:00Z",
+   "link": "https://webrazzi.com/2026/12/29/openai-iphone-uzerinden-uygulama-gelistirmeyi-saglayan-ozelligi-codex-e-ekledi/",
+   "ozet": "OpenAI, Codex Cloud'a iPhone ve iPad uygulamaları için canlı ön izleme özelliği getirdi.",
+   "gorsel": "https://cdn.webrazzi.com/uploads/2025/07/openai-525.png"
+  },
   {
    "baslik": "6 ways to stick to your 2027 resolutions with Search",
    "kaynak": "Google AI / Gemini",
@@ -143,33 +206,6 @@
    "gorsel": "https://imgrosetta.webtekno.com/file/704701/704701-640xauto.jpg"
   },
   {
-   "baslik": "Google, Gemini'ın şifreleme sistemlerini kırmasını önlemek için harekete geçti",
-   "kaynak": "Webrazzi",
-   "dil": "tr",
-   "tarih": "2026-12-28T08:15:00Z",
-   "link": "https://webrazzi.com/2026/12/28/google-geminiin-sifreleme-sistemlerini-kirmasini-onlemek-icin-harekete-gecti/",
-   "ozet": "Google DeepMind, yapay zekanın kriptografi alanında oluşturduğu güvenlik risklerine karşı yeni adımlar atıyor.",
-   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/gemini-kriptografi-558.png"
-  },
-  {
-   "baslik": "Satya Nadella'dan yapay zeka itirafı",
-   "kaynak": "Webtekno",
-   "dil": "tr",
-   "tarih": "2026-12-28T07:56:42Z",
-   "link": "https://www.webtekno.com/microsoft-ceo-yapay-zeka-itirafi-h231260.html",
-   "ozet": "Microsoft CEO'su Satya Nadella, yapay zekanın insanlık için oluşturabileceği risklere ve güvenlik sorunlarına dikkat çekti.",
-   "gorsel": "https://imgrosetta.webtekno.com/file/704699/704699-640xauto.jpg"
-  },
-  {
-   "baslik": "Türkçe odaklı 34,3 milyar parametreli yapay zeka modeli geliştiren yerli girişim: Magibu AI",
-   "kaynak": "Webrazzi",
-   "dil": "tr",
-   "tarih": "2026-12-28T07:00:00Z",
-   "link": "https://webrazzi.com/2026/12/28/turkce-odakli-343-milyar-parametreli-yapay-zeka-modeli-gelistiren-yerli-girisim-magibu-ai/",
-   "ozet": "Türkiye'de Türkçe odaklı büyük dil modelleri geliştiren girişimlere bir yenisi daha ekleniyor.",
-   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/magibu-589.png"
-  },
-  {
    "baslik": "Dedicated cryptanalysis safeguards for Gemini",
    "kaynak": "Google DeepMind",
    "dil": "en",
@@ -177,33 +213,6 @@
    "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
    "ozet": "",
    "gorsel": "https://lh3.googleusercontent.com/_nRi1Tr2FTHrOZxsCUoUH1NBvNd4-6ph8apqgWi0tMMhOOdam5LFB5M3mCwf_mcaZg_iLcKGE79BsKkPjDstGhu0rYjLgY9AWw3sTykZ1sRMLczYPFA=w528-h297-n-nu-rw-lo"
-  },
-  {
-   "baslik": "Google, Antigravity kullanıcılarının Gemini kullanım limitlerini sıfırladı",
-   "kaynak": "Webrazzi",
-   "dil": "tr",
-   "tarih": "2026-12-25T14:30:00Z",
-   "link": "https://webrazzi.com/2026/12/25/google-antigravity-kullanicilarinin-gemini-kullanim-limitlerini-sifirladi/",
-   "ozet": "Google, yapay zeka ajanlarıyla yazılım geliştirmeye imkan tanıyan Antigravity platformunun kullanıcılarına Noel sürprizi yaptı.",
-   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/antigravity-google-249.png"
-  },
-  {
-   "baslik": "SpaceX'in 2027'de Nvidia'dan 250 milyar dolarlık çip satın alması bekleniyor",
-   "kaynak": "Webrazzi",
-   "dil": "tr",
-   "tarih": "2026-12-25T13:00:00Z",
-   "link": "https://webrazzi.com/2026/12/25/spacexin-2027de-nvidiadan-250-milyar-dolarlik-cip-satin-almasi-bekleniyor/",
-   "ozet": "Elon Musk'ın uzay şirketi SpaceX'in, 2027 yılında Nvidia'dan yaklaşık 250 milyar dolar değerinde çip satın alması bekleniyor.",
-   "gorsel": "https://cdn.webrazzi.com/uploads/2026/06/spacex-446.png"
-  },
-  {
-   "baslik": "Trump, Çin'in yapay zeka çiplerine erişimini kısıtlayan yasa tasarısını imzalayacak",
-   "kaynak": "Webrazzi",
-   "dil": "tr",
-   "tarih": "2026-12-25T10:00:00Z",
-   "link": "https://webrazzi.com/2026/12/25/trump-cinin-yapay-zeka-ciplerine-erisimini-kisitlayan-yasa-tasarisini-imzalayacak/",
-   "ozet": "ABD ile Çin arasındaki yapay zeka rekabeti, çip ihracatına yönelik yeni kısıtlamalarla farklı bir boyut kazanıyor.",
-   "gorsel": "https://cdn.webrazzi.com/uploads/2025/05/donald-trump-694.png"
   },
   {
    "baslik": "Animating worlds",
