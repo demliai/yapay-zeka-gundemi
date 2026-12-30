@@ -1,5 +1,5 @@
 {
- "guncellendi": "2026-12-29T23:38:48Z",
+ "guncellendi": "2026-12-30T17:00:09Z",
  "kaynak_durumu": [
   {
    "kaynak": "Anthropic",
@@ -39,10 +39,136 @@
   {
    "kaynak": "Webtekno",
    "durum": "tamam",
-   "haber": 5
+   "haber": 8
   }
  ],
  "haberler": [
+  {
+   "baslik": "Samsung, Apple’a Mobil RAM Fiyatlarında Yüzde 30 Zam Yaptı",
+   "kaynak": "Webtekno",
+   "dil": "tr",
+   "tarih": "2026-12-30T15:08:12Z",
+   "link": "https://www.webtekno.com/samsung-apple-mobil-ram-yuzde-30-zam-h231485.html",
+   "ozet": "Yapay zekâ rüzgarı akıllı telefon dünyasında parça krizini büyütürken yeni sektör raporları, Samsung’un Apple’a sattığı mobil RAM fiyatlarında sert bir artışa gittiğini gösteriyor.",
+   "gorsel": "https://imgrosetta.webtekno.com/file/705277/705277-640xauto.jpg"
+  },
+  {
+   "baslik": "GM’den Araba Hırsızlarını Karakola Götüren Yapay Zekâ Sistemi",
+   "kaynak": "Webtekno",
+   "dil": "tr",
+   "tarih": "2026-12-30T15:06:04Z",
+   "link": "https://www.webtekno.com/gm-araba-hirsizlarini-karakola-goturen-yapay-zeka-sistemi-h231490.html",
+   "ozet": "General Motors'un yeni patenti, araç gasbı girişimlerini sensörlerle tespit edip şüphelileri en yakın polis karakoluna götürebiliyor.",
+   "gorsel": "https://imgrosetta.webtekno.com/file/705280/705280-640xauto.jpg"
+  },
+  {
+   "baslik": "OpenAI Başkanı Özellikle Bir Mesleği İşaret Etti: ‘’Yapay Zeka İşinizi Elinizden Alabilir’'",
+   "kaynak": "Webtekno",
+   "dil": "tr",
+   "tarih": "2026-12-30T14:36:11Z",
+   "link": "https://www.webtekno.com/bret-taylor-yapay-zeka-satis-gelistirme-h231475.html",
+   "ozet": "OpenAI yönetim kurulu başkanı Bret Taylor, katıldığı bir podcast'te yapay zekânın özellikle bir mesleği dönüştürebileceğine dikkat çekti.",
+   "gorsel": "https://imgrosetta.webtekno.com/file/705268/705268-640xauto.jpg"
+  },
+  {
+   "baslik": "Microsoft AI CEO'su Mustafa Süleyman'ın 2027 yılına ilişkin 15 yapay zeka öngörüsü",
+   "kaynak": "Webrazzi",
+   "dil": "tr",
+   "tarih": "2026-12-30T14:20:00Z",
+   "link": "https://webrazzi.com/2026/12/30/microsoft-ai-ceosu-mustafa-suleymanin-2027-yilina-iliskin-15-yapay-zeka-ongorusu/",
+   "ozet": "Microsoft AI CEO'su Mustafa Süleyman, X üzerinden yayımladığı makalede yapay zeka teknolojilerinin geleceğine ilişkin 15 öngörüsünü paylaştı.",
+   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/mustafa-suleyman-806.png"
+  },
+  {
+   "baslik": "Oracle, OpenAI'ın yapay zeka çipleri için 15,7 milyar dolara kadar borçlanacak",
+   "kaynak": "Webrazzi",
+   "dil": "tr",
+   "tarih": "2026-12-30T13:00:00Z",
+   "link": "https://webrazzi.com/2026/12/30/oracle-openaiin-yapay-zeka-cipleri-icin-157-milyar-dolara-kadar-borclanacak/",
+   "ozet": "Oracle'ın, OpenAI'ın Jalapeño adlı yapay zeka çiplerini satın almak için Broadcom'dan 15,7 milyar dolara kadar kredi alacağı bildirildi.",
+   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/openai-oracle-broadcom-401.png"
+  },
+  {
+   "baslik": "2027’de Yapay Zekâ Sektörünü Zorlu Bir Maliyet Sınavı Bekliyor: Peki Daha mı Pahalıya Kullanacağız?",
+   "kaynak": "Webtekno",
+   "dil": "tr",
+   "tarih": "2026-12-30T12:38:46Z",
+   "link": "https://www.webtekno.com/2027-yapay-zeka-maliyet-sinavi-fiyatlar-h231451.html",
+   "ozet": "2027, yapay zekâ sektörü için sert bir gerçeklik sınavına sahne olurken büyüyen maliyetler piyasadaki dengeleri sarsmaya hazırlanıyor.",
+   "gorsel": "https://imgrosetta.webtekno.com/file/705211/705211-640xauto.jpg"
+  },
+  {
+   "baslik": "NVIDIA, Teknoloji Harikası Dedirten Yeni Soğutma Sisteminin Patentini Aldı",
+   "kaynak": "Webtekno",
+   "dil": "tr",
+   "tarih": "2026-12-30T12:38:45Z",
+   "link": "https://www.webtekno.com/nvidia-yapay-zeka-sivi-sogutma-sistemi-patenti-h231454.html",
+   "ozet": "Yapay zekâ sunucularının ısı sorunu için NVIDIA’dan ilginç bir fikir geldi.",
+   "gorsel": "https://imgrosetta.webtekno.com/file/705215/705215-640xauto.jpg"
+  },
+  {
+   "baslik": "Google, 2027'de yapay zeka çipi üretiminde Nvidia'yı yakalamayı hedefliyor",
+   "kaynak": "Webrazzi",
+   "dil": "tr",
+   "tarih": "2026-12-30T11:30:00Z",
+   "link": "https://webrazzi.com/2026/12/30/google-2027-de-yapay-zeka-cipi-uretiminde-nvidia-yi-yakalamayi-hedefliyor/",
+   "ozet": "Yapay zeka çipleri pazarında uzun süredir hakim konumda olan Nvidia, müşterilerinin alternatif arayışlarıyla karşı karşıya.",
+   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/nvidia-google-kapak-904.png"
+  },
+  {
+   "baslik": "Wand, finansal veri şirketi Quantillium'u satın aldı",
+   "kaynak": "Webrazzi",
+   "dil": "tr",
+   "tarih": "2026-12-30T10:00:00Z",
+   "link": "https://webrazzi.com/2026/12/30/wand-ai-finansal-veri-sirketi-quantillium-u-satin-aldi/",
+   "ozet": "Otonom yapay zeka ajanları geliştiren Wand, finansal teknoloji şirketi Quantillium'u satın aldı.",
+   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/wand-quantilium-kapak-799.png"
+  },
+  {
+   "baslik": "ChatGPT’nin Kullanım Limitleri Yenilendi: OpenAI Şimdilik ‘Son Kez’ Dedi",
+   "kaynak": "Webtekno",
+   "dil": "tr",
+   "tarih": "2026-12-30T09:52:27Z",
+   "link": "https://www.webtekno.com/chatgpt-kullanim-limitleri-yenilendi-openai-son-kez-h231433.html",
+   "ozet": "OpenAI, ChatGPT kullanım limitleri için ücretsiz bir sıfırlama dalgası daha başlattı.",
+   "gorsel": "https://imgrosetta.webtekno.com/file/705182/705182-640xauto.jpg"
+  },
+  {
+   "baslik": "Altman, Musk ve Zuckerberg dahil beş teknoloji CEO'su yapay zeka güvenliği için ABD Kongresi'nde ifade verecek",
+   "kaynak": "Webrazzi",
+   "dil": "tr",
+   "tarih": "2026-12-30T08:30:00Z",
+   "link": "https://webrazzi.com/2026/12/30/altman-musk-ve-zuckerberg-dahil-bes-teknoloji-ceosu-yapay-zeka-guvenligi-icin-abd-kongresinde-ifade-verecek/",
+   "ozet": "ABD Temsilciler Meclisi Enerji ve Ticaret Komitesi'nin yeni başkanı Frank Pallone, yapay zeka sektörünün önde gelen isimlerinin 9 Şubat 2027'de Kongre'de ifade vereceğini duyurdu.",
+   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/tech-ceos-17.png"
+  },
+  {
+   "baslik": "Google’ın En Gelişmiş Yapay Zekâ Modellerinden İkisine Ait Kodlar Çalındı",
+   "kaynak": "Webtekno",
+   "dil": "tr",
+   "tarih": "2026-12-30T07:58:33Z",
+   "link": "https://www.webtekno.com/google-gemini-4-kodlari-calindi-h231415.html",
+   "ozet": "Google, bir bulut test ortamına yapılan saldırıda Gemini 4 serisindeki iki modele ait kod kopyalarının ele geçirildiğini doğruladı.",
+   "gorsel": "https://imgrosetta.webtekno.com/file/705148/705148-640xauto.jpg"
+  },
+  {
+   "baslik": "Yapay Zekâ Şarkılarından Çok Çabuk Sıkıldık: Spotify'da 6 Ayda Yaşanan Düşüş Ortaya Çıktı",
+   "kaynak": "Webtekno",
+   "dil": "tr",
+   "tarih": "2026-12-30T07:58:09Z",
+   "link": "https://www.webtekno.com/spotify-yapay-zeka-sarkicilari-dinleyici-kaybi-h231412.html",
+   "ozet": "Spotify'da yapay zekâ şarkıcılarının bir dönem yakaladığı popülerlik epey kısa sürdü.",
+   "gorsel": "https://imgrosetta.webtekno.com/file/705142/705142-640xauto.jpg"
+  },
+  {
+   "baslik": "Sony, PlayStation kullanıcılarının verilerini yapay zeka eğitiminde kullanabilecek",
+   "kaynak": "Webrazzi",
+   "dil": "tr",
+   "tarih": "2026-12-30T07:00:00Z",
+   "link": "https://webrazzi.com/2026/12/30/sony-playstation-kullanicilarinin-verilerini-yapay-zeka-egitiminde-kullanabilecek/",
+   "ozet": "Sony Interactive Entertainment, PlayStation kullanıcılarının kişisel verilerinin kullanım kapsamını genişletti.",
+   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/playstation-587.png"
+  },
   {
    "baslik": "60 of our biggest announcements in 2026",
    "kaynak": "Google AI / Gemini",
@@ -71,15 +197,6 @@
    "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/tipsy-657.png"
   },
   {
-   "baslik": "Sony, PlayStation Verilerini Yapay Zekâ Eğitimine Dahil Etti, Haberi Aylar Sonra Verdi",
-   "kaynak": "Webtekno",
-   "dil": "tr",
-   "tarih": "2026-12-29T13:05:27Z",
-   "link": "https://www.webtekno.com/playstation-verileri-yapay-zeka-egitimi-gizlilik-politikasi-h231367.html",
-   "ozet": "PlayStation kullanıcılarına aralık sonunda ulaşan gizlilik bildirimi, e-postadan yaklaşık üç ay önce yürürlüğe giren bir değişikliği gündeme taşıdı.",
-   "gorsel": "https://imgrosetta.webtekno.com/file/705055/705055-640xauto.jpg"
-  },
-  {
    "baslik": "Anthropic, Claude'un kullanıcı cihazlarını tarayan gizli özelliğini kaldırdı",
    "kaynak": "Webrazzi",
    "dil": "tr",
@@ -96,15 +213,6 @@
    "link": "https://webrazzi.com/2026/12/29/openai-in-1-trilyon-dolarlik-halka-arz-plani-tehlikede/",
    "ozet": "OpenAI'ın 2027 yılının ilk yarısında gerçekleştirmeyi hedeflediği halka arz, şirketin finansal performansı nedeniyle belirsizliğini koruyor.",
    "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/openai-ipo-216.png"
-  },
-  {
-   "baslik": "Anthropic’ten Tartışmalı Claude Modülü Umber Finch Hakkında Yeni Açıklama",
-   "kaynak": "Webtekno",
-   "dil": "tr",
-   "tarih": "2026-12-29T11:31:41Z",
-   "link": "https://www.webtekno.com/anthropic-claude-umber-finch-yeni-aciklama-h231352.html",
-   "ozet": "Claude’un Windows uygulamasında fark edilen bir bileşen, uygulamanın cihazlardan hangi bilgileri topladığını gündeme taşımıştı.",
-   "gorsel": "https://imgrosetta.webtekno.com/file/705004/705004-640xauto.jpg"
   },
   {
    "baslik": "Ant Group'un yapay zeka şirketi Robbyant, 840 milyon dolar yatırım aldı",
@@ -134,15 +242,6 @@
    "gorsel": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/2027_hero.max-600x600.format-webp.webp"
   },
   {
-   "baslik": "Google, Gemini Modellerinin Şifre Kırmasını Önleyecek Güvenlik Kalkanını Duyurdu",
-   "kaynak": "Webtekno",
-   "dil": "tr",
-   "tarih": "2026-12-28T14:59:58Z",
-   "link": "https://www.webtekno.com/google-gemini-sifre-kirmasini-onleyecek-guvenlik-kalkani-h231325.html",
-   "ozet": "Şirket, Gemini Carbon ve Gemini Neon modellerine şifre analizi kısıtlamaları getirirken kullanım politikasını da resmî olarak güncelliyor.",
-   "gorsel": "https://imgrosetta.webtekno.com/file/704935/704935-640xauto.jpg"
-  },
-  {
    "baslik": "Yapay zeka sohbet botları, kullanıcılar itiraz ettiğinde tıbbi tavsiyelerini değiştirebiliyor",
    "kaynak": "Webrazzi",
    "dil": "tr",
@@ -150,78 +249,6 @@
    "link": "https://webrazzi.com/2026/12/28/yapay-zeka-sohbet-botlari-kullanicilar-itiraz-ettiginde-tibbi-tavsiyelerini-degistirebiliyor/",
    "ozet": "Yapay zeka sohbet botları, sağlıkla ilgili sorulara ilk yanıtlarında güvenli tavsiyeler verebiliyor.",
    "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/saglik-science-152.png"
-  },
-  {
-   "baslik": "Yapay zeka tabanlı arama motoru optimizasyon girişimi NetRanks, 1,2 milyon dolar yatırım aldı",
-   "kaynak": "Webrazzi",
-   "dil": "tr",
-   "tarih": "2026-12-28T13:27:01Z",
-   "link": "https://webrazzi.com/2026/12/28/yapay-zeka-tabanli-arama-motoru-optimizasyon-girisimi-netranks-1-2-milyon-dolar-yatirim-aldi/",
-   "ozet": "",
-   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/netranks-kapak-551.png"
-  },
-  {
-   "baslik": "Canva: Tüketicilerin yüzde 74'ü yapay zeka üretimi görsellere ilgi göstermiyor",
-   "kaynak": "Webrazzi",
-   "dil": "tr",
-   "tarih": "2026-12-28T13:15:00Z",
-   "link": "https://webrazzi.com/2026/12/28/canva-tuketicilerin-yuzde-74-u-yapay-zeka-uretimi-gorsellere-ilgi-gostermiyor/",
-   "ozet": "Canva'nın araştırmasına göre tüketiciler, markaların yapay zeka tarafından hazırlanmış izlenimi veren görsellerine mesafeli yaklaşıyor.",
-   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/canva-kapak-1-357.png"
-  },
-  {
-   "baslik": "Trump, çip ihracatını kısıtlayan yasa tasarısını imzalamayacağını açıkladı",
-   "kaynak": "Webrazzi",
-   "dil": "tr",
-   "tarih": "2026-12-28T12:00:00Z",
-   "link": "https://webrazzi.com/2026/12/28/trump-cip-ihracatini-kisitlayan-yasa-tasarisini-imzalamayacagini-acikladi/",
-   "ozet": "ABD Başkanı Donald Trump, gelişmiş yapay zeka çiplerinin ihracatına yönelik kısıtlamaları sıkılaştıran Export Controls Modernization Act of 2026 (2026 İhracat Kontrollerinin…",
-   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/trump-91.png"
-  },
-  {
-   "baslik": "SK hynix, HBM4E belleklerinin seri üretimine başladı",
-   "kaynak": "Webrazzi",
-   "dil": "tr",
-   "tarih": "2026-12-28T10:45:00Z",
-   "link": "https://webrazzi.com/2026/12/28/sk-hynix-hbm4e-belleklerinin-seri-uretimine-basladi/",
-   "ozet": "Güney Kore merkezli çip üreticisi SK hynix, yapay zeka çiplerinde kullanılacak yeni nesil yüksek bant genişlikli bellek teknolojisi HBM4E'nin 8 katmanlı versiyonunun seri…",
-   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/sy-hynix-kapak-386.png"
-  },
-  {
-   "baslik": "Sony, PlayStation verilerini yapay zeka eğitimi için kullanabilecek",
-   "kaynak": "Webtekno",
-   "dil": "tr",
-   "tarih": "2026-12-28T09:45:04Z",
-   "link": "https://www.webtekno.com/sony-playstation-verileri-icin-tartismali-karar-h231268.html",
-   "ozet": "Sony'nin yeni PlayStation gizlilik politikası, oyuncuların kişisel verilerinin yapay zeka eğitimi için kullanılmasına izin veriyor.",
-   "gorsel": "https://imgrosetta.webtekno.com/file/699992/699992-640xauto.jpg"
-  },
-  {
-   "baslik": "Mistral AI siber saldırıya uğradı: Kullanıcı verileri risk altında",
-   "kaynak": "Webrazzi",
-   "dil": "tr",
-   "tarih": "2026-12-28T09:30:00Z",
-   "link": "https://webrazzi.com/2026/12/28/mistral-ai-siber-saldiriya-ugradi-kullanici-verileri-risk-altinda/",
-   "ozet": "Fransa merkezli yapay zeka girişimi Mistral AI, 27 Aralık'ta yaptığı açıklamada bir güvenlik ihlali yaşadığını doğruladı.",
-   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/mistral-465.png"
-  },
-  {
-   "baslik": "Mastercard Lighthouse Türkiye'nin üçüncü dönemine seçilen 6 girişim",
-   "kaynak": "Webrazzi",
-   "dil": "tr",
-   "tarih": "2026-12-28T09:00:00Z",
-   "link": "https://webrazzi.com/2026/12/28/mastercard-lighthouse-turkiye-nin-ucuncu-donemine-secilen-6-girisim/",
-   "ozet": "Mastercard Lighthouse Türkiye Girişim Hızlandırma Programı'nın üçüncü döneminde yer alacak 6 girişim belli oldu.",
-   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/mastercard-364.png"
-  },
-  {
-   "baslik": "Claude Desktop'ta gizli modül ortaya çıktı: Hangi Bilgileri Topluyordu?",
-   "kaynak": "Webtekno",
-   "dil": "tr",
-   "tarih": "2026-12-28T08:28:44Z",
-   "link": "https://www.webtekno.com/anthropic-gizli-modulu-ortaya-cikti-h231263.html",
-   "ozet": "Claude Desktop'ta bulunan Umber Finch modülü, kullanıcıların bilgisayarlarındaki sistem bilgilerini kontrol ediyordu.",
-   "gorsel": "https://imgrosetta.webtekno.com/file/704701/704701-640xauto.jpg"
   },
   {
    "baslik": "Dedicated cryptanalysis safeguards for Gemini",
