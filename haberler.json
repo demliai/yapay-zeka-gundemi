@@ -1,5 +1,5 @@
 {
- "guncellendi": "2026-12-30T17:00:09Z",
+ "guncellendi": "2026-12-31T17:12:17Z",
  "kaynak_durumu": [
   {
    "kaynak": "Anthropic",
@@ -39,10 +39,82 @@
   {
    "kaynak": "Webtekno",
    "durum": "tamam",
-   "haber": 8
+   "haber": 7
   }
  ],
  "haberler": [
+  {
+   "baslik": "ChatGPT ile Mac Olmadan iPhone Uygulamaları Geliştirip Önizleme Dönemi Başladı",
+   "kaynak": "Webtekno",
+   "dil": "tr",
+   "tarih": "2026-12-31T13:31:32Z",
+   "link": "https://www.webtekno.com/chatgpt-mac-olmadan-iphone-uygulamasi-olusturma-onizleme-h231643.html",
+   "ozet": "OpenAI, ChatGPT üzerinden Mac olmadan iPhone uygulaması oluşturma ve test etme dönemini başlattı.",
+   "gorsel": "https://imgrosetta.webtekno.com/file/705760/705760-640xauto.jpg"
+  },
+  {
+   "baslik": "Sadece Google'ın Başına Gelmemiş: Anthropic Savunmaları da Aşılmaya Çalışıldı!",
+   "kaynak": "Webtekno",
+   "dil": "tr",
+   "tarih": "2026-12-31T12:57:29Z",
+   "link": "https://www.webtekno.com/anthropic-savunmalari-da-asilmaya-calisildi-h231640.html",
+   "ozet": "Google'ın Gemini kodları çalınırken, Anthropic'in de benzer saldırıyla karşı karşıya kaldığı ortaya çıktı.",
+   "gorsel": "https://imgrosetta.webtekno.com/file/705730/705730-640xauto.jpg"
+  },
+  {
+   "baslik": "Alibaba, aynı görsel üzerinde 100'den fazla düzenleme yapabilen yapay zeka modeli Qwen-Image-3.5'ı tanıttı",
+   "kaynak": "Webrazzi",
+   "dil": "tr",
+   "tarih": "2026-12-31T10:30:00Z",
+   "link": "https://webrazzi.com/2026/12/31/alibaba-ayni-gorsel-uzerinde-100den-fazla-duzenleme-yapabilen-yapay-zeka-modeli-qwen-image-35i-tanitti/",
+   "ozet": "Çinli teknoloji devi Alibaba, görsel üretme ve düzenleme alanına odaklanan yeni yapay zeka modeli Qwen-Image-3.5'ı tanıttı.",
+   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/qwen-mage-3-5-988.png"
+  },
+  {
+   "baslik": "OpenAI’ın Yeni Düzenlemesi ChatGPT’de Sorun Yarattı",
+   "kaynak": "Webtekno",
+   "dil": "tr",
+   "tarih": "2026-12-31T10:14:17Z",
+   "link": "https://www.webtekno.com/openai-chatgpt-duzenle-butonu-hatasi-h231529.html",
+   "ozet": "ChatGPT’de mesajları düzenlemeye yarayan, çoğumuzun alışkanlık hâline getirdiği bir özellik, bazı kullanıcılarda ortadan kayboldu.",
+   "gorsel": "https://imgrosetta.webtekno.com/file/705373/705373-640xauto.jpg"
+  },
+  {
+   "baslik": "SpaceX'in Grok'u eğitmek için gizlice Claude'u kullandığı ortaya çıktı",
+   "kaynak": "Webrazzi",
+   "dil": "tr",
+   "tarih": "2026-12-31T09:30:00Z",
+   "link": "https://webrazzi.com/2026/12/31/spacexin-groku-egitmek-icin-gizlice-claudeu-kullandigi-ortaya-cikti/",
+   "ozet": "Elon Musk'ın uzay ve yapay zeka şirketi SpaceX'in, Grok'u geliştirmek için bir yılı aşkın süre boyunca rakibi Anthropic'in yapay zeka modellerini gizlice kullandığı iddia edildi.",
+   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/claude-grok-758.png"
+  },
+  {
+   "baslik": "Anthropic de Google gibi siber saldırıların hedefi oldu",
+   "kaynak": "Webrazzi",
+   "dil": "tr",
+   "tarih": "2026-12-31T08:30:00Z",
+   "link": "https://webrazzi.com/2026/12/31/anthropic-de-google-gibi-siber-saldirilarin-hedefi-oldu/",
+   "ozet": "Google'ın Gemini modellerine yönelik kod hırsızlığının ardından Anthropic'in de benzer siber saldırı girişimleriyle karşılaştığı ortaya çıktı.",
+   "gorsel": "https://cdn.webrazzi.com/uploads/2024/11/anthropic-219.png"
+  },
+  {
+   "baslik": "Claude Kullanıcıları Anthropic’e Dava Açtı: Umber Finch Krizi Mahkemeye Taşındı!",
+   "kaynak": "Webtekno",
+   "dil": "tr",
+   "tarih": "2026-12-31T07:20:36Z",
+   "link": "https://www.webtekno.com/claude-kullanicilari-anthropic-dava-umber-finch-h231499.html",
+   "ozet": "Claude Desktop’ta ortaya çıkan Umber Finch modülü, Anthropic’i ABD’de toplu dava başvurusuyla karşı karşıya bıraktı.",
+   "gorsel": "https://imgrosetta.webtekno.com/file/705301/705301-640xauto.jpg"
+  },
+  {
+   "baslik": "Pudu, 2 milyar doları aşan değerleme üzerinden 150 milyon dolar yatırım aldı",
+   "kaynak": "Webrazzi",
+   "dil": "tr",
+   "tarih": "2026-12-31T07:00:00Z",
+   "link": "https://webrazzi.com/2026/12/31/pudu-2-milyar-dolari-asan-degerleme-uzerinden-150-milyon-dolar-yatirim-aldi/",
+   "ozet": "Servis robotu üreticisi Pudu, 150 milyon dolar yatırım aldı.",
+   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/pudu-kapak-827.png"
+  },
   {
    "baslik": "Samsung, Apple’a Mobil RAM Fiyatlarında Yüzde 30 Zam Yaptı",
    "kaynak": "Webtekno",
@@ -89,24 +161,6 @@
    "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/openai-oracle-broadcom-401.png"
   },
   {
-   "baslik": "2027’de Yapay Zekâ Sektörünü Zorlu Bir Maliyet Sınavı Bekliyor: Peki Daha mı Pahalıya Kullanacağız?",
-   "kaynak": "Webtekno",
-   "dil": "tr",
-   "tarih": "2026-12-30T12:38:46Z",
-   "link": "https://www.webtekno.com/2027-yapay-zeka-maliyet-sinavi-fiyatlar-h231451.html",
-   "ozet": "2027, yapay zekâ sektörü için sert bir gerçeklik sınavına sahne olurken büyüyen maliyetler piyasadaki dengeleri sarsmaya hazırlanıyor.",
-   "gorsel": "https://imgrosetta.webtekno.com/file/705211/705211-640xauto.jpg"
-  },
-  {
-   "baslik": "NVIDIA, Teknoloji Harikası Dedirten Yeni Soğutma Sisteminin Patentini Aldı",
-   "kaynak": "Webtekno",
-   "dil": "tr",
-   "tarih": "2026-12-30T12:38:45Z",
-   "link": "https://www.webtekno.com/nvidia-yapay-zeka-sivi-sogutma-sistemi-patenti-h231454.html",
-   "ozet": "Yapay zekâ sunucularının ısı sorunu için NVIDIA’dan ilginç bir fikir geldi.",
-   "gorsel": "https://imgrosetta.webtekno.com/file/705215/705215-640xauto.jpg"
-  },
-  {
    "baslik": "Google, 2027'de yapay zeka çipi üretiminde Nvidia'yı yakalamayı hedefliyor",
    "kaynak": "Webrazzi",
    "dil": "tr",
@@ -125,15 +179,6 @@
    "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/wand-quantilium-kapak-799.png"
   },
   {
-   "baslik": "ChatGPT’nin Kullanım Limitleri Yenilendi: OpenAI Şimdilik ‘Son Kez’ Dedi",
-   "kaynak": "Webtekno",
-   "dil": "tr",
-   "tarih": "2026-12-30T09:52:27Z",
-   "link": "https://www.webtekno.com/chatgpt-kullanim-limitleri-yenilendi-openai-son-kez-h231433.html",
-   "ozet": "OpenAI, ChatGPT kullanım limitleri için ücretsiz bir sıfırlama dalgası daha başlattı.",
-   "gorsel": "https://imgrosetta.webtekno.com/file/705182/705182-640xauto.jpg"
-  },
-  {
    "baslik": "Altman, Musk ve Zuckerberg dahil beş teknoloji CEO'su yapay zeka güvenliği için ABD Kongresi'nde ifade verecek",
    "kaynak": "Webrazzi",
    "dil": "tr",
@@ -141,24 +186,6 @@
    "link": "https://webrazzi.com/2026/12/30/altman-musk-ve-zuckerberg-dahil-bes-teknoloji-ceosu-yapay-zeka-guvenligi-icin-abd-kongresinde-ifade-verecek/",
    "ozet": "ABD Temsilciler Meclisi Enerji ve Ticaret Komitesi'nin yeni başkanı Frank Pallone, yapay zeka sektörünün önde gelen isimlerinin 9 Şubat 2027'de Kongre'de ifade vereceğini duyurdu.",
    "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/tech-ceos-17.png"
-  },
-  {
-   "baslik": "Google’ın En Gelişmiş Yapay Zekâ Modellerinden İkisine Ait Kodlar Çalındı",
-   "kaynak": "Webtekno",
-   "dil": "tr",
-   "tarih": "2026-12-30T07:58:33Z",
-   "link": "https://www.webtekno.com/google-gemini-4-kodlari-calindi-h231415.html",
-   "ozet": "Google, bir bulut test ortamına yapılan saldırıda Gemini 4 serisindeki iki modele ait kod kopyalarının ele geçirildiğini doğruladı.",
-   "gorsel": "https://imgrosetta.webtekno.com/file/705148/705148-640xauto.jpg"
-  },
-  {
-   "baslik": "Yapay Zekâ Şarkılarından Çok Çabuk Sıkıldık: Spotify'da 6 Ayda Yaşanan Düşüş Ortaya Çıktı",
-   "kaynak": "Webtekno",
-   "dil": "tr",
-   "tarih": "2026-12-30T07:58:09Z",
-   "link": "https://www.webtekno.com/spotify-yapay-zeka-sarkicilari-dinleyici-kaybi-h231412.html",
-   "ozet": "Spotify'da yapay zekâ şarkıcılarının bir dönem yakaladığı popülerlik epey kısa sürdü.",
-   "gorsel": "https://imgrosetta.webtekno.com/file/705142/705142-640xauto.jpg"
   },
   {
    "baslik": "Sony, PlayStation kullanıcılarının verilerini yapay zeka eğitiminde kullanabilecek",
@@ -206,33 +233,6 @@
    "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/claude-517.png"
   },
   {
-   "baslik": "OpenAI'ın 1 trilyon dolarlık halka arz planı tehlikede",
-   "kaynak": "Webrazzi",
-   "dil": "tr",
-   "tarih": "2026-12-29T11:45:00Z",
-   "link": "https://webrazzi.com/2026/12/29/openai-in-1-trilyon-dolarlik-halka-arz-plani-tehlikede/",
-   "ozet": "OpenAI'ın 2027 yılının ilk yarısında gerçekleştirmeyi hedeflediği halka arz, şirketin finansal performansı nedeniyle belirsizliğini koruyor.",
-   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/openai-ipo-216.png"
-  },
-  {
-   "baslik": "Ant Group'un yapay zeka şirketi Robbyant, 840 milyon dolar yatırım aldı",
-   "kaynak": "Webrazzi",
-   "dil": "tr",
-   "tarih": "2026-12-29T10:30:00Z",
-   "link": "https://webrazzi.com/2026/12/29/yapay-zeka-sirketi-robbyant-840-milyon-dolar-yatirim-aldi/",
-   "ozet": "Yapay zeka şirketi Robbyant, 840 milyon dolar (6 milyar yuan) yatırım aldı.",
-   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/robbyant-kapak-362.png"
-  },
-  {
-   "baslik": "OpenAI, iPhone üzerinden uygulama geliştirmeyi sağlayan özelliği Codex'e ekledi",
-   "kaynak": "Webrazzi",
-   "dil": "tr",
-   "tarih": "2026-12-29T08:00:00Z",
-   "link": "https://webrazzi.com/2026/12/29/openai-iphone-uzerinden-uygulama-gelistirmeyi-saglayan-ozelligi-codex-e-ekledi/",
-   "ozet": "OpenAI, Codex Cloud'a iPhone ve iPad uygulamaları için canlı ön izleme özelliği getirdi.",
-   "gorsel": "https://cdn.webrazzi.com/uploads/2025/07/openai-525.png"
-  },
-  {
    "baslik": "6 ways to stick to your 2027 resolutions with Search",
    "kaynak": "Google AI / Gemini",
    "dil": "en",
@@ -240,15 +240,6 @@
    "link": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
    "ozet": "See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027.",
    "gorsel": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/2027_hero.max-600x600.format-webp.webp"
-  },
-  {
-   "baslik": "Yapay zeka sohbet botları, kullanıcılar itiraz ettiğinde tıbbi tavsiyelerini değiştirebiliyor",
-   "kaynak": "Webrazzi",
-   "dil": "tr",
-   "tarih": "2026-12-28T14:30:00Z",
-   "link": "https://webrazzi.com/2026/12/28/yapay-zeka-sohbet-botlari-kullanicilar-itiraz-ettiginde-tibbi-tavsiyelerini-degistirebiliyor/",
-   "ozet": "Yapay zeka sohbet botları, sağlıkla ilgili sorulara ilk yanıtlarında güvenli tavsiyeler verebiliyor.",
-   "gorsel": "https://cdn.webrazzi.com/uploads/2026/12/saglik-science-152.png"
   },
   {
    "baslik": "Dedicated cryptanalysis safeguards for Gemini",
